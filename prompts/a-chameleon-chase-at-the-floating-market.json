@@ -4,18 +4,21 @@
   "title": {
     "en": "A chameleon chase at the floating market",
     "zh": "水上集市的变色龙追逐战",
-    "ja": "水上市場のカメレオン騒動"
+    "ja": "水上市場のカメレオン騒動",
+    "zh-TW": "水上集市的變色龍追逐戰"
   },
   "description": {
     "en": "Animation by @sebatheepan · 28.6s · 16:9",
     "zh": "@sebatheepan 的动画作品 · 28.6 秒 · 16:9",
-    "ja": "@sebatheepan のアニメーション作品 · 28.6秒 · 16:9"
+    "ja": "@sebatheepan のアニメーション作品 · 28.6秒 · 16:9",
+    "zh-TW": "@sebatheepan 的動畫作品 · 28.6 秒 · 16:9"
   },
   "category": "animation",
   "categoryLabel": {
     "en": "Animation",
     "zh": "动画",
-    "ja": "アニメーション"
+    "ja": "アニメーション",
+    "zh-TW": "動畫"
   },
   "mode": "",
   "duration": "28.6s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-chameleon-chase-at-the-floating-market/video-6ad22d2406019e26.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-chameleon-chase-at-the-floating-market/poster-e428f1f2549faf5d.jpg"

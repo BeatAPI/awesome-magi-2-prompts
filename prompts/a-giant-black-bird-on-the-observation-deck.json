@@ -4,18 +4,21 @@
   "title": {
     "en": "A giant black bird on the observation deck",
     "zh": "观景台上的巨型黑鸟",
-    "ja": "展望台に現れた巨大な黒い鳥"
+    "ja": "展望台に現れた巨大な黒い鳥",
+    "zh-TW": "觀景臺上的巨型黑鳥"
   },
   "description": {
     "en": "Fantasy by @MinaminAiXX · 15.2s · 16:9",
     "zh": "@MinaminAiXX 的奇幻作品 · 15.2 秒 · 16:9",
-    "ja": "@MinaminAiXX のファンタジー作品 · 15.2秒 · 16:9"
+    "ja": "@MinaminAiXX のファンタジー作品 · 15.2秒 · 16:9",
+    "zh-TW": "@MinaminAiXX 的奇幻作品 · 15.2 秒 · 16:9"
   },
   "category": "fantasy",
   "categoryLabel": {
     "en": "Fantasy",
     "zh": "奇幻",
-    "ja": "ファンタジー"
+    "ja": "ファンタジー",
+    "zh-TW": "奇幻"
   },
   "mode": "",
   "duration": "15.2s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-giant-black-bird-on-the-observation-deck/video-c4c6be44203fb4ef.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-giant-black-bird-on-the-observation-deck/poster-bb2d8a6ea91ed1fb.jpg"

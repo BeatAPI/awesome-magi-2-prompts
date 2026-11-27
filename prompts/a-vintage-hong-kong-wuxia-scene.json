@@ -4,18 +4,21 @@
   "title": {
     "en": "A vintage Hong Kong wuxia scene",
     "zh": "复古港片武侠场景",
-    "ja": "往年の香港武侠映画"
+    "ja": "往年の香港武侠映画",
+    "zh-TW": "復古港片武俠場景"
   },
   "description": {
     "en": "Short films by @abulu8 · 29.5s · 16:9",
     "zh": "@abulu8 的剧情短片作品 · 29.5 秒 · 16:9",
-    "ja": "@abulu8 の短編映画作品 · 29.5秒 · 16:9"
+    "ja": "@abulu8 の短編映画作品 · 29.5秒 · 16:9",
+    "zh-TW": "@abulu8 的劇情短片作品 · 29.5 秒 · 16:9"
   },
   "category": "short-films",
   "categoryLabel": {
     "en": "Short films",
     "zh": "剧情短片",
-    "ja": "短編映画"
+    "ja": "短編映画",
+    "zh-TW": "劇情短片"
   },
   "mode": "",
   "duration": "29.5s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-vintage-hong-kong-wuxia-scene/video-bac851b31dde7daa.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-vintage-hong-kong-wuxia-scene/poster-b8391169bdfb6c7f.jpg"

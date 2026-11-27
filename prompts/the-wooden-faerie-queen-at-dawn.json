@@ -4,18 +4,21 @@
   "title": {
     "en": "The wooden faerie queen at dawn",
     "zh": "晨光里的木精灵女王",
-    "ja": "夜明けの木の妖精女王"
+    "ja": "夜明けの木の妖精女王",
+    "zh-TW": "晨光裡的木精靈女王"
   },
   "description": {
     "en": "Fantasy by @maxescu · 30.3s · 4:3",
     "zh": "@maxescu 的奇幻作品 · 30.3 秒 · 4:3",
-    "ja": "@maxescu のファンタジー作品 · 30.3秒 · 4:3"
+    "ja": "@maxescu のファンタジー作品 · 30.3秒 · 4:3",
+    "zh-TW": "@maxescu 的奇幻作品 · 30.3 秒 · 4:3"
   },
   "category": "fantasy",
   "categoryLabel": {
     "en": "Fantasy",
     "zh": "奇幻",
-    "ja": "ファンタジー"
+    "ja": "ファンタジー",
+    "zh-TW": "奇幻"
   },
   "mode": "",
   "duration": "30.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-wooden-faerie-queen-at-dawn/video-f6b8ecd15a987a97.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-wooden-faerie-queen-at-dawn/poster-852c0cf50cd6a9c8.jpg"

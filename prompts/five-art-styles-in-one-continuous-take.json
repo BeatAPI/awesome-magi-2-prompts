@@ -4,18 +4,21 @@
   "title": {
     "en": "Five art styles in one continuous take",
     "zh": "一镜穿过五种画风",
-    "ja": "一つの長回しで巡る五つの画風"
+    "ja": "一つの長回しで巡る五つの画風",
+    "zh-TW": "一鏡穿過五種畫風"
   },
   "description": {
     "en": "Fantasy by @Dheepanratnam · 30.2s · 16:9",
     "zh": "@Dheepanratnam 的奇幻作品 · 30.2 秒 · 16:9",
-    "ja": "@Dheepanratnam のファンタジー作品 · 30.2秒 · 16:9"
+    "ja": "@Dheepanratnam のファンタジー作品 · 30.2秒 · 16:9",
+    "zh-TW": "@Dheepanratnam 的奇幻作品 · 30.2 秒 · 16:9"
   },
   "category": "fantasy",
   "categoryLabel": {
     "en": "Fantasy",
     "zh": "奇幻",
-    "ja": "ファンタジー"
+    "ja": "ファンタジー",
+    "zh-TW": "奇幻"
   },
   "mode": "",
   "duration": "30.2s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/five-art-styles-in-one-continuous-take/video-7479465fc87c8886.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/five-art-styles-in-one-continuous-take/poster-97a8dea8527e5b89.jpg"

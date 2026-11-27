@@ -4,18 +4,21 @@
   "title": {
     "en": "Cinematic action in a dim corridor",
     "zh": "暗廊里的动作动画",
-    "ja": "薄暗い廊下のアニメアクション"
+    "ja": "薄暗い廊下のアニメアクション",
+    "zh-TW": "暗廊裡的動作動畫"
   },
   "description": {
     "en": "Anime by @studio_oneroom · 15.2s · 16:9",
     "zh": "@studio_oneroom 的日式动画作品 · 15.2 秒 · 16:9",
-    "ja": "@studio_oneroom のアニメ作品 · 15.2秒 · 16:9"
+    "ja": "@studio_oneroom のアニメ作品 · 15.2秒 · 16:9",
+    "zh-TW": "@studio_oneroom 的日式動畫作品 · 15.2 秒 · 16:9"
   },
   "category": "anime",
   "categoryLabel": {
     "en": "Anime",
     "zh": "日式动画",
-    "ja": "アニメ"
+    "ja": "アニメ",
+    "zh-TW": "日式動畫"
   },
   "mode": "",
   "duration": "15.2s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/cinematic-action-in-a-dim-corridor/video-8f54de431fae2ff2.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/cinematic-action-in-a-dim-corridor/poster-1a0ee6d923c8261c.jpg"

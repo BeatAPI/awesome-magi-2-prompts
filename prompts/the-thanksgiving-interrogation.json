@@ -4,18 +4,21 @@
   "title": {
     "en": "The Thanksgiving interrogation",
     "zh": "感恩节餐桌上的盘问",
-    "ja": "感謝祭の食卓での質問攻め"
+    "ja": "感謝祭の食卓での質問攻め",
+    "zh-TW": "感恩節餐桌上的盤問"
   },
   "description": {
     "en": "Comedy by @airina_xyz · 20.3s · 16:9",
     "zh": "@airina_xyz 的喜剧作品 · 20.3 秒 · 16:9",
-    "ja": "@airina_xyz のコメディ作品 · 20.3秒 · 16:9"
+    "ja": "@airina_xyz のコメディ作品 · 20.3秒 · 16:9",
+    "zh-TW": "@airina_xyz 的喜劇作品 · 20.3 秒 · 16:9"
   },
   "category": "comedy",
   "categoryLabel": {
     "en": "Comedy",
     "zh": "喜剧",
-    "ja": "コメディ"
+    "ja": "コメディ",
+    "zh-TW": "喜劇"
   },
   "mode": "",
   "duration": "20.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-thanksgiving-interrogation/video-28f5ea2625f13e88.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-thanksgiving-interrogation/poster-8494bc0cd70950ed.jpg"

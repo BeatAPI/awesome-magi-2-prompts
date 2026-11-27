@@ -4,18 +4,21 @@
   "title": {
     "en": "A breakfast table becomes a skatepark",
     "zh": "早餐桌变成滑板场",
-    "ja": "朝食のテーブルがスケート場に"
+    "ja": "朝食のテーブルがスケート場に",
+    "zh-TW": "早餐桌變成滑板場"
   },
   "description": {
     "en": "Animation by @Gwsubsa · 15.1s · 16:9",
     "zh": "@Gwsubsa 的动画作品 · 15.1 秒 · 16:9",
-    "ja": "@Gwsubsa のアニメーション作品 · 15.1秒 · 16:9"
+    "ja": "@Gwsubsa のアニメーション作品 · 15.1秒 · 16:9",
+    "zh-TW": "@Gwsubsa 的動畫作品 · 15.1 秒 · 16:9"
   },
   "category": "animation",
   "categoryLabel": {
     "en": "Animation",
     "zh": "动画",
-    "ja": "アニメーション"
+    "ja": "アニメーション",
+    "zh-TW": "動畫"
   },
   "mode": "",
   "duration": "15.1s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-breakfast-table-becomes-a-skatepark/video-7b30803c8fea2534.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-breakfast-table-becomes-a-skatepark/poster-3415203805f4fc45.jpg"

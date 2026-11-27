@@ -4,18 +4,21 @@
   "title": {
     "en": "Thanksgiving dinner on the runway",
     "zh": "把感恩节晚餐穿上秀场",
-    "ja": "感謝祭の料理をまとうランウェイ"
+    "ja": "感謝祭の料理をまとうランウェイ",
+    "zh-TW": "把感恩節晚餐穿上秀場"
   },
   "description": {
     "en": "Fashion by @airina_xyz · 20.3s · 16:9",
     "zh": "@airina_xyz 的时尚作品 · 20.3 秒 · 16:9",
-    "ja": "@airina_xyz のファッション作品 · 20.3秒 · 16:9"
+    "ja": "@airina_xyz のファッション作品 · 20.3秒 · 16:9",
+    "zh-TW": "@airina_xyz 的時尚作品 · 20.3 秒 · 16:9"
   },
   "category": "fashion",
   "categoryLabel": {
     "en": "Fashion",
     "zh": "时尚",
-    "ja": "ファッション"
+    "ja": "ファッション",
+    "zh-TW": "時尚"
   },
   "mode": "",
   "duration": "20.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-dinner-on-the-runway/video-ffce540c6d60c8a4.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-dinner-on-the-runway/poster-5e72e4df4d539c4a.jpg"

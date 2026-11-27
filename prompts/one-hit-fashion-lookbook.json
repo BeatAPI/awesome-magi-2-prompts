@@ -4,18 +4,21 @@
   "title": {
     "en": "One Hit fashion lookbook",
     "zh": "One Hit 节拍换装",
-    "ja": "ビートで着替えるルックブック"
+    "ja": "ビートで着替えるルックブック",
+    "zh-TW": "One Hit 節拍換裝"
   },
   "description": {
     "en": "Fashion by @joshesye · 14.8s · 16:9",
     "zh": "@joshesye 的时尚作品 · 14.8 秒 · 16:9",
-    "ja": "@joshesye のファッション作品 · 14.8秒 · 16:9"
+    "ja": "@joshesye のファッション作品 · 14.8秒 · 16:9",
+    "zh-TW": "@joshesye 的時尚作品 · 14.8 秒 · 16:9"
   },
   "category": "fashion",
   "categoryLabel": {
     "en": "Fashion",
     "zh": "时尚",
-    "ja": "ファッション"
+    "ja": "ファッション",
+    "zh-TW": "時尚"
   },
   "mode": "",
   "duration": "14.8s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/one-hit-fashion-lookbook/video-f1e0c9438d44949a.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/one-hit-fashion-lookbook/poster-c81b7ef5193ca285.jpg"

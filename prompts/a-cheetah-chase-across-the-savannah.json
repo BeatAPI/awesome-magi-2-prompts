@@ -4,18 +4,21 @@
   "title": {
     "en": "A cheetah chase across the savannah",
     "zh": "草原猎豹追逐",
-    "ja": "サバンナのチーター追走"
+    "ja": "サバンナのチーター追走",
+    "zh-TW": "草原獵豹追逐"
   },
   "description": {
     "en": "Action by @abulu8 · 20.5s · 21:9",
     "zh": "@abulu8 的动作作品 · 20.5 秒 · 21:9",
-    "ja": "@abulu8 のアクション作品 · 20.5秒 · 21:9"
+    "ja": "@abulu8 のアクション作品 · 20.5秒 · 21:9",
+    "zh-TW": "@abulu8 的動作作品 · 20.5 秒 · 21:9"
   },
   "category": "action",
   "categoryLabel": {
     "en": "Action",
     "zh": "动作",
-    "ja": "アクション"
+    "ja": "アクション",
+    "zh-TW": "動作"
   },
   "mode": "",
   "duration": "20.5s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-cheetah-chase-across-the-savannah/video-8be74a813a1f619e.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-cheetah-chase-across-the-savannah/poster-066fde2dee36a065.jpg"

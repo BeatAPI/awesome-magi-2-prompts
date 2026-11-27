@@ -4,18 +4,21 @@
   "title": {
     "en": "An old-school Hong Kong kung fu sequence",
     "zh": "复古港式功夫片段",
-    "ja": "往年の香港カンフー映画"
+    "ja": "往年の香港カンフー映画",
+    "zh-TW": "復古港式功夫片段"
   },
   "description": {
     "en": "Action by @abulu8 · 30.3s · 16:9",
     "zh": "@abulu8 的动作作品 · 30.3 秒 · 16:9",
-    "ja": "@abulu8 のアクション作品 · 30.3秒 · 16:9"
+    "ja": "@abulu8 のアクション作品 · 30.3秒 · 16:9",
+    "zh-TW": "@abulu8 的動作作品 · 30.3 秒 · 16:9"
   },
   "category": "action",
   "categoryLabel": {
     "en": "Action",
     "zh": "动作",
-    "ja": "アクション"
+    "ja": "アクション",
+    "zh-TW": "動作"
   },
   "mode": "",
   "duration": "30.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/an-old-school-hong-kong-kung-fu-sequence/video-21fc81cf6aa2b6bb.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/an-old-school-hong-kong-kung-fu-sequence/poster-eab013502d55a80c.jpg"

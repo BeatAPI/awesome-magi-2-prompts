@@ -4,18 +4,21 @@
   "title": {
     "en": "A silver-haired runner in hand-drawn animation",
     "zh": "手绘动画里的银发疾跑者",
-    "ja": "手描きアニメの銀髪のランナー"
+    "ja": "手描きアニメの銀髪のランナー",
+    "zh-TW": "手繪動畫裡的銀髮疾跑者"
   },
   "description": {
     "en": "Anime by @yachimat_manga · 25.6s · 16:9",
     "zh": "@yachimat_manga 的日式动画作品 · 25.6 秒 · 16:9",
-    "ja": "@yachimat_manga のアニメ作品 · 25.6秒 · 16:9"
+    "ja": "@yachimat_manga のアニメ作品 · 25.6秒 · 16:9",
+    "zh-TW": "@yachimat_manga 的日式動畫作品 · 25.6 秒 · 16:9"
   },
   "category": "anime",
   "categoryLabel": {
     "en": "Anime",
     "zh": "日式动画",
-    "ja": "アニメ"
+    "ja": "アニメ",
+    "zh-TW": "日式動畫"
   },
   "mode": "",
   "duration": "25.6s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-silver-haired-runner-in-hand-drawn-animation/video-45a628d76f2e6947.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-silver-haired-runner-in-hand-drawn-animation/poster-d93d29218a099c0a.jpg"

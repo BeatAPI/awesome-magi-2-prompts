@@ -4,18 +4,21 @@
   "title": {
     "en": "Two coffees and a folded boarding pass",
     "zh": "两杯咖啡和一张登机牌",
-    "ja": "二杯のコーヒーと搭乗券"
+    "ja": "二杯のコーヒーと搭乗券",
+    "zh-TW": "兩杯咖啡和一張登機牌"
   },
   "description": {
     "en": "Dialogue by @johnAGI168 · 20.3s · 16:9",
     "zh": "@johnAGI168 的对白作品 · 20.3 秒 · 16:9",
-    "ja": "@johnAGI168 の会話劇作品 · 20.3秒 · 16:9"
+    "ja": "@johnAGI168 の会話劇作品 · 20.3秒 · 16:9",
+    "zh-TW": "@johnAGI168 的對白作品 · 20.3 秒 · 16:9"
   },
   "category": "dialogue",
   "categoryLabel": {
     "en": "Dialogue",
     "zh": "对白",
-    "ja": "会話劇"
+    "ja": "会話劇",
+    "zh-TW": "對白"
   },
   "mode": "",
   "duration": "20.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/two-coffees-and-a-folded-boarding-pass/video-9c7e0bae1f1891ee.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/two-coffees-and-a-folded-boarding-pass/poster-7d0f0c3f1122cb76.jpg"

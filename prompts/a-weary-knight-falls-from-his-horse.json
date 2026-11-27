@@ -4,18 +4,21 @@
   "title": {
     "en": "A weary knight falls from his horse",
     "zh": "疲惫骑士坠马的一刻",
-    "ja": "疲れた騎士が馬から落ちる瞬間"
+    "ja": "疲れた騎士が馬から落ちる瞬間",
+    "zh-TW": "疲憊騎士墜馬的一刻"
   },
   "description": {
     "en": "Short films by @Gwsubsa · 15.2s · 16:9",
     "zh": "@Gwsubsa 的剧情短片作品 · 15.2 秒 · 16:9",
-    "ja": "@Gwsubsa の短編映画作品 · 15.2秒 · 16:9"
+    "ja": "@Gwsubsa の短編映画作品 · 15.2秒 · 16:9",
+    "zh-TW": "@Gwsubsa 的劇情短片作品 · 15.2 秒 · 16:9"
   },
   "category": "short-films",
   "categoryLabel": {
     "en": "Short films",
     "zh": "剧情短片",
-    "ja": "短編映画"
+    "ja": "短編映画",
+    "zh-TW": "劇情短片"
   },
   "mode": "",
   "duration": "15.2s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-weary-knight-falls-from-his-horse/video-3f0c93828dee710c.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-weary-knight-falls-from-his-horse/poster-651fa124c68ddecf.jpg"

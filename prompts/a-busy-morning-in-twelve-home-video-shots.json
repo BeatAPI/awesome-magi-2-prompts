@@ -4,18 +4,21 @@
   "title": {
     "en": "A busy morning in twelve home-video shots",
     "zh": "十二个家用镜头里的早晨",
-    "ja": "十二カットで追う慌ただしい朝"
+    "ja": "十二カットで追う慌ただしい朝",
+    "zh-TW": "十二個家用鏡頭裡的早晨"
   },
   "description": {
     "en": "Vlog by @john_my07 · 30.3s · 16:9",
     "zh": "@john_my07 的生活记录作品 · 30.3 秒 · 16:9",
-    "ja": "@john_my07 の日常記録作品 · 30.3秒 · 16:9"
+    "ja": "@john_my07 の日常記録作品 · 30.3秒 · 16:9",
+    "zh-TW": "@john_my07 的生活記錄作品 · 30.3 秒 · 16:9"
   },
   "category": "vlog",
   "categoryLabel": {
     "en": "Vlog",
     "zh": "生活记录",
-    "ja": "日常記録"
+    "ja": "日常記録",
+    "zh-TW": "生活記錄"
   },
   "mode": "",
   "duration": "30.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-busy-morning-in-twelve-home-video-shots/video-f68a446a41b25b74.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-busy-morning-in-twelve-home-video-shots/poster-142876a45c992698.jpg"

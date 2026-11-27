@@ -4,18 +4,21 @@
   "title": {
     "en": "A Christmas greeting on a skyscraper",
     "zh": "摩天楼上的圣诞问候",
-    "ja": "高層ビルに浮かぶクリスマスの挨拶"
+    "ja": "高層ビルに浮かぶクリスマスの挨拶",
+    "zh-TW": "摩天樓上的聖誕問候"
   },
   "description": {
     "en": "Short films by @airina_xyz · 20.3s · 16:9",
     "zh": "@airina_xyz 的剧情短片作品 · 20.3 秒 · 16:9",
-    "ja": "@airina_xyz の短編映画作品 · 20.3秒 · 16:9"
+    "ja": "@airina_xyz の短編映画作品 · 20.3秒 · 16:9",
+    "zh-TW": "@airina_xyz 的劇情短片作品 · 20.3 秒 · 16:9"
   },
   "category": "short-films",
   "categoryLabel": {
     "en": "Short films",
     "zh": "剧情短片",
-    "ja": "短編映画"
+    "ja": "短編映画",
+    "zh-TW": "劇情短片"
   },
   "mode": "",
   "duration": "20.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-christmas-greeting-on-a-skyscraper/video-940f2e73e89fa855.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-christmas-greeting-on-a-skyscraper/poster-961269a3f087c1a8.jpg"

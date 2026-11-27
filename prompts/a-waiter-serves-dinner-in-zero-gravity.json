@@ -4,18 +4,21 @@
   "title": {
     "en": "A waiter serves dinner in zero gravity",
     "zh": "失重餐厅里的服务员",
-    "ja": "無重力レストランの給仕"
+    "ja": "無重力レストランの給仕",
+    "zh-TW": "失重餐廳裡的服務員"
   },
   "description": {
     "en": "Comedy by @airina_xyz · 30.2s · 16:9",
     "zh": "@airina_xyz 的喜剧作品 · 30.2 秒 · 16:9",
-    "ja": "@airina_xyz のコメディ作品 · 30.2秒 · 16:9"
+    "ja": "@airina_xyz のコメディ作品 · 30.2秒 · 16:9",
+    "zh-TW": "@airina_xyz 的喜劇作品 · 30.2 秒 · 16:9"
   },
   "category": "comedy",
   "categoryLabel": {
     "en": "Comedy",
     "zh": "喜剧",
-    "ja": "コメディ"
+    "ja": "コメディ",
+    "zh-TW": "喜劇"
   },
   "mode": "",
   "duration": "30.2s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-waiter-serves-dinner-in-zero-gravity/video-66876884752564ae.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-waiter-serves-dinner-in-zero-gravity/poster-473b2556eec80e3f.jpg"

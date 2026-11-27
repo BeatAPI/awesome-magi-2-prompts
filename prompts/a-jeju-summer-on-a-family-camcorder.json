@@ -4,18 +4,21 @@
   "title": {
     "en": "A Jeju summer on a family camcorder",
     "zh": "家用摄像机里的济州岛之夏",
-    "ja": "家庭用ビデオで撮る済州島の夏"
+    "ja": "家庭用ビデオで撮る済州島の夏",
+    "zh-TW": "家用攝像機裡的濟州島之夏"
   },
   "description": {
     "en": "Vlog by @SimplyAnnisa · 30.2s · 16:9",
     "zh": "@SimplyAnnisa 的生活记录作品 · 30.2 秒 · 16:9",
-    "ja": "@SimplyAnnisa の日常記録作品 · 30.2秒 · 16:9"
+    "ja": "@SimplyAnnisa の日常記録作品 · 30.2秒 · 16:9",
+    "zh-TW": "@SimplyAnnisa 的生活記錄作品 · 30.2 秒 · 16:9"
   },
   "category": "vlog",
   "categoryLabel": {
     "en": "Vlog",
     "zh": "生活记录",
-    "ja": "日常記録"
+    "ja": "日常記録",
+    "zh-TW": "生活記錄"
   },
   "mode": "",
   "duration": "30.2s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-jeju-summer-on-a-family-camcorder/video-041a8c4c6d662dc9.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-jeju-summer-on-a-family-camcorder/poster-c31b628da1561492.jpg"

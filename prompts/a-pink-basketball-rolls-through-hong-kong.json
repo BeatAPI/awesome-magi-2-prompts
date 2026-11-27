@@ -4,18 +4,21 @@
   "title": {
     "en": "A pink basketball rolls through Hong Kong",
     "zh": "粉色篮球穿过香港街市",
-    "ja": "香港の市場を転がるピンクのボール"
+    "ja": "香港の市場を転がるピンクのボール",
+    "zh-TW": "粉色籃球穿過香港街市"
   },
   "description": {
     "en": "Animation by @samiphere · 30.2s · 16:9",
     "zh": "@samiphere 的动画作品 · 30.2 秒 · 16:9",
-    "ja": "@samiphere のアニメーション作品 · 30.2秒 · 16:9"
+    "ja": "@samiphere のアニメーション作品 · 30.2秒 · 16:9",
+    "zh-TW": "@samiphere 的動畫作品 · 30.2 秒 · 16:9"
   },
   "category": "animation",
   "categoryLabel": {
     "en": "Animation",
     "zh": "动画",
-    "ja": "アニメーション"
+    "ja": "アニメーション",
+    "zh-TW": "動畫"
   },
   "mode": "",
   "duration": "30.2s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-pink-basketball-rolls-through-hong-kong/video-15557505643e0224.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-pink-basketball-rolls-through-hong-kong/poster-bad06fb1fb0cc14b.jpg"

@@ -4,18 +4,21 @@
   "title": {
     "en": "A quiet cup of noodles in anime",
     "zh": "动画里的一杯泡面",
-    "ja": "アニメで描くカップ麺"
+    "ja": "アニメで描くカップ麺",
+    "zh-TW": "動畫裡的一杯泡麵"
   },
   "description": {
     "en": "Anime by @studio_oneroom · 17.1s · 16:9",
     "zh": "@studio_oneroom 的日式动画作品 · 17.1 秒 · 16:9",
-    "ja": "@studio_oneroom のアニメ作品 · 17.1秒 · 16:9"
+    "ja": "@studio_oneroom のアニメ作品 · 17.1秒 · 16:9",
+    "zh-TW": "@studio_oneroom 的日式動畫作品 · 17.1 秒 · 16:9"
   },
   "category": "anime",
   "categoryLabel": {
     "en": "Anime",
     "zh": "日式动画",
-    "ja": "アニメ"
+    "ja": "アニメ",
+    "zh-TW": "日式動畫"
   },
   "mode": "",
   "duration": "17.1s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-quiet-cup-of-noodles-in-anime/video-12940c144831a0e4.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-quiet-cup-of-noodles-in-anime/poster-371fe005b2b15db1.jpg"

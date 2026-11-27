@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-hero.webp" alt="MAGI-2 Video Prompt Gallery by BeatAPI" width="100%" />
+</p>
+
 # Awesome MAGI-2 Prompts
 
 Watch the clip, open the creator’s prompt, and follow the source for storyboards and reference inputs.
@@ -5,6 +9,10 @@ Watch the clip, open the creator’s prompt, and follow the source for storyboar
 [简体中文](./README.zh-CN.md) · [Browse all 100 cases](./prompts/README.md) · [MAGI-2 API](https://beatapi.io/magi-2-api) · [Submit a case](https://github.com/BeatAPI/awesome-magi-2-prompts/issues/new?template=submit-a-case.yml)
 
 These examples use the flagship MAGI-2 from Sand.ai. Prompts retain the language shared by their creators. Some call for reference images, footage or storyboards in the source thread.
+
+Start with [two lines of dialogue at a chess table](./prompts/use-cases/dialogue.md#two-chess-players-and-a-familiar-trap) to study native sound. For timed cuts, try the [beat-synced fashion lookbook](./prompts/use-cases/fashion.md#one-hit-fashion-lookbook). The [castle sequence](./prompts/use-cases/fantasy.md#the-gears-inside-a-countryside-castle) shows how its creator assigns separate roles to a storyboard and a location reference.
+
+## Browse by use case
 
 [Action (9)](./prompts/use-cases/action.md) · [Short films (12)](./prompts/use-cases/short-films.md) · [Advertising (4)](./prompts/use-cases/advertising.md) · [Dialogue (4)](./prompts/use-cases/dialogue.md) · [Music video (1)](./prompts/use-cases/music-video.md) · [Animation (16)](./prompts/use-cases/animation.md) · [Fashion (3)](./prompts/use-cases/fashion.md) · [Comedy (14)](./prompts/use-cases/comedy.md) · [Anime (9)](./prompts/use-cases/anime.md) · [Fantasy (18)](./prompts/use-cases/fantasy.md) · [Horror (4)](./prompts/use-cases/horror.md) · [Vlog (4)](./prompts/use-cases/vlog.md) · [Gameplay (1)](./prompts/use-cases/gameplay.md) · [Dance (1)](./prompts/use-cases/dance.md)
 

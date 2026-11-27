@@ -4,18 +4,21 @@
   "title": {
     "en": "A master chef's food commercial",
     "zh": "主厨的美食广告",
-    "ja": "シェフが魅せる料理CM"
+    "ja": "シェフが魅せる料理CM",
+    "zh-TW": "主廚的美食廣告"
   },
   "description": {
     "en": "Advertising by @ChillaiKalan__ · 15.2s · 16:9",
     "zh": "@ChillaiKalan__ 的广告作品 · 15.2 秒 · 16:9",
-    "ja": "@ChillaiKalan__ の広告作品 · 15.2秒 · 16:9"
+    "ja": "@ChillaiKalan__ の広告作品 · 15.2秒 · 16:9",
+    "zh-TW": "@ChillaiKalan__ 的廣告作品 · 15.2 秒 · 16:9"
   },
   "category": "advertising",
   "categoryLabel": {
     "en": "Advertising",
     "zh": "广告",
-    "ja": "広告"
+    "ja": "広告",
+    "zh-TW": "廣告"
   },
   "mode": "",
   "duration": "15.2s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-master-chef-s-food-commercial/video-12c6eb84317306a8.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-master-chef-s-food-commercial/poster-774c7715594750aa.jpg"

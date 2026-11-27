@@ -4,18 +4,21 @@
   "title": {
     "en": "An afternoon at a Japanese school baseball field",
     "zh": "日本校园棒球场的午后",
-    "ja": "学校の野球場の午後"
+    "ja": "学校の野球場の午後",
+    "zh-TW": "日本校園棒球場的午後"
   },
   "description": {
     "en": "Short films by @TanLuAI · 30.2s · 16:9",
     "zh": "@TanLuAI 的剧情短片作品 · 30.2 秒 · 16:9",
-    "ja": "@TanLuAI の短編映画作品 · 30.2秒 · 16:9"
+    "ja": "@TanLuAI の短編映画作品 · 30.2秒 · 16:9",
+    "zh-TW": "@TanLuAI 的劇情短片作品 · 30.2 秒 · 16:9"
   },
   "category": "short-films",
   "categoryLabel": {
     "en": "Short films",
     "zh": "剧情短片",
-    "ja": "短編映画"
+    "ja": "短編映画",
+    "zh-TW": "劇情短片"
   },
   "mode": "",
   "duration": "30.2s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/an-afternoon-at-a-japanese-school-baseball-field/video-ff1668037585426c.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/an-afternoon-at-a-japanese-school-baseball-field/poster-d920a3ed78f1cdd1.jpg"

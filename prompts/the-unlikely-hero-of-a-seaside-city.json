@@ -4,18 +4,21 @@
   "title": {
     "en": "The unlikely hero of a seaside city",
     "zh": "海滨小城里的意外英雄",
-    "ja": "海辺の街の思いがけない英雄"
+    "ja": "海辺の街の思いがけない英雄",
+    "zh-TW": "海濱小城裡的意外英雄"
   },
   "description": {
     "en": "Animation by @AIwithkhan · 30.1s · 16:9",
     "zh": "@AIwithkhan 的动画作品 · 30.1 秒 · 16:9",
-    "ja": "@AIwithkhan のアニメーション作品 · 30.1秒 · 16:9"
+    "ja": "@AIwithkhan のアニメーション作品 · 30.1秒 · 16:9",
+    "zh-TW": "@AIwithkhan 的動畫作品 · 30.1 秒 · 16:9"
   },
   "category": "animation",
   "categoryLabel": {
     "en": "Animation",
     "zh": "动画",
-    "ja": "アニメーション"
+    "ja": "アニメーション",
+    "zh-TW": "動畫"
   },
   "mode": "",
   "duration": "30.1s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-unlikely-hero-of-a-seaside-city/video-703acaba5e6d830d.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-unlikely-hero-of-a-seaside-city/poster-8b4ec5eb8799ce45.jpg"

@@ -4,18 +4,21 @@
   "title": {
     "en": "A city escape and a superhero reveal",
     "zh": "逃离城市后的英雄变装",
-    "ja": "街からの脱出とヒーローの変身"
+    "ja": "街からの脱出とヒーローの変身",
+    "zh-TW": "逃離城市後的英雄變裝"
   },
   "description": {
     "en": "Fantasy by @Gwsubsa · 15.2s · 16:9",
     "zh": "@Gwsubsa 的奇幻作品 · 15.2 秒 · 16:9",
-    "ja": "@Gwsubsa のファンタジー作品 · 15.2秒 · 16:9"
+    "ja": "@Gwsubsa のファンタジー作品 · 15.2秒 · 16:9",
+    "zh-TW": "@Gwsubsa 的奇幻作品 · 15.2 秒 · 16:9"
   },
   "category": "fantasy",
   "categoryLabel": {
     "en": "Fantasy",
     "zh": "奇幻",
-    "ja": "ファンタジー"
+    "ja": "ファンタジー",
+    "zh-TW": "奇幻"
   },
   "mode": "",
   "duration": "15.2s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-city-escape-and-a-superhero-reveal/video-8134113ffa3aaad1.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-city-escape-and-a-superhero-reveal/poster-53cbde8cbffb8071.jpg"

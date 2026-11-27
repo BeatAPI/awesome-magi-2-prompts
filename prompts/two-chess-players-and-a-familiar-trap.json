@@ -4,18 +4,21 @@
   "title": {
     "en": "Two chess players and a familiar trap",
     "zh": "公园棋桌上的老对手",
-    "ja": "公園のチェス仲間"
+    "ja": "公園のチェス仲間",
+    "zh-TW": "公園棋桌上的老對手"
   },
   "description": {
     "en": "Dialogue by @HelmyPad · 10.1s · 9:16",
     "zh": "@HelmyPad 的对白作品 · 10.1 秒 · 9:16",
-    "ja": "@HelmyPad の会話劇作品 · 10.1秒 · 9:16"
+    "ja": "@HelmyPad の会話劇作品 · 10.1秒 · 9:16",
+    "zh-TW": "@HelmyPad 的對白作品 · 10.1 秒 · 9:16"
   },
   "category": "dialogue",
   "categoryLabel": {
     "en": "Dialogue",
     "zh": "对白",
-    "ja": "会話劇"
+    "ja": "会話劇",
+    "zh-TW": "對白"
   },
   "mode": "",
   "duration": "10.1s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/two-chess-players-and-a-familiar-trap/video-6f39b6d6e176c36a.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/two-chess-players-and-a-familiar-trap/poster-faf1ee659d4a2278.jpg"

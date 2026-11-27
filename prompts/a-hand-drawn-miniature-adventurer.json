@@ -4,18 +4,21 @@
   "title": {
     "en": "A hand-drawn miniature adventurer",
     "zh": "手绘迷你冒险家",
-    "ja": "手描きの小さな冒険家"
+    "ja": "手描きの小さな冒険家",
+    "zh-TW": "手繪迷你冒險家"
   },
   "description": {
     "en": "Anime by @john_my07 · 30.3s · 16:9",
     "zh": "@john_my07 的日式动画作品 · 30.3 秒 · 16:9",
-    "ja": "@john_my07 のアニメ作品 · 30.3秒 · 16:9"
+    "ja": "@john_my07 のアニメ作品 · 30.3秒 · 16:9",
+    "zh-TW": "@john_my07 的日式動畫作品 · 30.3 秒 · 16:9"
   },
   "category": "anime",
   "categoryLabel": {
     "en": "Anime",
     "zh": "日式动画",
-    "ja": "アニメ"
+    "ja": "アニメ",
+    "zh-TW": "日式動畫"
   },
   "mode": "",
   "duration": "30.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-hand-drawn-miniature-adventurer/video-8aed92c414134ac6.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-hand-drawn-miniature-adventurer/poster-bc298cafaa8013a1.jpg"

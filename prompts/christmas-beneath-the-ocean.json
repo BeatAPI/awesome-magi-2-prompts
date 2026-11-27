@@ -4,18 +4,21 @@
   "title": {
     "en": "Christmas beneath the ocean",
     "zh": "海底圣诞节",
-    "ja": "海の底のクリスマス"
+    "ja": "海の底のクリスマス",
+    "zh-TW": "海底聖誕節"
   },
   "description": {
     "en": "Fantasy by @airina_xyz · 20.3s · 16:9",
     "zh": "@airina_xyz 的奇幻作品 · 20.3 秒 · 16:9",
-    "ja": "@airina_xyz のファンタジー作品 · 20.3秒 · 16:9"
+    "ja": "@airina_xyz のファンタジー作品 · 20.3秒 · 16:9",
+    "zh-TW": "@airina_xyz 的奇幻作品 · 20.3 秒 · 16:9"
   },
   "category": "fantasy",
   "categoryLabel": {
     "en": "Fantasy",
     "zh": "奇幻",
-    "ja": "ファンタジー"
+    "ja": "ファンタジー",
+    "zh-TW": "奇幻"
   },
   "mode": "",
   "duration": "20.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-beneath-the-ocean/video-1646fcd7ac24c4a7.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-beneath-the-ocean/poster-e94acce6fb8c4304.jpg"

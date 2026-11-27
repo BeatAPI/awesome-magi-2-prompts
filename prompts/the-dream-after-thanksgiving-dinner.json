@@ -4,18 +4,21 @@
   "title": {
     "en": "The dream after Thanksgiving dinner",
     "zh": "感恩节晚餐后的一场梦",
-    "ja": "感謝祭の夕食後の夢"
+    "ja": "感謝祭の夕食後の夢",
+    "zh-TW": "感恩節晚餐後的一場夢"
   },
   "description": {
     "en": "Fantasy by @airina_xyz · 20.3s · 16:9",
     "zh": "@airina_xyz 的奇幻作品 · 20.3 秒 · 16:9",
-    "ja": "@airina_xyz のファンタジー作品 · 20.3秒 · 16:9"
+    "ja": "@airina_xyz のファンタジー作品 · 20.3秒 · 16:9",
+    "zh-TW": "@airina_xyz 的奇幻作品 · 20.3 秒 · 16:9"
   },
   "category": "fantasy",
   "categoryLabel": {
     "en": "Fantasy",
     "zh": "奇幻",
-    "ja": "ファンタジー"
+    "ja": "ファンタジー",
+    "zh-TW": "奇幻"
   },
   "mode": "",
   "duration": "20.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-dream-after-thanksgiving-dinner/video-9d039245d304971d.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-dream-after-thanksgiving-dinner/poster-43b1c8e533fe935a.jpg"

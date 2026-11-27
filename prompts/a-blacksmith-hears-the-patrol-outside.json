@@ -4,18 +4,21 @@
   "title": {
     "en": "A blacksmith hears the patrol outside",
     "zh": "铁匠听见门外的巡逻声",
-    "ja": "鍛冶屋が聞いた巡回の足音"
+    "ja": "鍛冶屋が聞いた巡回の足音",
+    "zh-TW": "鐵匠聽見門外的巡邏聲"
   },
   "description": {
     "en": "Short films by @HarrysKomi · 26.6s · 16:9",
     "zh": "@HarrysKomi 的剧情短片作品 · 26.6 秒 · 16:9",
-    "ja": "@HarrysKomi の短編映画作品 · 26.6秒 · 16:9"
+    "ja": "@HarrysKomi の短編映画作品 · 26.6秒 · 16:9",
+    "zh-TW": "@HarrysKomi 的劇情短片作品 · 26.6 秒 · 16:9"
   },
   "category": "short-films",
   "categoryLabel": {
     "en": "Short films",
     "zh": "剧情短片",
-    "ja": "短編映画"
+    "ja": "短編映画",
+    "zh-TW": "劇情短片"
   },
   "mode": "",
   "duration": "26.6s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-blacksmith-hears-the-patrol-outside/video-cb2400b220a50919.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-blacksmith-hears-the-patrol-outside/poster-cc0ffc53904c96a9.jpg"

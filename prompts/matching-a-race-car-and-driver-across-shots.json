@@ -4,18 +4,21 @@
   "title": {
     "en": "Matching a race car and driver across shots",
     "zh": "赛车与车手的跨镜头一致性",
-    "ja": "カットをまたぐレーサーと車の連続性"
+    "ja": "カットをまたぐレーサーと車の連続性",
+    "zh-TW": "賽車與車手的跨鏡頭一致性"
   },
   "description": {
     "en": "Advertising by @magiai_hq · 29.9s · 16:9",
     "zh": "@magiai_hq 的广告作品 · 29.9 秒 · 16:9",
-    "ja": "@magiai_hq の広告作品 · 29.9秒 · 16:9"
+    "ja": "@magiai_hq の広告作品 · 29.9秒 · 16:9",
+    "zh-TW": "@magiai_hq 的廣告作品 · 29.9 秒 · 16:9"
   },
   "category": "advertising",
   "categoryLabel": {
     "en": "Advertising",
     "zh": "广告",
-    "ja": "広告"
+    "ja": "広告",
+    "zh-TW": "廣告"
   },
   "mode": "",
   "duration": "29.9s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/matching-a-race-car-and-driver-across-shots/video-c87cf4d96d938460.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/matching-a-race-car-and-driver-across-shots/poster-97f46d9b6f41d0a6.jpg"

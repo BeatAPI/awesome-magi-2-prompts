@@ -4,18 +4,21 @@
   "title": {
     "en": "Robot boxing in an industrial arena",
     "zh": "工业竞技场里的机器人拳击",
-    "ja": "工業アリーナのロボットボクシング"
+    "ja": "工業アリーナのロボットボクシング",
+    "zh-TW": "工業競技場裡的機器人拳擊"
   },
   "description": {
     "en": "Action by @VirgowatiShema · 17.7s · 16:9",
     "zh": "@VirgowatiShema 的动作作品 · 17.7 秒 · 16:9",
-    "ja": "@VirgowatiShema のアクション作品 · 17.7秒 · 16:9"
+    "ja": "@VirgowatiShema のアクション作品 · 17.7秒 · 16:9",
+    "zh-TW": "@VirgowatiShema 的動作作品 · 17.7 秒 · 16:9"
   },
   "category": "action",
   "categoryLabel": {
     "en": "Action",
     "zh": "动作",
-    "ja": "アクション"
+    "ja": "アクション",
+    "zh-TW": "動作"
   },
   "mode": "",
   "duration": "17.7s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/robot-boxing-in-an-industrial-arena/video-60842de90fbe8040.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/robot-boxing-in-an-industrial-arena/poster-b38c20bd7e369a18.jpg"

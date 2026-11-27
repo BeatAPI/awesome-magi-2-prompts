@@ -4,18 +4,21 @@
   "title": {
     "en": "An encounter at the Colosseum",
     "zh": "斗兽场里的意外相遇",
-    "ja": "コロッセオでの遭遇"
+    "ja": "コロッセオでの遭遇",
+    "zh-TW": "鬥獸場裡的意外相遇"
   },
   "description": {
     "en": "Fantasy by @MinaminAiXX · 15.3s · 16:9",
     "zh": "@MinaminAiXX 的奇幻作品 · 15.3 秒 · 16:9",
-    "ja": "@MinaminAiXX のファンタジー作品 · 15.3秒 · 16:9"
+    "ja": "@MinaminAiXX のファンタジー作品 · 15.3秒 · 16:9",
+    "zh-TW": "@MinaminAiXX 的奇幻作品 · 15.3 秒 · 16:9"
   },
   "category": "fantasy",
   "categoryLabel": {
     "en": "Fantasy",
     "zh": "奇幻",
-    "ja": "ファンタジー"
+    "ja": "ファンタジー",
+    "zh-TW": "奇幻"
   },
   "mode": "",
   "duration": "15.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/an-encounter-at-the-colosseum/video-32884145ec1e4350.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/an-encounter-at-the-colosseum/poster-9b9364a10fb4953f.jpg"

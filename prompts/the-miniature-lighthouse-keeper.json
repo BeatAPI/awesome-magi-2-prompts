@@ -4,18 +4,21 @@
   "title": {
     "en": "The miniature lighthouse keeper",
     "zh": "微缩世界的守塔人",
-    "ja": "小さな世界の灯台守"
+    "ja": "小さな世界の灯台守",
+    "zh-TW": "微縮世界的守塔人"
   },
   "description": {
     "en": "Animation by @Gwsubsa · 20.3s · 16:9",
     "zh": "@Gwsubsa 的动画作品 · 20.3 秒 · 16:9",
-    "ja": "@Gwsubsa のアニメーション作品 · 20.3秒 · 16:9"
+    "ja": "@Gwsubsa のアニメーション作品 · 20.3秒 · 16:9",
+    "zh-TW": "@Gwsubsa 的動畫作品 · 20.3 秒 · 16:9"
   },
   "category": "animation",
   "categoryLabel": {
     "en": "Animation",
     "zh": "动画",
-    "ja": "アニメーション"
+    "ja": "アニメーション",
+    "zh-TW": "動畫"
   },
   "mode": "",
   "duration": "20.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-miniature-lighthouse-keeper/video-797938e0e0d00b57.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-miniature-lighthouse-keeper/poster-e8c57f4ddd898a68.jpg"

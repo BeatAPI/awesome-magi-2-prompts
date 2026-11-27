@@ -4,18 +4,21 @@
   "title": {
     "en": "The city bows down for a Parisian coffee",
     "zh": "巴黎街头的咖啡时刻",
-    "ja": "パリの街角のコーヒータイム"
+    "ja": "パリの街角のコーヒータイム",
+    "zh-TW": "巴黎街頭的咖啡時刻"
   },
   "description": {
     "en": "Fashion by @Ciri_ai · 22.6s · 16:9",
     "zh": "@Ciri_ai 的时尚作品 · 22.6 秒 · 16:9",
-    "ja": "@Ciri_ai のファッション作品 · 22.6秒 · 16:9"
+    "ja": "@Ciri_ai のファッション作品 · 22.6秒 · 16:9",
+    "zh-TW": "@Ciri_ai 的時尚作品 · 22.6 秒 · 16:9"
   },
   "category": "fashion",
   "categoryLabel": {
     "en": "Fashion",
     "zh": "时尚",
-    "ja": "ファッション"
+    "ja": "ファッション",
+    "zh-TW": "時尚"
   },
   "mode": "",
   "duration": "22.6s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-city-bows-down-for-a-parisian-coffee/video-5fa6196093b8a705.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-city-bows-down-for-a-parisian-coffee/poster-c272a60add936e6a.jpg"

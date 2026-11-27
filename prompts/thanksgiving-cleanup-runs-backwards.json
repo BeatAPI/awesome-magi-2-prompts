@@ -4,18 +4,21 @@
   "title": {
     "en": "Thanksgiving cleanup runs backwards",
     "zh": "倒放的感恩节餐桌",
-    "ja": "逆再生される感謝祭の食卓"
+    "ja": "逆再生される感謝祭の食卓",
+    "zh-TW": "倒放的感恩節餐桌"
   },
   "description": {
     "en": "Comedy by @airina_xyz · 20.3s · 16:9",
     "zh": "@airina_xyz 的喜剧作品 · 20.3 秒 · 16:9",
-    "ja": "@airina_xyz のコメディ作品 · 20.3秒 · 16:9"
+    "ja": "@airina_xyz のコメディ作品 · 20.3秒 · 16:9",
+    "zh-TW": "@airina_xyz 的喜劇作品 · 20.3 秒 · 16:9"
   },
   "category": "comedy",
   "categoryLabel": {
     "en": "Comedy",
     "zh": "喜剧",
-    "ja": "コメディ"
+    "ja": "コメディ",
+    "zh-TW": "喜劇"
   },
   "mode": "",
   "duration": "20.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-cleanup-runs-backwards/video-5d273ac75a655523.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-cleanup-runs-backwards/poster-631f9b28c7b2f5c9.jpg"

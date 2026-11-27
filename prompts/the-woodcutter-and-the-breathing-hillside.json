@@ -4,18 +4,21 @@
   "title": {
     "en": "The woodcutter and the breathing hillside",
     "zh": "樵夫与会呼吸的山丘",
-    "ja": "木こりと呼吸する丘"
+    "ja": "木こりと呼吸する丘",
+    "zh-TW": "樵夫與會呼吸的山丘"
   },
   "description": {
     "en": "Fantasy by @HarrysKomi · 22.6s · 16:9",
     "zh": "@HarrysKomi 的奇幻作品 · 22.6 秒 · 16:9",
-    "ja": "@HarrysKomi のファンタジー作品 · 22.6秒 · 16:9"
+    "ja": "@HarrysKomi のファンタジー作品 · 22.6秒 · 16:9",
+    "zh-TW": "@HarrysKomi 的奇幻作品 · 22.6 秒 · 16:9"
   },
   "category": "fantasy",
   "categoryLabel": {
     "en": "Fantasy",
     "zh": "奇幻",
-    "ja": "ファンタジー"
+    "ja": "ファンタジー",
+    "zh-TW": "奇幻"
   },
   "mode": "",
   "duration": "22.6s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-woodcutter-and-the-breathing-hillside/video-084f05ecac73b10c.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-woodcutter-and-the-breathing-hillside/poster-53f8013b7e0b4245.jpg"

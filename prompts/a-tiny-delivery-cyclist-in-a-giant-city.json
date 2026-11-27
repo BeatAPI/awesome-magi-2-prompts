@@ -4,18 +4,21 @@
   "title": {
     "en": "A tiny delivery cyclist in a giant city",
     "zh": "巨型城市里的迷你配送员",
-    "ja": "巨大都市の小さな配達員"
+    "ja": "巨大都市の小さな配達員",
+    "zh-TW": "巨型城市裡的迷你配送員"
   },
   "description": {
     "en": "Animation by @AIwithSynthia · 30.3s · 16:9",
     "zh": "@AIwithSynthia 的动画作品 · 30.3 秒 · 16:9",
-    "ja": "@AIwithSynthia のアニメーション作品 · 30.3秒 · 16:9"
+    "ja": "@AIwithSynthia のアニメーション作品 · 30.3秒 · 16:9",
+    "zh-TW": "@AIwithSynthia 的動畫作品 · 30.3 秒 · 16:9"
   },
   "category": "animation",
   "categoryLabel": {
     "en": "Animation",
     "zh": "动画",
-    "ja": "アニメーション"
+    "ja": "アニメーション",
+    "zh-TW": "動畫"
   },
   "mode": "",
   "duration": "30.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-tiny-delivery-cyclist-in-a-giant-city/video-056aab4c508a8437.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-tiny-delivery-cyclist-in-a-giant-city/poster-bf6911323d4d0bf9.jpg"

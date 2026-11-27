@@ -4,18 +4,21 @@
   "title": {
     "en": "A miniature explorer in a live-action city",
     "zh": "迷你探险家闯入实拍城市",
-    "ja": "実写の街の小さな探検家"
+    "ja": "実写の街の小さな探検家",
+    "zh-TW": "迷你探險家闖入實拍城市"
   },
   "description": {
     "en": "Animation by @john_my07 · 30.3s · 16:9",
     "zh": "@john_my07 的动画作品 · 30.3 秒 · 16:9",
-    "ja": "@john_my07 のアニメーション作品 · 30.3秒 · 16:9"
+    "ja": "@john_my07 のアニメーション作品 · 30.3秒 · 16:9",
+    "zh-TW": "@john_my07 的動畫作品 · 30.3 秒 · 16:9"
   },
   "category": "animation",
   "categoryLabel": {
     "en": "Animation",
     "zh": "动画",
-    "ja": "アニメーション"
+    "ja": "アニメーション",
+    "zh-TW": "動畫"
   },
   "mode": "",
   "duration": "30.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-miniature-explorer-in-a-live-action-city/video-a72a773dd191e438.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-miniature-explorer-in-a-live-action-city/poster-8766f20fb1c666bd.jpg"

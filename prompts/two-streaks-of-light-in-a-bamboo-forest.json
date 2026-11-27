@@ -4,18 +4,21 @@
   "title": {
     "en": "Two streaks of light in a bamboo forest",
     "zh": "竹林里的两道光",
-    "ja": "竹林を走る二筋の光"
+    "ja": "竹林を走る二筋の光",
+    "zh-TW": "竹林裡的兩道光"
   },
   "description": {
     "en": "Fantasy by @HarrysKomi · 18.8s · 16:9",
     "zh": "@HarrysKomi 的奇幻作品 · 18.8 秒 · 16:9",
-    "ja": "@HarrysKomi のファンタジー作品 · 18.8秒 · 16:9"
+    "ja": "@HarrysKomi のファンタジー作品 · 18.8秒 · 16:9",
+    "zh-TW": "@HarrysKomi 的奇幻作品 · 18.8 秒 · 16:9"
   },
   "category": "fantasy",
   "categoryLabel": {
     "en": "Fantasy",
     "zh": "奇幻",
-    "ja": "ファンタジー"
+    "ja": "ファンタジー",
+    "zh-TW": "奇幻"
   },
   "mode": "",
   "duration": "18.8s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/two-streaks-of-light-in-a-bamboo-forest/video-c067a8c34baa3921.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/two-streaks-of-light-in-a-bamboo-forest/poster-fe72ce2159a2dc9c.jpg"

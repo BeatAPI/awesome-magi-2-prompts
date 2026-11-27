@@ -4,18 +4,21 @@
   "title": {
     "en": "An FPV flight through the age of dinosaurs",
     "zh": "飞越恐龙时代",
-    "ja": "恐竜時代を飛ぶFPV"
+    "ja": "恐竜時代を飛ぶFPV",
+    "zh-TW": "飛越恐龍時代"
   },
   "description": {
     "en": "Action by @abulu8 · 30.3s · 16:9",
     "zh": "@abulu8 的动作作品 · 30.3 秒 · 16:9",
-    "ja": "@abulu8 のアクション作品 · 30.3秒 · 16:9"
+    "ja": "@abulu8 のアクション作品 · 30.3秒 · 16:9",
+    "zh-TW": "@abulu8 的動作作品 · 30.3 秒 · 16:9"
   },
   "category": "action",
   "categoryLabel": {
     "en": "Action",
     "zh": "动作",
-    "ja": "アクション"
+    "ja": "アクション",
+    "zh-TW": "動作"
   },
   "mode": "",
   "duration": "30.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/an-fpv-flight-through-the-age-of-dinosaurs/video-93c6cd991b4d13b2.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/an-fpv-flight-through-the-age-of-dinosaurs/poster-7d435b8104ad509d.jpg"

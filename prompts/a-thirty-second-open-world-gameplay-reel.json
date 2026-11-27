@@ -4,18 +4,21 @@
   "title": {
     "en": "A thirty-second open-world gameplay reel",
     "zh": "三十秒开放世界游戏演示",
-    "ja": "三十秒のオープンワールドゲーム映像"
+    "ja": "三十秒のオープンワールドゲーム映像",
+    "zh-TW": "三十秒開放世界遊戲演示"
   },
   "description": {
     "en": "Gameplay by @mehvishs25 · 30.3s · 16:9",
     "zh": "@mehvishs25 的游戏作品 · 30.3 秒 · 16:9",
-    "ja": "@mehvishs25 のゲーム作品 · 30.3秒 · 16:9"
+    "ja": "@mehvishs25 のゲーム作品 · 30.3秒 · 16:9",
+    "zh-TW": "@mehvishs25 的遊戲作品 · 30.3 秒 · 16:9"
   },
   "category": "gameplay",
   "categoryLabel": {
     "en": "Gameplay",
     "zh": "游戏",
-    "ja": "ゲーム"
+    "ja": "ゲーム",
+    "zh-TW": "遊戲"
   },
   "mode": "",
   "duration": "30.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-thirty-second-open-world-gameplay-reel/video-706804173e5007d1.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-thirty-second-open-world-gameplay-reel/poster-1bef96a736434c9d.jpg"

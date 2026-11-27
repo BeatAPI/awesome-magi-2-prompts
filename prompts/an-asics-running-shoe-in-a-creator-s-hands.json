@@ -4,18 +4,21 @@
   "title": {
     "en": "An ASICS running shoe in a creator's hands",
     "zh": "跑者手中的 ASICS 跑鞋",
-    "ja": "ランナーが紹介するASICSの一足"
+    "ja": "ランナーが紹介するASICSの一足",
+    "zh-TW": "跑者手中的 ASICS 跑鞋"
   },
   "description": {
     "en": "Advertising by @Sheldon056 · 30.2s · 9:16",
     "zh": "@Sheldon056 的广告作品 · 30.2 秒 · 9:16",
-    "ja": "@Sheldon056 の広告作品 · 30.2秒 · 9:16"
+    "ja": "@Sheldon056 の広告作品 · 30.2秒 · 9:16",
+    "zh-TW": "@Sheldon056 的廣告作品 · 30.2 秒 · 9:16"
   },
   "category": "advertising",
   "categoryLabel": {
     "en": "Advertising",
     "zh": "广告",
-    "ja": "広告"
+    "ja": "広告",
+    "zh-TW": "廣告"
   },
   "mode": "",
   "duration": "30.2s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/an-asics-running-shoe-in-a-creator-s-hands/video-3bbb2f436e24bbfd.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/an-asics-running-shoe-in-a-creator-s-hands/poster-2578547704f3fec2.jpg"

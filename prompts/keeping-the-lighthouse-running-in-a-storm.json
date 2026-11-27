@@ -4,18 +4,21 @@
   "title": {
     "en": "Keeping the lighthouse running in a storm",
     "zh": "风暴中守住灯塔",
-    "ja": "嵐の中で灯台を守る"
+    "ja": "嵐の中で灯台を守る",
+    "zh-TW": "風暴中守住燈塔"
   },
   "description": {
     "en": "Short films by @johnAGI168 · 30.2s · 16:9",
     "zh": "@johnAGI168 的剧情短片作品 · 30.2 秒 · 16:9",
-    "ja": "@johnAGI168 の短編映画作品 · 30.2秒 · 16:9"
+    "ja": "@johnAGI168 の短編映画作品 · 30.2秒 · 16:9",
+    "zh-TW": "@johnAGI168 的劇情短片作品 · 30.2 秒 · 16:9"
   },
   "category": "short-films",
   "categoryLabel": {
     "en": "Short films",
     "zh": "剧情短片",
-    "ja": "短編映画"
+    "ja": "短編映画",
+    "zh-TW": "劇情短片"
   },
   "mode": "",
   "duration": "30.2s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/keeping-the-lighthouse-running-in-a-storm/video-aefea8e47dd279a9.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/keeping-the-lighthouse-running-in-a-storm/poster-b63e0c9cdbdd281a.jpg"

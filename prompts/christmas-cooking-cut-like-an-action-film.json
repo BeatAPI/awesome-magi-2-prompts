@@ -4,18 +4,21 @@
   "title": {
     "en": "Christmas cooking cut like an action film",
     "zh": "用动作片节奏剪圣诞大餐",
-    "ja": "アクション映画のようなクリスマス料理"
+    "ja": "アクション映画のようなクリスマス料理",
+    "zh-TW": "用動作片節奏剪聖誕大餐"
   },
   "description": {
     "en": "Short films by @airina_xyz · 20.3s · 16:9",
     "zh": "@airina_xyz 的剧情短片作品 · 20.3 秒 · 16:9",
-    "ja": "@airina_xyz の短編映画作品 · 20.3秒 · 16:9"
+    "ja": "@airina_xyz の短編映画作品 · 20.3秒 · 16:9",
+    "zh-TW": "@airina_xyz 的劇情短片作品 · 20.3 秒 · 16:9"
   },
   "category": "short-films",
   "categoryLabel": {
     "en": "Short films",
     "zh": "剧情短片",
-    "ja": "短編映画"
+    "ja": "短編映画",
+    "zh-TW": "劇情短片"
   },
   "mode": "",
   "duration": "20.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-cooking-cut-like-an-action-film/video-586c9282e243643f.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-cooking-cut-like-an-action-film/poster-87d1cb0784db4406.jpg"

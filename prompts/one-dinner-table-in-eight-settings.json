@@ -4,18 +4,21 @@
   "title": {
     "en": "One dinner table in eight settings",
     "zh": "一张餐桌，八个场景",
-    "ja": "八つの場所を巡る一つの食卓"
+    "ja": "八つの場所を巡る一つの食卓",
+    "zh-TW": "一張餐桌，八個場景"
   },
   "description": {
     "en": "Fantasy by @airina_xyz · 20.3s · 16:9",
     "zh": "@airina_xyz 的奇幻作品 · 20.3 秒 · 16:9",
-    "ja": "@airina_xyz のファンタジー作品 · 20.3秒 · 16:9"
+    "ja": "@airina_xyz のファンタジー作品 · 20.3秒 · 16:9",
+    "zh-TW": "@airina_xyz 的奇幻作品 · 20.3 秒 · 16:9"
   },
   "category": "fantasy",
   "categoryLabel": {
     "en": "Fantasy",
     "zh": "奇幻",
-    "ja": "ファンタジー"
+    "ja": "ファンタジー",
+    "zh-TW": "奇幻"
   },
   "mode": "",
   "duration": "20.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/one-dinner-table-in-eight-settings/video-fbe1259cfb79d8b1.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/one-dinner-table-in-eight-settings/poster-9f7a69e2726a7fcd.jpg"

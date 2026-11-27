@@ -4,18 +4,21 @@
   "title": {
     "en": "The turkey negotiates at Thanksgiving",
     "zh": "会谈判的感恩节火鸡",
-    "ja": "感謝祭に交渉する七面鳥"
+    "ja": "感謝祭に交渉する七面鳥",
+    "zh-TW": "會談判的感恩節火雞"
   },
   "description": {
     "en": "Comedy by @airina_xyz · 20.3s · 16:9",
     "zh": "@airina_xyz 的喜剧作品 · 20.3 秒 · 16:9",
-    "ja": "@airina_xyz のコメディ作品 · 20.3秒 · 16:9"
+    "ja": "@airina_xyz のコメディ作品 · 20.3秒 · 16:9",
+    "zh-TW": "@airina_xyz 的喜劇作品 · 20.3 秒 · 16:9"
   },
   "category": "comedy",
   "categoryLabel": {
     "en": "Comedy",
     "zh": "喜剧",
-    "ja": "コメディ"
+    "ja": "コメディ",
+    "zh-TW": "喜劇"
   },
   "mode": "",
   "duration": "20.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-turkey-negotiates-at-thanksgiving/video-47106d8edc7ddf82.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-turkey-negotiates-at-thanksgiving/poster-74b8420f99c7df0f.jpg"

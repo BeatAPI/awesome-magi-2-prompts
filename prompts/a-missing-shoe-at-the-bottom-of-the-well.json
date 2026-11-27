@@ -4,18 +4,21 @@
   "title": {
     "en": "A missing shoe at the bottom of the well",
     "zh": "井底的那只鞋",
-    "ja": "井戸の底にある片方の靴"
+    "ja": "井戸の底にある片方の靴",
+    "zh-TW": "井底的那隻鞋"
   },
   "description": {
     "en": "Horror by @john87445528 · 60.1s · 3:4",
     "zh": "@john87445528 的惊悚作品 · 60.1 秒 · 3:4",
-    "ja": "@john87445528 のホラー作品 · 60.1秒 · 3:4"
+    "ja": "@john87445528 のホラー作品 · 60.1秒 · 3:4",
+    "zh-TW": "@john87445528 的驚悚作品 · 60.1 秒 · 3:4"
   },
   "category": "horror",
   "categoryLabel": {
     "en": "Horror",
     "zh": "惊悚",
-    "ja": "ホラー"
+    "ja": "ホラー",
+    "zh-TW": "驚悚"
   },
   "mode": "",
   "duration": "60.1s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-missing-shoe-at-the-bottom-of-the-well/video-23b26732b842c05c.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-missing-shoe-at-the-bottom-of-the-well/poster-8e856851ca6022cf.jpg"

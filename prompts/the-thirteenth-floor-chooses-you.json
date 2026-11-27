@@ -4,18 +4,21 @@
   "title": {
     "en": "The thirteenth floor chooses you",
     "zh": "被十三楼选中",
-    "ja": "十三階に選ばれる"
+    "ja": "十三階に選ばれる",
+    "zh-TW": "被十三樓選中"
   },
   "description": {
     "en": "Horror by @Hope_Ai01 · 30.2s · 16:9",
     "zh": "@Hope_Ai01 的惊悚作品 · 30.2 秒 · 16:9",
-    "ja": "@Hope_Ai01 のホラー作品 · 30.2秒 · 16:9"
+    "ja": "@Hope_Ai01 のホラー作品 · 30.2秒 · 16:9",
+    "zh-TW": "@Hope_Ai01 的驚悚作品 · 30.2 秒 · 16:9"
   },
   "category": "horror",
   "categoryLabel": {
     "en": "Horror",
     "zh": "惊悚",
-    "ja": "ホラー"
+    "ja": "ホラー",
+    "zh-TW": "驚悚"
   },
   "mode": "",
   "duration": "30.2s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-thirteenth-floor-chooses-you/video-e806cd749d44ca8f.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-thirteenth-floor-chooses-you/poster-c5cc6ac10f91c634.jpg"

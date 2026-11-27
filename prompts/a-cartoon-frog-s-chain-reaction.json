@@ -4,18 +4,21 @@
   "title": {
     "en": "A cartoon frog's chain reaction",
     "zh": "青蛙引发的连锁反应",
-    "ja": "カエルが巻き起こす連鎖反応"
+    "ja": "カエルが巻き起こす連鎖反応",
+    "zh-TW": "青蛙引發的連鎖反應"
   },
   "description": {
     "en": "Animation by @AskChief_Leo · 12.3s · 16:9",
     "zh": "@AskChief_Leo 的动画作品 · 12.3 秒 · 16:9",
-    "ja": "@AskChief_Leo のアニメーション作品 · 12.3秒 · 16:9"
+    "ja": "@AskChief_Leo のアニメーション作品 · 12.3秒 · 16:9",
+    "zh-TW": "@AskChief_Leo 的動畫作品 · 12.3 秒 · 16:9"
   },
   "category": "animation",
   "categoryLabel": {
     "en": "Animation",
     "zh": "动画",
-    "ja": "アニメーション"
+    "ja": "アニメーション",
+    "zh-TW": "動畫"
   },
   "mode": "",
   "duration": "12.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-cartoon-frog-s-chain-reaction/video-86197b62d988fad3.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-cartoon-frog-s-chain-reaction/poster-6eaee9023eba6730.jpg"

@@ -4,18 +4,21 @@
   "title": {
     "en": "A daughter's last goodbye",
     "zh": "女儿的最后一次告别",
-    "ja": "娘が告げる最後の別れ"
+    "ja": "娘が告げる最後の別れ",
+    "zh-TW": "女兒的最後一次告別"
   },
   "description": {
     "en": "Short films by @AIwithSynthia · 30.3s · 16:9",
     "zh": "@AIwithSynthia 的剧情短片作品 · 30.3 秒 · 16:9",
-    "ja": "@AIwithSynthia の短編映画作品 · 30.3秒 · 16:9"
+    "ja": "@AIwithSynthia の短編映画作品 · 30.3秒 · 16:9",
+    "zh-TW": "@AIwithSynthia 的劇情短片作品 · 30.3 秒 · 16:9"
   },
   "category": "short-films",
   "categoryLabel": {
     "en": "Short films",
     "zh": "剧情短片",
-    "ja": "短編映画"
+    "ja": "短編映画",
+    "zh-TW": "劇情短片"
   },
   "mode": "",
   "duration": "30.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-daughter-s-last-goodbye/video-520027769747f983.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-daughter-s-last-goodbye/poster-c5b2604712ef0980.jpg"

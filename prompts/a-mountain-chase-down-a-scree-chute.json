@@ -4,18 +4,21 @@
   "title": {
     "en": "A mountain chase down a scree chute",
     "zh": "俯冲碎石山坡的追逐镜头",
-    "ja": "岩屑の斜面を下る追走"
+    "ja": "岩屑の斜面を下る追走",
+    "zh-TW": "俯衝碎石山坡的追逐鏡頭"
   },
   "description": {
     "en": "Action by @abulu8 · 15.3s · 16:9",
     "zh": "@abulu8 的动作作品 · 15.3 秒 · 16:9",
-    "ja": "@abulu8 のアクション作品 · 15.3秒 · 16:9"
+    "ja": "@abulu8 のアクション作品 · 15.3秒 · 16:9",
+    "zh-TW": "@abulu8 的動作作品 · 15.3 秒 · 16:9"
   },
   "category": "action",
   "categoryLabel": {
     "en": "Action",
     "zh": "动作",
-    "ja": "アクション"
+    "ja": "アクション",
+    "zh-TW": "動作"
   },
   "mode": "",
   "duration": "15.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-mountain-chase-down-a-scree-chute/video-caa19c7e6d5d1b8a.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-mountain-chase-down-a-scree-chute/poster-f85af075a86fa931.jpg"

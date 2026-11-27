@@ -4,18 +4,21 @@
   "title": {
     "en": "A blind swordsman in a dark folktale",
     "zh": "黑暗民谣里的盲剑客",
-    "ja": "暗い民話の盲目の剣士"
+    "ja": "暗い民話の盲目の剣士",
+    "zh-TW": "黑暗民謠裡的盲劍客"
   },
   "description": {
     "en": "Anime by @oggii_0 · 15.1s · 16:9",
     "zh": "@oggii_0 的日式动画作品 · 15.1 秒 · 16:9",
-    "ja": "@oggii_0 のアニメ作品 · 15.1秒 · 16:9"
+    "ja": "@oggii_0 のアニメ作品 · 15.1秒 · 16:9",
+    "zh-TW": "@oggii_0 的日式動畫作品 · 15.1 秒 · 16:9"
   },
   "category": "anime",
   "categoryLabel": {
     "en": "Anime",
     "zh": "日式动画",
-    "ja": "アニメ"
+    "ja": "アニメ",
+    "zh-TW": "日式動畫"
   },
   "mode": "",
   "duration": "15.1s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-blind-swordsman-in-a-dark-folktale/video-f802a89dc3b95d4d.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-blind-swordsman-in-a-dark-folktale/poster-d90a094234e1a550.jpg"

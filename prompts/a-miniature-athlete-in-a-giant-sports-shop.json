@@ -4,18 +4,21 @@
   "title": {
     "en": "A miniature athlete in a giant sports shop",
     "zh": "巨型体育用品店里的迷你运动员",
-    "ja": "巨大なスポーツ店の小さな選手"
+    "ja": "巨大なスポーツ店の小さな選手",
+    "zh-TW": "巨型體育用品店裡的迷你運動員"
   },
   "description": {
     "en": "Animation by @AIwithkhan · 30.3s · 16:9",
     "zh": "@AIwithkhan 的动画作品 · 30.3 秒 · 16:9",
-    "ja": "@AIwithkhan のアニメーション作品 · 30.3秒 · 16:9"
+    "ja": "@AIwithkhan のアニメーション作品 · 30.3秒 · 16:9",
+    "zh-TW": "@AIwithkhan 的動畫作品 · 30.3 秒 · 16:9"
   },
   "category": "animation",
   "categoryLabel": {
     "en": "Animation",
     "zh": "动画",
-    "ja": "アニメーション"
+    "ja": "アニメーション",
+    "zh-TW": "動畫"
   },
   "mode": "",
   "duration": "30.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-miniature-athlete-in-a-giant-sports-shop/video-e731edc9314adadd.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-miniature-athlete-in-a-giant-sports-shop/poster-5b73a867c7fb6046.jpg"

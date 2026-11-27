@@ -4,18 +4,21 @@
   "title": {
     "en": "From a night schoolyard to a sunset wedding",
     "zh": "从夜间操场到黄昏婚礼",
-    "ja": "夜の校庭から夕暮れの結婚式へ"
+    "ja": "夜の校庭から夕暮れの結婚式へ",
+    "zh-TW": "從夜間操場到黃昏婚禮"
   },
   "description": {
     "en": "Short films by @TanLuAI · 10.1s · 16:9",
     "zh": "@TanLuAI 的剧情短片作品 · 10.1 秒 · 16:9",
-    "ja": "@TanLuAI の短編映画作品 · 10.1秒 · 16:9"
+    "ja": "@TanLuAI の短編映画作品 · 10.1秒 · 16:9",
+    "zh-TW": "@TanLuAI 的劇情短片作品 · 10.1 秒 · 16:9"
   },
   "category": "short-films",
   "categoryLabel": {
     "en": "Short films",
     "zh": "剧情短片",
-    "ja": "短編映画"
+    "ja": "短編映画",
+    "zh-TW": "劇情短片"
   },
   "mode": "",
   "duration": "10.1s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/from-a-night-schoolyard-to-a-sunset-wedding/video-4da856feb3519479.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/from-a-night-schoolyard-to-a-sunset-wedding/poster-7c9dd46c37ae5096.jpg"

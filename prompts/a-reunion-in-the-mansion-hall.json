@@ -4,18 +4,21 @@
   "title": {
     "en": "A reunion in the mansion hall",
     "zh": "宅邸大厅里的重逢",
-    "ja": "屋敷の広間での再会"
+    "ja": "屋敷の広間での再会",
+    "zh-TW": "宅邸大廳裡的重逢"
   },
   "description": {
     "en": "Short films by @AIwithkhan · 30.3s · 16:9",
     "zh": "@AIwithkhan 的剧情短片作品 · 30.3 秒 · 16:9",
-    "ja": "@AIwithkhan の短編映画作品 · 30.3秒 · 16:9"
+    "ja": "@AIwithkhan の短編映画作品 · 30.3秒 · 16:9",
+    "zh-TW": "@AIwithkhan 的劇情短片作品 · 30.3 秒 · 16:9"
   },
   "category": "short-films",
   "categoryLabel": {
     "en": "Short films",
     "zh": "剧情短片",
-    "ja": "短編映画"
+    "ja": "短編映画",
+    "zh-TW": "劇情短片"
   },
   "mode": "",
   "duration": "30.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-reunion-in-the-mansion-hall/video-e2a8d13a04baf023.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-reunion-in-the-mansion-hall/poster-bea3c55739c31c1a.jpg"

@@ -4,18 +4,21 @@
   "title": {
     "en": "Transferring a duet to two new characters",
     "zh": "把双人舞迁移到新角色",
-    "ja": "二人の新キャラクターに移すダンス"
+    "ja": "二人の新キャラクターに移すダンス",
+    "zh-TW": "把雙人舞遷移到新角色"
   },
   "description": {
     "en": "Dance by @johnAGI168 · 15.2s · 9:16",
     "zh": "@johnAGI168 的舞蹈作品 · 15.2 秒 · 9:16",
-    "ja": "@johnAGI168 のダンス作品 · 15.2秒 · 9:16"
+    "ja": "@johnAGI168 のダンス作品 · 15.2秒 · 9:16",
+    "zh-TW": "@johnAGI168 的舞蹈作品 · 15.2 秒 · 9:16"
   },
   "category": "dance",
   "categoryLabel": {
     "en": "Dance",
     "zh": "舞蹈",
-    "ja": "ダンス"
+    "ja": "ダンス",
+    "zh-TW": "舞蹈"
   },
   "mode": "",
   "duration": "15.2s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/transferring-a-duet-to-two-new-characters/video-9dbfb6c0e2a87858.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/transferring-a-duet-to-two-new-characters/poster-897351715e0b9662.jpg"

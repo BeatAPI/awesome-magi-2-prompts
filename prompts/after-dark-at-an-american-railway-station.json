@@ -4,18 +4,21 @@
   "title": {
     "en": "After dark at an American railway station",
     "zh": "美国火车站的惊魂一夜",
-    "ja": "米国の駅に訪れる恐怖の夜"
+    "ja": "米国の駅に訪れる恐怖の夜",
+    "zh-TW": "美國火車站的驚魂一夜"
   },
   "description": {
     "en": "Horror by @john_my07 · 30.3s · 16:9",
     "zh": "@john_my07 的惊悚作品 · 30.3 秒 · 16:9",
-    "ja": "@john_my07 のホラー作品 · 30.3秒 · 16:9"
+    "ja": "@john_my07 のホラー作品 · 30.3秒 · 16:9",
+    "zh-TW": "@john_my07 的驚悚作品 · 30.3 秒 · 16:9"
   },
   "category": "horror",
   "categoryLabel": {
     "en": "Horror",
     "zh": "惊悚",
-    "ja": "ホラー"
+    "ja": "ホラー",
+    "zh-TW": "驚悚"
   },
   "mode": "",
   "duration": "30.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/after-dark-at-an-american-railway-station/video-b536d215adef78af.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/after-dark-at-an-american-railway-station/poster-ff96419883a53e95.jpg"

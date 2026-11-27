@@ -4,18 +4,21 @@
   "title": {
     "en": "A swordswoman pours wine in disguise",
     "zh": "伪装成侍者倒酒的女剑客",
-    "ja": "給仕に扮して酒を注ぐ剣士"
+    "ja": "給仕に扮して酒を注ぐ剣士",
+    "zh-TW": "偽裝成侍者倒酒的女劍客"
   },
   "description": {
     "en": "Short films by @HarrysKomi · 22.7s · 16:9",
     "zh": "@HarrysKomi 的剧情短片作品 · 22.7 秒 · 16:9",
-    "ja": "@HarrysKomi の短編映画作品 · 22.7秒 · 16:9"
+    "ja": "@HarrysKomi の短編映画作品 · 22.7秒 · 16:9",
+    "zh-TW": "@HarrysKomi 的劇情短片作品 · 22.7 秒 · 16:9"
   },
   "category": "short-films",
   "categoryLabel": {
     "en": "Short films",
     "zh": "剧情短片",
-    "ja": "短編映画"
+    "ja": "短編映画",
+    "zh-TW": "劇情短片"
   },
   "mode": "",
   "duration": "22.7s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-swordswoman-pours-wine-in-disguise/video-ed26a17645149b5a.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-swordswoman-pours-wine-in-disguise/poster-690d7ae7b588cfd1.jpg"

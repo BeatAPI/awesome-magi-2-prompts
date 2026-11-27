@@ -4,18 +4,21 @@
   "title": {
     "en": "A schoolgirl's telekinetic outburst",
     "zh": "少女的念力爆发",
-    "ja": "少女が放つ念動力"
+    "ja": "少女が放つ念動力",
+    "zh-TW": "少女的念力爆發"
   },
   "description": {
     "en": "Fantasy by @Gwsubsa · 15.2s · 16:9",
     "zh": "@Gwsubsa 的奇幻作品 · 15.2 秒 · 16:9",
-    "ja": "@Gwsubsa のファンタジー作品 · 15.2秒 · 16:9"
+    "ja": "@Gwsubsa のファンタジー作品 · 15.2秒 · 16:9",
+    "zh-TW": "@Gwsubsa 的奇幻作品 · 15.2 秒 · 16:9"
   },
   "category": "fantasy",
   "categoryLabel": {
     "en": "Fantasy",
     "zh": "奇幻",
-    "ja": "ファンタジー"
+    "ja": "ファンタジー",
+    "zh-TW": "奇幻"
   },
   "mode": "",
   "duration": "15.2s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-schoolgirl-s-telekinetic-outburst/video-8f30a3ad82f13415.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-schoolgirl-s-telekinetic-outburst/poster-6e12cf0ac4fef097.jpg"

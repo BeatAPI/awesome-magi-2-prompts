@@ -4,18 +4,21 @@
   "title": {
     "en": "Wind and sunlight in hand-drawn animation",
     "zh": "手绘动画里的风和日光",
-    "ja": "手描きアニメの風と日差し"
+    "ja": "手描きアニメの風と日差し",
+    "zh-TW": "手繪動畫裡的風和日光"
   },
   "description": {
     "en": "Anime by @airina_xyz · 30.2s · 16:9",
     "zh": "@airina_xyz 的日式动画作品 · 30.2 秒 · 16:9",
-    "ja": "@airina_xyz のアニメ作品 · 30.2秒 · 16:9"
+    "ja": "@airina_xyz のアニメ作品 · 30.2秒 · 16:9",
+    "zh-TW": "@airina_xyz 的日式動畫作品 · 30.2 秒 · 16:9"
   },
   "category": "anime",
   "categoryLabel": {
     "en": "Anime",
     "zh": "日式动画",
-    "ja": "アニメ"
+    "ja": "アニメ",
+    "zh-TW": "日式動畫"
   },
   "mode": "",
   "duration": "30.2s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/wind-and-sunlight-in-hand-drawn-animation/video-c7ebfaa1a87ccbc8.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/wind-and-sunlight-in-hand-drawn-animation/poster-75f3c316f638ddc6.jpg"

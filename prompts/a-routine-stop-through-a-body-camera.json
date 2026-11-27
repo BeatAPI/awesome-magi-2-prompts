@@ -4,18 +4,21 @@
   "title": {
     "en": "A routine stop through a body camera",
     "zh": "执法记录仪里的例行停车",
-    "ja": "ボディカメラから見た車の停止"
+    "ja": "ボディカメラから見た車の停止",
+    "zh-TW": "執法記錄儀裡的例行停車"
   },
   "description": {
     "en": "Comedy by @weiinberg · 12.4s · 16:9",
     "zh": "@weiinberg 的喜剧作品 · 12.4 秒 · 16:9",
-    "ja": "@weiinberg のコメディ作品 · 12.4秒 · 16:9"
+    "ja": "@weiinberg のコメディ作品 · 12.4秒 · 16:9",
+    "zh-TW": "@weiinberg 的喜劇作品 · 12.4 秒 · 16:9"
   },
   "category": "comedy",
   "categoryLabel": {
     "en": "Comedy",
     "zh": "喜剧",
-    "ja": "コメディ"
+    "ja": "コメディ",
+    "zh-TW": "喜劇"
   },
   "mode": "",
   "duration": "12.4s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-routine-stop-through-a-body-camera/video-b5c79d96e9610766.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-routine-stop-through-a-body-camera/poster-50ae85465dc1f791.jpg"

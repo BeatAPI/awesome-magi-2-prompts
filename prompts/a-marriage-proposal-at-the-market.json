@@ -4,18 +4,21 @@
   "title": {
     "en": "A marriage proposal at the market",
     "zh": "菜市场里的婚期谈判",
-    "ja": "市場で交わす結婚の相談"
+    "ja": "市場で交わす結婚の相談",
+    "zh-TW": "菜市場裡的婚期談判"
   },
   "description": {
     "en": "Comedy by @abulu8 · 30.3s · 16:9",
     "zh": "@abulu8 的喜剧作品 · 30.3 秒 · 16:9",
-    "ja": "@abulu8 のコメディ作品 · 30.3秒 · 16:9"
+    "ja": "@abulu8 のコメディ作品 · 30.3秒 · 16:9",
+    "zh-TW": "@abulu8 的喜劇作品 · 30.3 秒 · 16:9"
   },
   "category": "comedy",
   "categoryLabel": {
     "en": "Comedy",
     "zh": "喜剧",
-    "ja": "コメディ"
+    "ja": "コメディ",
+    "zh-TW": "喜劇"
   },
   "mode": "",
   "duration": "30.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-marriage-proposal-at-the-market/video-c84278eeedf6a4f9.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-marriage-proposal-at-the-market/poster-9d46ac875ec2ce43.jpg"

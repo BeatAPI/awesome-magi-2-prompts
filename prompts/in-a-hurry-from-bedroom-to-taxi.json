@@ -4,18 +4,21 @@
   "title": {
     "en": "In a hurry from bedroom to taxi",
     "zh": "从卧室一路赶到出租车",
-    "ja": "寝室からタクシーまで大急ぎ"
+    "ja": "寝室からタクシーまで大急ぎ",
+    "zh-TW": "從臥室一路趕到計程車"
   },
   "description": {
     "en": "Comedy by @AIwithSynthia · 30.3s · 16:9",
     "zh": "@AIwithSynthia 的喜剧作品 · 30.3 秒 · 16:9",
-    "ja": "@AIwithSynthia のコメディ作品 · 30.3秒 · 16:9"
+    "ja": "@AIwithSynthia のコメディ作品 · 30.3秒 · 16:9",
+    "zh-TW": "@AIwithSynthia 的喜劇作品 · 30.3 秒 · 16:9"
   },
   "category": "comedy",
   "categoryLabel": {
     "en": "Comedy",
     "zh": "喜剧",
-    "ja": "コメディ"
+    "ja": "コメディ",
+    "zh-TW": "喜劇"
   },
   "mode": "",
   "duration": "30.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/in-a-hurry-from-bedroom-to-taxi/video-d701d8f63342f97c.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/in-a-hurry-from-bedroom-to-taxi/poster-78bc8ecbcc76b2ad.jpg"

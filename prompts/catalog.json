@@ -5,18 +5,21 @@
     "title": {
       "en": "An FPV flight through the age of dinosaurs",
       "zh": "飞越恐龙时代",
-      "ja": "恐竜時代を飛ぶFPV"
+      "ja": "恐竜時代を飛ぶFPV",
+      "zh-TW": "飛越恐龍時代"
     },
     "description": {
       "en": "Action by @abulu8 · 30.3s · 16:9",
       "zh": "@abulu8 的动作作品 · 30.3 秒 · 16:9",
-      "ja": "@abulu8 のアクション作品 · 30.3秒 · 16:9"
+      "ja": "@abulu8 のアクション作品 · 30.3秒 · 16:9",
+      "zh-TW": "@abulu8 的動作作品 · 30.3 秒 · 16:9"
     },
     "category": "action",
     "categoryLabel": {
       "en": "Action",
       "zh": "动作",
-      "ja": "アクション"
+      "ja": "アクション",
+      "zh-TW": "動作"
     },
     "mode": "",
     "duration": "30.3s",
@@ -29,7 +32,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/an-fpv-flight-through-the-age-of-dinosaurs/video-93c6cd991b4d13b2.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/an-fpv-flight-through-the-age-of-dinosaurs/poster-7d435b8104ad509d.jpg"
@@ -40,18 +44,21 @@
     "title": {
       "en": "From a night schoolyard to a sunset wedding",
       "zh": "从夜间操场到黄昏婚礼",
-      "ja": "夜の校庭から夕暮れの結婚式へ"
+      "ja": "夜の校庭から夕暮れの結婚式へ",
+      "zh-TW": "從夜間操場到黃昏婚禮"
     },
     "description": {
       "en": "Short films by @TanLuAI · 10.1s · 16:9",
       "zh": "@TanLuAI 的剧情短片作品 · 10.1 秒 · 16:9",
-      "ja": "@TanLuAI の短編映画作品 · 10.1秒 · 16:9"
+      "ja": "@TanLuAI の短編映画作品 · 10.1秒 · 16:9",
+      "zh-TW": "@TanLuAI 的劇情短片作品 · 10.1 秒 · 16:9"
     },
     "category": "short-films",
     "categoryLabel": {
       "en": "Short films",
       "zh": "剧情短片",
-      "ja": "短編映画"
+      "ja": "短編映画",
+      "zh-TW": "劇情短片"
     },
     "mode": "",
     "duration": "10.1s",
@@ -64,7 +71,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/from-a-night-schoolyard-to-a-sunset-wedding/video-4da856feb3519479.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/from-a-night-schoolyard-to-a-sunset-wedding/poster-7c9dd46c37ae5096.jpg"
@@ -75,18 +83,21 @@
     "title": {
       "en": "An ASICS running shoe in a creator's hands",
       "zh": "跑者手中的 ASICS 跑鞋",
-      "ja": "ランナーが紹介するASICSの一足"
+      "ja": "ランナーが紹介するASICSの一足",
+      "zh-TW": "跑者手中的 ASICS 跑鞋"
     },
     "description": {
       "en": "Advertising by @Sheldon056 · 30.2s · 9:16",
       "zh": "@Sheldon056 的广告作品 · 30.2 秒 · 9:16",
-      "ja": "@Sheldon056 の広告作品 · 30.2秒 · 9:16"
+      "ja": "@Sheldon056 の広告作品 · 30.2秒 · 9:16",
+      "zh-TW": "@Sheldon056 的廣告作品 · 30.2 秒 · 9:16"
     },
     "category": "advertising",
     "categoryLabel": {
       "en": "Advertising",
       "zh": "广告",
-      "ja": "広告"
+      "ja": "広告",
+      "zh-TW": "廣告"
     },
     "mode": "",
     "duration": "30.2s",
@@ -99,7 +110,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/an-asics-running-shoe-in-a-creator-s-hands/video-3bbb2f436e24bbfd.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/an-asics-running-shoe-in-a-creator-s-hands/poster-2578547704f3fec2.jpg"
@@ -110,18 +122,21 @@
     "title": {
       "en": "Two coffees and a folded boarding pass",
       "zh": "两杯咖啡和一张登机牌",
-      "ja": "二杯のコーヒーと搭乗券"
+      "ja": "二杯のコーヒーと搭乗券",
+      "zh-TW": "兩杯咖啡和一張登機牌"
     },
     "description": {
       "en": "Dialogue by @johnAGI168 · 20.3s · 16:9",
       "zh": "@johnAGI168 的对白作品 · 20.3 秒 · 16:9",
-      "ja": "@johnAGI168 の会話劇作品 · 20.3秒 · 16:9"
+      "ja": "@johnAGI168 の会話劇作品 · 20.3秒 · 16:9",
+      "zh-TW": "@johnAGI168 的對白作品 · 20.3 秒 · 16:9"
     },
     "category": "dialogue",
     "categoryLabel": {
       "en": "Dialogue",
       "zh": "对白",
-      "ja": "会話劇"
+      "ja": "会話劇",
+      "zh-TW": "對白"
     },
     "mode": "",
     "duration": "20.3s",
@@ -134,7 +149,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/two-coffees-and-a-folded-boarding-pass/video-9c7e0bae1f1891ee.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/two-coffees-and-a-folded-boarding-pass/poster-7d0f0c3f1122cb76.jpg"
@@ -145,18 +161,21 @@
     "title": {
       "en": "A cel-animated dance at 120 BPM",
       "zh": "每分钟 120 拍的赛璐璐舞蹈",
-      "ja": "120 BPMのセルアニメダンス"
+      "ja": "120 BPMのセルアニメダンス",
+      "zh-TW": "每分鐘 120 拍的賽璐璐舞蹈"
     },
     "description": {
       "en": "Music video by @criscxuan · 9.1s · 16:9",
       "zh": "@criscxuan 的音乐短片作品 · 9.1 秒 · 16:9",
-      "ja": "@criscxuan のミュージックビデオ作品 · 9.1秒 · 16:9"
+      "ja": "@criscxuan のミュージックビデオ作品 · 9.1秒 · 16:9",
+      "zh-TW": "@criscxuan 的音樂短片作品 · 9.1 秒 · 16:9"
     },
     "category": "music-video",
     "categoryLabel": {
       "en": "Music video",
       "zh": "音乐短片",
-      "ja": "ミュージックビデオ"
+      "ja": "ミュージックビデオ",
+      "zh-TW": "音樂短片"
     },
     "mode": "",
     "duration": "9.1s",
@@ -169,7 +188,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-cel-animated-dance-at-120-bpm/video-5491047b51d55d12.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-cel-animated-dance-at-120-bpm/poster-5997a965a282e820.jpg"
@@ -180,18 +200,21 @@
     "title": {
       "en": "Dad's little sous-chef",
       "zh": "爸爸的小厨师",
-      "ja": "パパの小さな料理助手"
+      "ja": "パパの小さな料理助手",
+      "zh-TW": "爸爸的小廚師"
     },
     "description": {
       "en": "Animation by @AIwithkhan · 30.3s · 16:9",
       "zh": "@AIwithkhan 的动画作品 · 30.3 秒 · 16:9",
-      "ja": "@AIwithkhan のアニメーション作品 · 30.3秒 · 16:9"
+      "ja": "@AIwithkhan のアニメーション作品 · 30.3秒 · 16:9",
+      "zh-TW": "@AIwithkhan 的動畫作品 · 30.3 秒 · 16:9"
     },
     "category": "animation",
     "categoryLabel": {
       "en": "Animation",
       "zh": "动画",
-      "ja": "アニメーション"
+      "ja": "アニメーション",
+      "zh-TW": "動畫"
     },
     "mode": "",
     "duration": "30.3s",
@@ -204,7 +227,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/dad-s-little-sous-chef/video-612a0004d6f6e09d.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/dad-s-little-sous-chef/poster-048c0353b7998d28.jpg"
@@ -215,18 +239,21 @@
     "title": {
       "en": "A cheetah chase across the savannah",
       "zh": "草原猎豹追逐",
-      "ja": "サバンナのチーター追走"
+      "ja": "サバンナのチーター追走",
+      "zh-TW": "草原獵豹追逐"
     },
     "description": {
       "en": "Action by @abulu8 · 20.5s · 21:9",
       "zh": "@abulu8 的动作作品 · 20.5 秒 · 21:9",
-      "ja": "@abulu8 のアクション作品 · 20.5秒 · 21:9"
+      "ja": "@abulu8 のアクション作品 · 20.5秒 · 21:9",
+      "zh-TW": "@abulu8 的動作作品 · 20.5 秒 · 21:9"
     },
     "category": "action",
     "categoryLabel": {
       "en": "Action",
       "zh": "动作",
-      "ja": "アクション"
+      "ja": "アクション",
+      "zh-TW": "動作"
     },
     "mode": "",
     "duration": "20.5s",
@@ -239,7 +266,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-cheetah-chase-across-the-savannah/video-8be74a813a1f619e.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-cheetah-chase-across-the-savannah/poster-066fde2dee36a065.jpg"
@@ -250,18 +278,21 @@
     "title": {
       "en": "One Hit fashion lookbook",
       "zh": "One Hit 节拍换装",
-      "ja": "ビートで着替えるルックブック"
+      "ja": "ビートで着替えるルックブック",
+      "zh-TW": "One Hit 節拍換裝"
     },
     "description": {
       "en": "Fashion by @joshesye · 14.8s · 16:9",
       "zh": "@joshesye 的时尚作品 · 14.8 秒 · 16:9",
-      "ja": "@joshesye のファッション作品 · 14.8秒 · 16:9"
+      "ja": "@joshesye のファッション作品 · 14.8秒 · 16:9",
+      "zh-TW": "@joshesye 的時尚作品 · 14.8 秒 · 16:9"
     },
     "category": "fashion",
     "categoryLabel": {
       "en": "Fashion",
       "zh": "时尚",
-      "ja": "ファッション"
+      "ja": "ファッション",
+      "zh-TW": "時尚"
     },
     "mode": "",
     "duration": "14.8s",
@@ -274,7 +305,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/one-hit-fashion-lookbook/video-f1e0c9438d44949a.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/one-hit-fashion-lookbook/poster-c81b7ef5193ca285.jpg"
@@ -285,18 +317,21 @@
     "title": {
       "en": "A tiny delivery cyclist in a giant city",
       "zh": "巨型城市里的迷你配送员",
-      "ja": "巨大都市の小さな配達員"
+      "ja": "巨大都市の小さな配達員",
+      "zh-TW": "巨型城市裡的迷你配送員"
     },
     "description": {
       "en": "Animation by @AIwithSynthia · 30.3s · 16:9",
       "zh": "@AIwithSynthia 的动画作品 · 30.3 秒 · 16:9",
-      "ja": "@AIwithSynthia のアニメーション作品 · 30.3秒 · 16:9"
+      "ja": "@AIwithSynthia のアニメーション作品 · 30.3秒 · 16:9",
+      "zh-TW": "@AIwithSynthia 的動畫作品 · 30.3 秒 · 16:9"
     },
     "category": "animation",
     "categoryLabel": {
       "en": "Animation",
       "zh": "动画",
-      "ja": "アニメーション"
+      "ja": "アニメーション",
+      "zh-TW": "動畫"
     },
     "mode": "",
     "duration": "30.3s",
@@ -309,7 +344,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-tiny-delivery-cyclist-in-a-giant-city/video-056aab4c508a8437.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-tiny-delivery-cyclist-in-a-giant-city/poster-bf6911323d4d0bf9.jpg"
@@ -320,18 +356,21 @@
     "title": {
       "en": "An autumn confession in a Korean romance",
       "zh": "秋日暖阳下的韩剧告白",
-      "ja": "秋の陽だまりの告白"
+      "ja": "秋の陽だまりの告白",
+      "zh-TW": "秋日暖陽下的韓劇告白"
     },
     "description": {
       "en": "Dialogue by @johnAGI168 · 15.2s · 16:9",
       "zh": "@johnAGI168 的对白作品 · 15.2 秒 · 16:9",
-      "ja": "@johnAGI168 の会話劇作品 · 15.2秒 · 16:9"
+      "ja": "@johnAGI168 の会話劇作品 · 15.2秒 · 16:9",
+      "zh-TW": "@johnAGI168 的對白作品 · 15.2 秒 · 16:9"
     },
     "category": "dialogue",
     "categoryLabel": {
       "en": "Dialogue",
       "zh": "对白",
-      "ja": "会話劇"
+      "ja": "会話劇",
+      "zh-TW": "對白"
     },
     "mode": "",
     "duration": "15.2s",
@@ -344,7 +383,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/an-autumn-confession-in-a-korean-romance/video-18ea5aa7403c41d4.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/an-autumn-confession-in-a-korean-romance/poster-2e6458067317a8bd.jpg"
@@ -355,18 +395,21 @@
     "title": {
       "en": "A cartoon frog's chain reaction",
       "zh": "青蛙引发的连锁反应",
-      "ja": "カエルが巻き起こす連鎖反応"
+      "ja": "カエルが巻き起こす連鎖反応",
+      "zh-TW": "青蛙引發的連鎖反應"
     },
     "description": {
       "en": "Animation by @AskChief_Leo · 12.3s · 16:9",
       "zh": "@AskChief_Leo 的动画作品 · 12.3 秒 · 16:9",
-      "ja": "@AskChief_Leo のアニメーション作品 · 12.3秒 · 16:9"
+      "ja": "@AskChief_Leo のアニメーション作品 · 12.3秒 · 16:9",
+      "zh-TW": "@AskChief_Leo 的動畫作品 · 12.3 秒 · 16:9"
     },
     "category": "animation",
     "categoryLabel": {
       "en": "Animation",
       "zh": "动画",
-      "ja": "アニメーション"
+      "ja": "アニメーション",
+      "zh-TW": "動畫"
     },
     "mode": "",
     "duration": "12.3s",
@@ -379,7 +422,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-cartoon-frog-s-chain-reaction/video-86197b62d988fad3.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-cartoon-frog-s-chain-reaction/poster-6eaee9023eba6730.jpg"
@@ -390,18 +434,21 @@
     "title": {
       "en": "A French chef in a cramped kitchen",
       "zh": "小厨房里的法国主厨",
-      "ja": "狭い厨房のフランス人シェフ"
+      "ja": "狭い厨房のフランス人シェフ",
+      "zh-TW": "小廚房裡的法國主廚"
     },
     "description": {
       "en": "Comedy by @maxescu · 30.2s · 16:9",
       "zh": "@maxescu 的喜剧作品 · 30.2 秒 · 16:9",
-      "ja": "@maxescu のコメディ作品 · 30.2秒 · 16:9"
+      "ja": "@maxescu のコメディ作品 · 30.2秒 · 16:9",
+      "zh-TW": "@maxescu 的喜劇作品 · 30.2 秒 · 16:9"
     },
     "category": "comedy",
     "categoryLabel": {
       "en": "Comedy",
       "zh": "喜剧",
-      "ja": "コメディ"
+      "ja": "コメディ",
+      "zh-TW": "喜劇"
     },
     "mode": "",
     "duration": "30.2s",
@@ -414,7 +461,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-french-chef-in-a-cramped-kitchen/video-da6f5a3b4e0ce181.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-french-chef-in-a-cramped-kitchen/poster-fe6093a7e64a174a.jpg"
@@ -425,18 +473,21 @@
     "title": {
       "en": "A reunion in the mansion hall",
       "zh": "宅邸大厅里的重逢",
-      "ja": "屋敷の広間での再会"
+      "ja": "屋敷の広間での再会",
+      "zh-TW": "宅邸大廳裡的重逢"
     },
     "description": {
       "en": "Short films by @AIwithkhan · 30.3s · 16:9",
       "zh": "@AIwithkhan 的剧情短片作品 · 30.3 秒 · 16:9",
-      "ja": "@AIwithkhan の短編映画作品 · 30.3秒 · 16:9"
+      "ja": "@AIwithkhan の短編映画作品 · 30.3秒 · 16:9",
+      "zh-TW": "@AIwithkhan 的劇情短片作品 · 30.3 秒 · 16:9"
     },
     "category": "short-films",
     "categoryLabel": {
       "en": "Short films",
       "zh": "剧情短片",
-      "ja": "短編映画"
+      "ja": "短編映画",
+      "zh-TW": "劇情短片"
     },
     "mode": "",
     "duration": "30.3s",
@@ -449,7 +500,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-reunion-in-the-mansion-hall/video-e2a8d13a04baf023.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-reunion-in-the-mansion-hall/poster-bea3c55739c31c1a.jpg"
@@ -460,18 +512,21 @@
     "title": {
       "en": "Skateboarding through New York with a cat",
       "zh": "带着猫滑过纽约",
-      "ja": "猫と滑るニューヨーク"
+      "ja": "猫と滑るニューヨーク",
+      "zh-TW": "帶著貓滑過紐約"
     },
     "description": {
       "en": "Anime by @AIwithSynthia · 30.3s · 16:9",
       "zh": "@AIwithSynthia 的日式动画作品 · 30.3 秒 · 16:9",
-      "ja": "@AIwithSynthia のアニメ作品 · 30.3秒 · 16:9"
+      "ja": "@AIwithSynthia のアニメ作品 · 30.3秒 · 16:9",
+      "zh-TW": "@AIwithSynthia 的日式動畫作品 · 30.3 秒 · 16:9"
     },
     "category": "anime",
     "categoryLabel": {
       "en": "Anime",
       "zh": "日式动画",
-      "ja": "アニメ"
+      "ja": "アニメ",
+      "zh-TW": "日式動畫"
     },
     "mode": "",
     "duration": "30.3s",
@@ -484,7 +539,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/skateboarding-through-new-york-with-a-cat/video-63ddcdaf092f6e62.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/skateboarding-through-new-york-with-a-cat/poster-77163f1dbe5bac6b.jpg"
@@ -495,18 +551,21 @@
     "title": {
       "en": "The door in the sky",
       "zh": "天空之门",
-      "ja": "空に開く扉"
+      "ja": "空に開く扉",
+      "zh-TW": "天空之門"
     },
     "description": {
       "en": "Fantasy by @Naiknelofar788 · 15.2s · 16:9",
       "zh": "@Naiknelofar788 的奇幻作品 · 15.2 秒 · 16:9",
-      "ja": "@Naiknelofar788 のファンタジー作品 · 15.2秒 · 16:9"
+      "ja": "@Naiknelofar788 のファンタジー作品 · 15.2秒 · 16:9",
+      "zh-TW": "@Naiknelofar788 的奇幻作品 · 15.2 秒 · 16:9"
     },
     "category": "fantasy",
     "categoryLabel": {
       "en": "Fantasy",
       "zh": "奇幻",
-      "ja": "ファンタジー"
+      "ja": "ファンタジー",
+      "zh-TW": "奇幻"
     },
     "mode": "",
     "duration": "15.2s",
@@ -519,7 +578,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-door-in-the-sky/video-0001c52b78e19e24.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-door-in-the-sky/poster-948acfa5bc72f6fb.jpg"
@@ -530,18 +590,21 @@
     "title": {
       "en": "A desert action sequence in widescreen",
       "zh": "宽银幕沙漠动作片",
-      "ja": "ワイドスクリーンの砂漠劇"
+      "ja": "ワイドスクリーンの砂漠劇",
+      "zh-TW": "寬銀幕沙漠動作片"
     },
     "description": {
       "en": "Action by @aanggaamc · 30.2s · 16:9",
       "zh": "@aanggaamc 的动作作品 · 30.2 秒 · 16:9",
-      "ja": "@aanggaamc のアクション作品 · 30.2秒 · 16:9"
+      "ja": "@aanggaamc のアクション作品 · 30.2秒 · 16:9",
+      "zh-TW": "@aanggaamc 的動作作品 · 30.2 秒 · 16:9"
     },
     "category": "action",
     "categoryLabel": {
       "en": "Action",
       "zh": "动作",
-      "ja": "アクション"
+      "ja": "アクション",
+      "zh-TW": "動作"
     },
     "mode": "",
     "duration": "30.2s",
@@ -554,7 +617,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-desert-action-sequence-in-widescreen/video-08ddf2c4064ef191.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-desert-action-sequence-in-widescreen/poster-2db910949be0cb10.jpg"
@@ -565,18 +629,21 @@
     "title": {
       "en": "A miniature explorer in a live-action city",
       "zh": "迷你探险家闯入实拍城市",
-      "ja": "実写の街の小さな探検家"
+      "ja": "実写の街の小さな探検家",
+      "zh-TW": "迷你探險家闖入實拍城市"
     },
     "description": {
       "en": "Animation by @john_my07 · 30.3s · 16:9",
       "zh": "@john_my07 的动画作品 · 30.3 秒 · 16:9",
-      "ja": "@john_my07 のアニメーション作品 · 30.3秒 · 16:9"
+      "ja": "@john_my07 のアニメーション作品 · 30.3秒 · 16:9",
+      "zh-TW": "@john_my07 的動畫作品 · 30.3 秒 · 16:9"
     },
     "category": "animation",
     "categoryLabel": {
       "en": "Animation",
       "zh": "动画",
-      "ja": "アニメーション"
+      "ja": "アニメーション",
+      "zh-TW": "動畫"
     },
     "mode": "",
     "duration": "30.3s",
@@ -589,7 +656,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-miniature-explorer-in-a-live-action-city/video-a72a773dd191e438.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-miniature-explorer-in-a-live-action-city/poster-8766f20fb1c666bd.jpg"
@@ -600,18 +668,21 @@
     "title": {
       "en": "Five art styles in one continuous take",
       "zh": "一镜穿过五种画风",
-      "ja": "一つの長回しで巡る五つの画風"
+      "ja": "一つの長回しで巡る五つの画風",
+      "zh-TW": "一鏡穿過五種畫風"
     },
     "description": {
       "en": "Fantasy by @Dheepanratnam · 30.2s · 16:9",
       "zh": "@Dheepanratnam 的奇幻作品 · 30.2 秒 · 16:9",
-      "ja": "@Dheepanratnam のファンタジー作品 · 30.2秒 · 16:9"
+      "ja": "@Dheepanratnam のファンタジー作品 · 30.2秒 · 16:9",
+      "zh-TW": "@Dheepanratnam 的奇幻作品 · 30.2 秒 · 16:9"
     },
     "category": "fantasy",
     "categoryLabel": {
       "en": "Fantasy",
       "zh": "奇幻",
-      "ja": "ファンタジー"
+      "ja": "ファンタジー",
+      "zh-TW": "奇幻"
     },
     "mode": "",
     "duration": "30.2s",
@@ -624,7 +695,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/five-art-styles-in-one-continuous-take/video-7479465fc87c8886.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/five-art-styles-in-one-continuous-take/poster-97a8dea8527e5b89.jpg"
@@ -635,18 +707,21 @@
     "title": {
       "en": "A day in the life of two cartoon pets",
       "zh": "两只动画宠物的一天",
-      "ja": "アニメのペット二匹の一日"
+      "ja": "アニメのペット二匹の一日",
+      "zh-TW": "兩隻動畫寵物的一天"
     },
     "description": {
       "en": "Animation by @Dheepanratnam · 30.2s · 16:9",
       "zh": "@Dheepanratnam 的动画作品 · 30.2 秒 · 16:9",
-      "ja": "@Dheepanratnam のアニメーション作品 · 30.2秒 · 16:9"
+      "ja": "@Dheepanratnam のアニメーション作品 · 30.2秒 · 16:9",
+      "zh-TW": "@Dheepanratnam 的動畫作品 · 30.2 秒 · 16:9"
     },
     "category": "animation",
     "categoryLabel": {
       "en": "Animation",
       "zh": "动画",
-      "ja": "アニメーション"
+      "ja": "アニメーション",
+      "zh-TW": "動畫"
     },
     "mode": "",
     "duration": "30.2s",
@@ -659,7 +734,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-day-in-the-life-of-two-cartoon-pets/video-aeb2a8bcfb79deaf.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-day-in-the-life-of-two-cartoon-pets/poster-72c808a240d8fc8f.jpg"
@@ -670,18 +746,21 @@
     "title": {
       "en": "The wooden faerie queen at dawn",
       "zh": "晨光里的木精灵女王",
-      "ja": "夜明けの木の妖精女王"
+      "ja": "夜明けの木の妖精女王",
+      "zh-TW": "晨光裡的木精靈女王"
     },
     "description": {
       "en": "Fantasy by @maxescu · 30.3s · 4:3",
       "zh": "@maxescu 的奇幻作品 · 30.3 秒 · 4:3",
-      "ja": "@maxescu のファンタジー作品 · 30.3秒 · 4:3"
+      "ja": "@maxescu のファンタジー作品 · 30.3秒 · 4:3",
+      "zh-TW": "@maxescu 的奇幻作品 · 30.3 秒 · 4:3"
     },
     "category": "fantasy",
     "categoryLabel": {
       "en": "Fantasy",
       "zh": "奇幻",
-      "ja": "ファンタジー"
+      "ja": "ファンタジー",
+      "zh-TW": "奇幻"
     },
     "mode": "",
     "duration": "30.3s",
@@ -694,7 +773,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-wooden-faerie-queen-at-dawn/video-f6b8ecd15a987a97.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-wooden-faerie-queen-at-dawn/poster-852c0cf50cd6a9c8.jpg"
@@ -705,18 +785,21 @@
     "title": {
       "en": "A mountain chase down a scree chute",
       "zh": "俯冲碎石山坡的追逐镜头",
-      "ja": "岩屑の斜面を下る追走"
+      "ja": "岩屑の斜面を下る追走",
+      "zh-TW": "俯衝碎石山坡的追逐鏡頭"
     },
     "description": {
       "en": "Action by @abulu8 · 15.3s · 16:9",
       "zh": "@abulu8 的动作作品 · 15.3 秒 · 16:9",
-      "ja": "@abulu8 のアクション作品 · 15.3秒 · 16:9"
+      "ja": "@abulu8 のアクション作品 · 15.3秒 · 16:9",
+      "zh-TW": "@abulu8 的動作作品 · 15.3 秒 · 16:9"
     },
     "category": "action",
     "categoryLabel": {
       "en": "Action",
       "zh": "动作",
-      "ja": "アクション"
+      "ja": "アクション",
+      "zh-TW": "動作"
     },
     "mode": "",
     "duration": "15.3s",
@@ -729,7 +812,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-mountain-chase-down-a-scree-chute/video-caa19c7e6d5d1b8a.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-mountain-chase-down-a-scree-chute/poster-f85af075a86fa931.jpg"
@@ -740,18 +824,21 @@
     "title": {
       "en": "Two chess players and a familiar trap",
       "zh": "公园棋桌上的老对手",
-      "ja": "公園のチェス仲間"
+      "ja": "公園のチェス仲間",
+      "zh-TW": "公園棋桌上的老對手"
     },
     "description": {
       "en": "Dialogue by @HelmyPad · 10.1s · 9:16",
       "zh": "@HelmyPad 的对白作品 · 10.1 秒 · 9:16",
-      "ja": "@HelmyPad の会話劇作品 · 10.1秒 · 9:16"
+      "ja": "@HelmyPad の会話劇作品 · 10.1秒 · 9:16",
+      "zh-TW": "@HelmyPad 的對白作品 · 10.1 秒 · 9:16"
     },
     "category": "dialogue",
     "categoryLabel": {
       "en": "Dialogue",
       "zh": "对白",
-      "ja": "会話劇"
+      "ja": "会話劇",
+      "zh-TW": "對白"
     },
     "mode": "",
     "duration": "10.1s",
@@ -764,7 +851,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/two-chess-players-and-a-familiar-trap/video-6f39b6d6e176c36a.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/two-chess-players-and-a-familiar-trap/poster-faf1ee659d4a2278.jpg"
@@ -775,18 +863,21 @@
     "title": {
       "en": "A waiter serves dinner in zero gravity",
       "zh": "失重餐厅里的服务员",
-      "ja": "無重力レストランの給仕"
+      "ja": "無重力レストランの給仕",
+      "zh-TW": "失重餐廳裡的服務員"
     },
     "description": {
       "en": "Comedy by @airina_xyz · 30.2s · 16:9",
       "zh": "@airina_xyz 的喜剧作品 · 30.2 秒 · 16:9",
-      "ja": "@airina_xyz のコメディ作品 · 30.2秒 · 16:9"
+      "ja": "@airina_xyz のコメディ作品 · 30.2秒 · 16:9",
+      "zh-TW": "@airina_xyz 的喜劇作品 · 30.2 秒 · 16:9"
     },
     "category": "comedy",
     "categoryLabel": {
       "en": "Comedy",
       "zh": "喜剧",
-      "ja": "コメディ"
+      "ja": "コメディ",
+      "zh-TW": "喜劇"
     },
     "mode": "",
     "duration": "30.2s",
@@ -799,7 +890,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-waiter-serves-dinner-in-zero-gravity/video-66876884752564ae.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-waiter-serves-dinner-in-zero-gravity/poster-473b2556eec80e3f.jpg"
@@ -810,18 +902,21 @@
     "title": {
       "en": "Purple thunder on the battlefield",
       "zh": "战场上的紫色雷暴",
-      "ja": "戦場を走る紫の稲妻"
+      "ja": "戦場を走る紫の稲妻",
+      "zh-TW": "戰場上的紫色雷暴"
     },
     "description": {
       "en": "Fantasy by @Gwsubsa · 15.2s · 16:9",
       "zh": "@Gwsubsa 的奇幻作品 · 15.2 秒 · 16:9",
-      "ja": "@Gwsubsa のファンタジー作品 · 15.2秒 · 16:9"
+      "ja": "@Gwsubsa のファンタジー作品 · 15.2秒 · 16:9",
+      "zh-TW": "@Gwsubsa 的奇幻作品 · 15.2 秒 · 16:9"
     },
     "category": "fantasy",
     "categoryLabel": {
       "en": "Fantasy",
       "zh": "奇幻",
-      "ja": "ファンタジー"
+      "ja": "ファンタジー",
+      "zh-TW": "奇幻"
     },
     "mode": "",
     "duration": "15.2s",
@@ -834,7 +929,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/purple-thunder-on-the-battlefield/video-53d5c5f84022a350.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/purple-thunder-on-the-battlefield/poster-ce54959ef6102ceb.jpg"
@@ -845,18 +941,21 @@
     "title": {
       "en": "A schoolgirl's telekinetic outburst",
       "zh": "少女的念力爆发",
-      "ja": "少女が放つ念動力"
+      "ja": "少女が放つ念動力",
+      "zh-TW": "少女的念力爆發"
     },
     "description": {
       "en": "Fantasy by @Gwsubsa · 15.2s · 16:9",
       "zh": "@Gwsubsa 的奇幻作品 · 15.2 秒 · 16:9",
-      "ja": "@Gwsubsa のファンタジー作品 · 15.2秒 · 16:9"
+      "ja": "@Gwsubsa のファンタジー作品 · 15.2秒 · 16:9",
+      "zh-TW": "@Gwsubsa 的奇幻作品 · 15.2 秒 · 16:9"
     },
     "category": "fantasy",
     "categoryLabel": {
       "en": "Fantasy",
       "zh": "奇幻",
-      "ja": "ファンタジー"
+      "ja": "ファンタジー",
+      "zh-TW": "奇幻"
     },
     "mode": "",
     "duration": "15.2s",
@@ -869,7 +968,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-schoolgirl-s-telekinetic-outburst/video-8f30a3ad82f13415.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-schoolgirl-s-telekinetic-outburst/poster-6e12cf0ac4fef097.jpg"
@@ -880,18 +980,21 @@
     "title": {
       "en": "Wind and sunlight in hand-drawn animation",
       "zh": "手绘动画里的风和日光",
-      "ja": "手描きアニメの風と日差し"
+      "ja": "手描きアニメの風と日差し",
+      "zh-TW": "手繪動畫裡的風和日光"
     },
     "description": {
       "en": "Anime by @airina_xyz · 30.2s · 16:9",
       "zh": "@airina_xyz 的日式动画作品 · 30.2 秒 · 16:9",
-      "ja": "@airina_xyz のアニメ作品 · 30.2秒 · 16:9"
+      "ja": "@airina_xyz のアニメ作品 · 30.2秒 · 16:9",
+      "zh-TW": "@airina_xyz 的日式動畫作品 · 30.2 秒 · 16:9"
     },
     "category": "anime",
     "categoryLabel": {
       "en": "Anime",
       "zh": "日式动画",
-      "ja": "アニメ"
+      "ja": "アニメ",
+      "zh-TW": "日式動畫"
     },
     "mode": "",
     "duration": "30.2s",
@@ -904,7 +1007,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/wind-and-sunlight-in-hand-drawn-animation/video-c7ebfaa1a87ccbc8.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/wind-and-sunlight-in-hand-drawn-animation/poster-75f3c316f638ddc6.jpg"
@@ -915,18 +1019,21 @@
     "title": {
       "en": "Grandma guards her secret recipe",
       "zh": "奶奶的秘密食谱",
-      "ja": "祖母が守る秘密のレシピ"
+      "ja": "祖母が守る秘密のレシピ",
+      "zh-TW": "奶奶的秘密食譜"
     },
     "description": {
       "en": "Comedy by @airina_xyz · 20.3s · 16:9",
       "zh": "@airina_xyz 的喜剧作品 · 20.3 秒 · 16:9",
-      "ja": "@airina_xyz のコメディ作品 · 20.3秒 · 16:9"
+      "ja": "@airina_xyz のコメディ作品 · 20.3秒 · 16:9",
+      "zh-TW": "@airina_xyz 的喜劇作品 · 20.3 秒 · 16:9"
     },
     "category": "comedy",
     "categoryLabel": {
       "en": "Comedy",
       "zh": "喜剧",
-      "ja": "コメディ"
+      "ja": "コメディ",
+      "zh-TW": "喜劇"
     },
     "mode": "",
     "duration": "20.3s",
@@ -939,7 +1046,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/grandma-guards-her-secret-recipe/video-bfb375d28a9598e9.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/grandma-guards-her-secret-recipe/poster-4f5be63119d78e99.jpg"
@@ -950,18 +1058,21 @@
     "title": {
       "en": "A missing shoe at the bottom of the well",
       "zh": "井底的那只鞋",
-      "ja": "井戸の底にある片方の靴"
+      "ja": "井戸の底にある片方の靴",
+      "zh-TW": "井底的那隻鞋"
     },
     "description": {
       "en": "Horror by @john87445528 · 60.1s · 3:4",
       "zh": "@john87445528 的惊悚作品 · 60.1 秒 · 3:4",
-      "ja": "@john87445528 のホラー作品 · 60.1秒 · 3:4"
+      "ja": "@john87445528 のホラー作品 · 60.1秒 · 3:4",
+      "zh-TW": "@john87445528 的驚悚作品 · 60.1 秒 · 3:4"
     },
     "category": "horror",
     "categoryLabel": {
       "en": "Horror",
       "zh": "惊悚",
-      "ja": "ホラー"
+      "ja": "ホラー",
+      "zh-TW": "驚悚"
     },
     "mode": "",
     "duration": "60.1s",
@@ -974,7 +1085,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-missing-shoe-at-the-bottom-of-the-well/video-23b26732b842c05c.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-missing-shoe-at-the-bottom-of-the-well/poster-8e856851ca6022cf.jpg"
@@ -985,18 +1097,21 @@
     "title": {
       "en": "A vintage Hong Kong wuxia scene",
       "zh": "复古港片武侠场景",
-      "ja": "往年の香港武侠映画"
+      "ja": "往年の香港武侠映画",
+      "zh-TW": "復古港片武俠場景"
     },
     "description": {
       "en": "Short films by @abulu8 · 29.5s · 16:9",
       "zh": "@abulu8 的剧情短片作品 · 29.5 秒 · 16:9",
-      "ja": "@abulu8 の短編映画作品 · 29.5秒 · 16:9"
+      "ja": "@abulu8 の短編映画作品 · 29.5秒 · 16:9",
+      "zh-TW": "@abulu8 的劇情短片作品 · 29.5 秒 · 16:9"
     },
     "category": "short-films",
     "categoryLabel": {
       "en": "Short films",
       "zh": "剧情短片",
-      "ja": "短編映画"
+      "ja": "短編映画",
+      "zh-TW": "劇情短片"
     },
     "mode": "",
     "duration": "29.5s",
@@ -1009,7 +1124,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-vintage-hong-kong-wuxia-scene/video-bac851b31dde7daa.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-vintage-hong-kong-wuxia-scene/poster-b8391169bdfb6c7f.jpg"
@@ -1020,18 +1136,21 @@
     "title": {
       "en": "Skyfall Protocol in ten timed shots",
       "zh": "十个定时分镜的机甲对决",
-      "ja": "十カットで描く巨大メカ対決"
+      "ja": "十カットで描く巨大メカ対決",
+      "zh-TW": "十個定時分鏡的機甲對決"
     },
     "description": {
       "en": "Fantasy by @MaAyyoub · 30.2s · 21:9",
       "zh": "@MaAyyoub 的奇幻作品 · 30.2 秒 · 21:9",
-      "ja": "@MaAyyoub のファンタジー作品 · 30.2秒 · 21:9"
+      "ja": "@MaAyyoub のファンタジー作品 · 30.2秒 · 21:9",
+      "zh-TW": "@MaAyyoub 的奇幻作品 · 30.2 秒 · 21:9"
     },
     "category": "fantasy",
     "categoryLabel": {
       "en": "Fantasy",
       "zh": "奇幻",
-      "ja": "ファンタジー"
+      "ja": "ファンタジー",
+      "zh-TW": "奇幻"
     },
     "mode": "",
     "duration": "30.2s",
@@ -1044,7 +1163,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/skyfall-protocol-in-ten-timed-shots/video-962ef7a7b4e5b229.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/skyfall-protocol-in-ten-timed-shots/poster-41e5c7d49a3fe5ec.jpg"
@@ -1055,18 +1175,21 @@
     "title": {
       "en": "A breakfast table becomes a skatepark",
       "zh": "早餐桌变成滑板场",
-      "ja": "朝食のテーブルがスケート場に"
+      "ja": "朝食のテーブルがスケート場に",
+      "zh-TW": "早餐桌變成滑板場"
     },
     "description": {
       "en": "Animation by @Gwsubsa · 15.1s · 16:9",
       "zh": "@Gwsubsa 的动画作品 · 15.1 秒 · 16:9",
-      "ja": "@Gwsubsa のアニメーション作品 · 15.1秒 · 16:9"
+      "ja": "@Gwsubsa のアニメーション作品 · 15.1秒 · 16:9",
+      "zh-TW": "@Gwsubsa 的動畫作品 · 15.1 秒 · 16:9"
     },
     "category": "animation",
     "categoryLabel": {
       "en": "Animation",
       "zh": "动画",
-      "ja": "アニメーション"
+      "ja": "アニメーション",
+      "zh-TW": "動畫"
     },
     "mode": "",
     "duration": "15.1s",
@@ -1079,7 +1202,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-breakfast-table-becomes-a-skatepark/video-7b30803c8fea2534.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-breakfast-table-becomes-a-skatepark/poster-3415203805f4fc45.jpg"
@@ -1090,18 +1214,21 @@
     "title": {
       "en": "The gears inside a countryside castle",
       "zh": "乡间城堡里的齿轮",
-      "ja": "田園の城で回る歯車"
+      "ja": "田園の城で回る歯車",
+      "zh-TW": "鄉間城堡裡的齒輪"
     },
     "description": {
       "en": "Fantasy by @deebeeeff · 15.2s · 16:9",
       "zh": "@deebeeeff 的奇幻作品 · 15.2 秒 · 16:9",
-      "ja": "@deebeeeff のファンタジー作品 · 15.2秒 · 16:9"
+      "ja": "@deebeeeff のファンタジー作品 · 15.2秒 · 16:9",
+      "zh-TW": "@deebeeeff 的奇幻作品 · 15.2 秒 · 16:9"
     },
     "category": "fantasy",
     "categoryLabel": {
       "en": "Fantasy",
       "zh": "奇幻",
-      "ja": "ファンタジー"
+      "ja": "ファンタジー",
+      "zh-TW": "奇幻"
     },
     "mode": "",
     "duration": "15.2s",
@@ -1114,7 +1241,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-gears-inside-a-countryside-castle/video-cd6c7f5455cec241.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-gears-inside-a-countryside-castle/poster-10431d91c77cec48.jpg"
@@ -1125,18 +1253,21 @@
     "title": {
       "en": "Thanksgiving cleanup runs backwards",
       "zh": "倒放的感恩节餐桌",
-      "ja": "逆再生される感謝祭の食卓"
+      "ja": "逆再生される感謝祭の食卓",
+      "zh-TW": "倒放的感恩節餐桌"
     },
     "description": {
       "en": "Comedy by @airina_xyz · 20.3s · 16:9",
       "zh": "@airina_xyz 的喜剧作品 · 20.3 秒 · 16:9",
-      "ja": "@airina_xyz のコメディ作品 · 20.3秒 · 16:9"
+      "ja": "@airina_xyz のコメディ作品 · 20.3秒 · 16:9",
+      "zh-TW": "@airina_xyz 的喜劇作品 · 20.3 秒 · 16:9"
     },
     "category": "comedy",
     "categoryLabel": {
       "en": "Comedy",
       "zh": "喜剧",
-      "ja": "コメディ"
+      "ja": "コメディ",
+      "zh-TW": "喜劇"
     },
     "mode": "",
     "duration": "20.3s",
@@ -1149,7 +1280,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-cleanup-runs-backwards/video-5d273ac75a655523.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-cleanup-runs-backwards/poster-631f9b28c7b2f5c9.jpg"
@@ -1160,18 +1292,21 @@
     "title": {
       "en": "Robot boxing in an industrial arena",
       "zh": "工业竞技场里的机器人拳击",
-      "ja": "工業アリーナのロボットボクシング"
+      "ja": "工業アリーナのロボットボクシング",
+      "zh-TW": "工業競技場裡的機器人拳擊"
     },
     "description": {
       "en": "Action by @VirgowatiShema · 17.7s · 16:9",
       "zh": "@VirgowatiShema 的动作作品 · 17.7 秒 · 16:9",
-      "ja": "@VirgowatiShema のアクション作品 · 17.7秒 · 16:9"
+      "ja": "@VirgowatiShema のアクション作品 · 17.7秒 · 16:9",
+      "zh-TW": "@VirgowatiShema 的動作作品 · 17.7 秒 · 16:9"
     },
     "category": "action",
     "categoryLabel": {
       "en": "Action",
       "zh": "动作",
-      "ja": "アクション"
+      "ja": "アクション",
+      "zh-TW": "動作"
     },
     "mode": "",
     "duration": "17.7s",
@@ -1184,7 +1319,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/robot-boxing-in-an-industrial-arena/video-60842de90fbe8040.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/robot-boxing-in-an-industrial-arena/poster-b38c20bd7e369a18.jpg"
@@ -1195,18 +1331,21 @@
     "title": {
       "en": "Night stalls in Bangkok",
       "zh": "曼谷的深夜摊位",
-      "ja": "バンコクの夜の屋台"
+      "ja": "バンコクの夜の屋台",
+      "zh-TW": "曼谷的深夜攤位"
     },
     "description": {
       "en": "Anime by @studio_oneroom · 15.2s · 16:9",
       "zh": "@studio_oneroom 的日式动画作品 · 15.2 秒 · 16:9",
-      "ja": "@studio_oneroom のアニメ作品 · 15.2秒 · 16:9"
+      "ja": "@studio_oneroom のアニメ作品 · 15.2秒 · 16:9",
+      "zh-TW": "@studio_oneroom 的日式動畫作品 · 15.2 秒 · 16:9"
     },
     "category": "anime",
     "categoryLabel": {
       "en": "Anime",
       "zh": "日式动画",
-      "ja": "アニメ"
+      "ja": "アニメ",
+      "zh-TW": "日式動畫"
     },
     "mode": "",
     "duration": "15.2s",
@@ -1219,7 +1358,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/night-stalls-in-bangkok/video-6762bedf93232620.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/night-stalls-in-bangkok/poster-faf2e31cb2733344.jpg"
@@ -1230,18 +1370,21 @@
     "title": {
       "en": "A weary knight falls from his horse",
       "zh": "疲惫骑士坠马的一刻",
-      "ja": "疲れた騎士が馬から落ちる瞬間"
+      "ja": "疲れた騎士が馬から落ちる瞬間",
+      "zh-TW": "疲憊騎士墜馬的一刻"
     },
     "description": {
       "en": "Short films by @Gwsubsa · 15.2s · 16:9",
       "zh": "@Gwsubsa 的剧情短片作品 · 15.2 秒 · 16:9",
-      "ja": "@Gwsubsa の短編映画作品 · 15.2秒 · 16:9"
+      "ja": "@Gwsubsa の短編映画作品 · 15.2秒 · 16:9",
+      "zh-TW": "@Gwsubsa 的劇情短片作品 · 15.2 秒 · 16:9"
     },
     "category": "short-films",
     "categoryLabel": {
       "en": "Short films",
       "zh": "剧情短片",
-      "ja": "短編映画"
+      "ja": "短編映画",
+      "zh-TW": "劇情短片"
     },
     "mode": "",
     "duration": "15.2s",
@@ -1254,7 +1397,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-weary-knight-falls-from-his-horse/video-3f0c93828dee710c.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-weary-knight-falls-from-his-horse/poster-651fa124c68ddecf.jpg"
@@ -1265,18 +1409,21 @@
     "title": {
       "en": "An anime showdown over the last dinner roll",
       "zh": "争夺最后一个餐包",
-      "ja": "最後のパンをめぐるアニメ対決"
+      "ja": "最後のパンをめぐるアニメ対決",
+      "zh-TW": "爭奪最後一個餐包"
     },
     "description": {
       "en": "Anime by @airina_xyz · 20.3s · 16:9",
       "zh": "@airina_xyz 的日式动画作品 · 20.3 秒 · 16:9",
-      "ja": "@airina_xyz のアニメ作品 · 20.3秒 · 16:9"
+      "ja": "@airina_xyz のアニメ作品 · 20.3秒 · 16:9",
+      "zh-TW": "@airina_xyz 的日式動畫作品 · 20.3 秒 · 16:9"
     },
     "category": "anime",
     "categoryLabel": {
       "en": "Anime",
       "zh": "日式动画",
-      "ja": "アニメ"
+      "ja": "アニメ",
+      "zh-TW": "日式動畫"
     },
     "mode": "",
     "duration": "20.3s",
@@ -1289,7 +1436,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/an-anime-showdown-over-the-last-dinner-roll/video-04c6aa1647810f90.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/an-anime-showdown-over-the-last-dinner-roll/poster-d5820091a78de43e.jpg"
@@ -1300,18 +1448,21 @@
     "title": {
       "en": "A blind swordsman in a dark folktale",
       "zh": "黑暗民谣里的盲剑客",
-      "ja": "暗い民話の盲目の剣士"
+      "ja": "暗い民話の盲目の剣士",
+      "zh-TW": "黑暗民謠裡的盲劍客"
     },
     "description": {
       "en": "Anime by @oggii_0 · 15.1s · 16:9",
       "zh": "@oggii_0 的日式动画作品 · 15.1 秒 · 16:9",
-      "ja": "@oggii_0 のアニメ作品 · 15.1秒 · 16:9"
+      "ja": "@oggii_0 のアニメ作品 · 15.1秒 · 16:9",
+      "zh-TW": "@oggii_0 的日式動畫作品 · 15.1 秒 · 16:9"
     },
     "category": "anime",
     "categoryLabel": {
       "en": "Anime",
       "zh": "日式动画",
-      "ja": "アニメ"
+      "ja": "アニメ",
+      "zh-TW": "日式動畫"
     },
     "mode": "",
     "duration": "15.1s",
@@ -1324,7 +1475,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-blind-swordsman-in-a-dark-folktale/video-f802a89dc3b95d4d.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-blind-swordsman-in-a-dark-folktale/poster-d90a094234e1a550.jpg"
@@ -1335,18 +1487,21 @@
     "title": {
       "en": "A late-night conversation at home",
       "zh": "深夜客厅的对话",
-      "ja": "深夜の居間での会話"
+      "ja": "深夜の居間での会話",
+      "zh-TW": "深夜客廳的對話"
     },
     "description": {
       "en": "Dialogue by @prjcthrzn_ · 30.8s · 16:9",
       "zh": "@prjcthrzn_ 的对白作品 · 30.8 秒 · 16:9",
-      "ja": "@prjcthrzn_ の会話劇作品 · 30.8秒 · 16:9"
+      "ja": "@prjcthrzn_ の会話劇作品 · 30.8秒 · 16:9",
+      "zh-TW": "@prjcthrzn_ 的對白作品 · 30.8 秒 · 16:9"
     },
     "category": "dialogue",
     "categoryLabel": {
       "en": "Dialogue",
       "zh": "对白",
-      "ja": "会話劇"
+      "ja": "会話劇",
+      "zh-TW": "對白"
     },
     "mode": "",
     "duration": "30.8s",
@@ -1359,7 +1514,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-late-night-conversation-at-home/video-c2148d5dd530ce32.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-late-night-conversation-at-home/poster-d3b735d4a0fdc8ef.jpg"
@@ -1370,18 +1526,21 @@
     "title": {
       "en": "Two machines face off in neon rain",
       "zh": "霓虹雨夜的机械对决",
-      "ja": "ネオンの雨で対峙する二機"
+      "ja": "ネオンの雨で対峙する二機",
+      "zh-TW": "霓虹雨夜的機械對決"
     },
     "description": {
       "en": "Action by @VirgowatiShema · 17.4s · 16:9",
       "zh": "@VirgowatiShema 的动作作品 · 17.4 秒 · 16:9",
-      "ja": "@VirgowatiShema のアクション作品 · 17.4秒 · 16:9"
+      "ja": "@VirgowatiShema のアクション作品 · 17.4秒 · 16:9",
+      "zh-TW": "@VirgowatiShema 的動作作品 · 17.4 秒 · 16:9"
     },
     "category": "action",
     "categoryLabel": {
       "en": "Action",
       "zh": "动作",
-      "ja": "アクション"
+      "ja": "アクション",
+      "zh-TW": "動作"
     },
     "mode": "",
     "duration": "17.4s",
@@ -1394,7 +1553,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/two-machines-face-off-in-neon-rain/video-5312b91d0347ba23.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/two-machines-face-off-in-neon-rain/poster-0c40080b3464995a.jpg"
@@ -1405,18 +1565,21 @@
     "title": {
       "en": "A knight faces Cerberus on the stone steps",
       "zh": "石阶上对峙三头犬",
-      "ja": "石段でケルベロスと対峙"
+      "ja": "石段でケルベロスと対峙",
+      "zh-TW": "石階上對峙三頭犬"
     },
     "description": {
       "en": "Fantasy by @AwajiAqua · 15.2s · 16:9",
       "zh": "@AwajiAqua 的奇幻作品 · 15.2 秒 · 16:9",
-      "ja": "@AwajiAqua のファンタジー作品 · 15.2秒 · 16:9"
+      "ja": "@AwajiAqua のファンタジー作品 · 15.2秒 · 16:9",
+      "zh-TW": "@AwajiAqua 的奇幻作品 · 15.2 秒 · 16:9"
     },
     "category": "fantasy",
     "categoryLabel": {
       "en": "Fantasy",
       "zh": "奇幻",
-      "ja": "ファンタジー"
+      "ja": "ファンタジー",
+      "zh-TW": "奇幻"
     },
     "mode": "",
     "duration": "15.2s",
@@ -1429,7 +1592,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-knight-faces-cerberus-on-the-stone-steps/video-9acbd09d8e98efc5.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-knight-faces-cerberus-on-the-stone-steps/poster-e592847ecc73a08a.jpg"
@@ -1440,18 +1604,21 @@
     "title": {
       "en": "After dark at an American railway station",
       "zh": "美国火车站的惊魂一夜",
-      "ja": "米国の駅に訪れる恐怖の夜"
+      "ja": "米国の駅に訪れる恐怖の夜",
+      "zh-TW": "美國火車站的驚魂一夜"
     },
     "description": {
       "en": "Horror by @john_my07 · 30.3s · 16:9",
       "zh": "@john_my07 的惊悚作品 · 30.3 秒 · 16:9",
-      "ja": "@john_my07 のホラー作品 · 30.3秒 · 16:9"
+      "ja": "@john_my07 のホラー作品 · 30.3秒 · 16:9",
+      "zh-TW": "@john_my07 的驚悚作品 · 30.3 秒 · 16:9"
     },
     "category": "horror",
     "categoryLabel": {
       "en": "Horror",
       "zh": "惊悚",
-      "ja": "ホラー"
+      "ja": "ホラー",
+      "zh-TW": "驚悚"
     },
     "mode": "",
     "duration": "30.3s",
@@ -1464,7 +1631,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/after-dark-at-an-american-railway-station/video-b536d215adef78af.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/after-dark-at-an-american-railway-station/poster-ff96419883a53e95.jpg"
@@ -1475,18 +1643,21 @@
     "title": {
       "en": "The city bows down for a Parisian coffee",
       "zh": "巴黎街头的咖啡时刻",
-      "ja": "パリの街角のコーヒータイム"
+      "ja": "パリの街角のコーヒータイム",
+      "zh-TW": "巴黎街頭的咖啡時刻"
     },
     "description": {
       "en": "Fashion by @Ciri_ai · 22.6s · 16:9",
       "zh": "@Ciri_ai 的时尚作品 · 22.6 秒 · 16:9",
-      "ja": "@Ciri_ai のファッション作品 · 22.6秒 · 16:9"
+      "ja": "@Ciri_ai のファッション作品 · 22.6秒 · 16:9",
+      "zh-TW": "@Ciri_ai 的時尚作品 · 22.6 秒 · 16:9"
     },
     "category": "fashion",
     "categoryLabel": {
       "en": "Fashion",
       "zh": "时尚",
-      "ja": "ファッション"
+      "ja": "ファッション",
+      "zh-TW": "時尚"
     },
     "mode": "",
     "duration": "22.6s",
@@ -1499,7 +1670,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-city-bows-down-for-a-parisian-coffee/video-5fa6196093b8a705.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-city-bows-down-for-a-parisian-coffee/poster-c272a60add936e6a.jpg"
@@ -1510,18 +1682,21 @@
     "title": {
       "en": "A galaxy in the cranberry sauce",
       "zh": "蔓越莓酱里的银河",
-      "ja": "クランベリーソースの銀河"
+      "ja": "クランベリーソースの銀河",
+      "zh-TW": "蔓越莓醬裡的銀河"
     },
     "description": {
       "en": "Fantasy by @airina_xyz · 20.3s · 16:9",
       "zh": "@airina_xyz 的奇幻作品 · 20.3 秒 · 16:9",
-      "ja": "@airina_xyz のファンタジー作品 · 20.3秒 · 16:9"
+      "ja": "@airina_xyz のファンタジー作品 · 20.3秒 · 16:9",
+      "zh-TW": "@airina_xyz 的奇幻作品 · 20.3 秒 · 16:9"
     },
     "category": "fantasy",
     "categoryLabel": {
       "en": "Fantasy",
       "zh": "奇幻",
-      "ja": "ファンタジー"
+      "ja": "ファンタジー",
+      "zh-TW": "奇幻"
     },
     "mode": "",
     "duration": "20.3s",
@@ -1534,7 +1709,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-galaxy-in-the-cranberry-sauce/video-87a491f8af8b00fd.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-galaxy-in-the-cranberry-sauce/poster-4969ee4a92936b74.jpg"
@@ -1545,18 +1721,21 @@
     "title": {
       "en": "A Jeju summer on a family camcorder",
       "zh": "家用摄像机里的济州岛之夏",
-      "ja": "家庭用ビデオで撮る済州島の夏"
+      "ja": "家庭用ビデオで撮る済州島の夏",
+      "zh-TW": "家用攝像機裡的濟州島之夏"
     },
     "description": {
       "en": "Vlog by @SimplyAnnisa · 30.2s · 16:9",
       "zh": "@SimplyAnnisa 的生活记录作品 · 30.2 秒 · 16:9",
-      "ja": "@SimplyAnnisa の日常記録作品 · 30.2秒 · 16:9"
+      "ja": "@SimplyAnnisa の日常記録作品 · 30.2秒 · 16:9",
+      "zh-TW": "@SimplyAnnisa 的生活記錄作品 · 30.2 秒 · 16:9"
     },
     "category": "vlog",
     "categoryLabel": {
       "en": "Vlog",
       "zh": "生活记录",
-      "ja": "日常記録"
+      "ja": "日常記録",
+      "zh-TW": "生活記錄"
     },
     "mode": "",
     "duration": "30.2s",
@@ -1569,7 +1748,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-jeju-summer-on-a-family-camcorder/video-041a8c4c6d662dc9.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-jeju-summer-on-a-family-camcorder/poster-c31b628da1561492.jpg"
@@ -1580,18 +1760,21 @@
     "title": {
       "en": "A blacksmith hears the patrol outside",
       "zh": "铁匠听见门外的巡逻声",
-      "ja": "鍛冶屋が聞いた巡回の足音"
+      "ja": "鍛冶屋が聞いた巡回の足音",
+      "zh-TW": "鐵匠聽見門外的巡邏聲"
     },
     "description": {
       "en": "Short films by @HarrysKomi · 26.6s · 16:9",
       "zh": "@HarrysKomi 的剧情短片作品 · 26.6 秒 · 16:9",
-      "ja": "@HarrysKomi の短編映画作品 · 26.6秒 · 16:9"
+      "ja": "@HarrysKomi の短編映画作品 · 26.6秒 · 16:9",
+      "zh-TW": "@HarrysKomi 的劇情短片作品 · 26.6 秒 · 16:9"
     },
     "category": "short-films",
     "categoryLabel": {
       "en": "Short films",
       "zh": "剧情短片",
-      "ja": "短編映画"
+      "ja": "短編映画",
+      "zh-TW": "劇情短片"
     },
     "mode": "",
     "duration": "26.6s",
@@ -1604,7 +1787,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-blacksmith-hears-the-patrol-outside/video-cb2400b220a50919.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-blacksmith-hears-the-patrol-outside/poster-cc0ffc53904c96a9.jpg"
@@ -1615,18 +1799,21 @@
     "title": {
       "en": "Matching a race car and driver across shots",
       "zh": "赛车与车手的跨镜头一致性",
-      "ja": "カットをまたぐレーサーと車の連続性"
+      "ja": "カットをまたぐレーサーと車の連続性",
+      "zh-TW": "賽車與車手的跨鏡頭一致性"
     },
     "description": {
       "en": "Advertising by @magiai_hq · 29.9s · 16:9",
       "zh": "@magiai_hq 的广告作品 · 29.9 秒 · 16:9",
-      "ja": "@magiai_hq の広告作品 · 29.9秒 · 16:9"
+      "ja": "@magiai_hq の広告作品 · 29.9秒 · 16:9",
+      "zh-TW": "@magiai_hq 的廣告作品 · 29.9 秒 · 16:9"
     },
     "category": "advertising",
     "categoryLabel": {
       "en": "Advertising",
       "zh": "广告",
-      "ja": "広告"
+      "ja": "広告",
+      "zh-TW": "廣告"
     },
     "mode": "",
     "duration": "29.9s",
@@ -1639,7 +1826,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/matching-a-race-car-and-driver-across-shots/video-c87cf4d96d938460.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/matching-a-race-car-and-driver-across-shots/poster-97f46d9b6f41d0a6.jpg"
@@ -1650,18 +1838,21 @@
     "title": {
       "en": "The unlikely hero of a seaside city",
       "zh": "海滨小城里的意外英雄",
-      "ja": "海辺の街の思いがけない英雄"
+      "ja": "海辺の街の思いがけない英雄",
+      "zh-TW": "海濱小城裡的意外英雄"
     },
     "description": {
       "en": "Animation by @AIwithkhan · 30.1s · 16:9",
       "zh": "@AIwithkhan 的动画作品 · 30.1 秒 · 16:9",
-      "ja": "@AIwithkhan のアニメーション作品 · 30.1秒 · 16:9"
+      "ja": "@AIwithkhan のアニメーション作品 · 30.1秒 · 16:9",
+      "zh-TW": "@AIwithkhan 的動畫作品 · 30.1 秒 · 16:9"
     },
     "category": "animation",
     "categoryLabel": {
       "en": "Animation",
       "zh": "动画",
-      "ja": "アニメーション"
+      "ja": "アニメーション",
+      "zh-TW": "動畫"
     },
     "mode": "",
     "duration": "30.1s",
@@ -1674,7 +1865,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-unlikely-hero-of-a-seaside-city/video-703acaba5e6d830d.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-unlikely-hero-of-a-seaside-city/poster-8b4ec5eb8799ce45.jpg"
@@ -1685,18 +1877,21 @@
     "title": {
       "en": "Cinematic action in a dim corridor",
       "zh": "暗廊里的动作动画",
-      "ja": "薄暗い廊下のアニメアクション"
+      "ja": "薄暗い廊下のアニメアクション",
+      "zh-TW": "暗廊裡的動作動畫"
     },
     "description": {
       "en": "Anime by @studio_oneroom · 15.2s · 16:9",
       "zh": "@studio_oneroom 的日式动画作品 · 15.2 秒 · 16:9",
-      "ja": "@studio_oneroom のアニメ作品 · 15.2秒 · 16:9"
+      "ja": "@studio_oneroom のアニメ作品 · 15.2秒 · 16:9",
+      "zh-TW": "@studio_oneroom 的日式動畫作品 · 15.2 秒 · 16:9"
     },
     "category": "anime",
     "categoryLabel": {
       "en": "Anime",
       "zh": "日式动画",
-      "ja": "アニメ"
+      "ja": "アニメ",
+      "zh-TW": "日式動畫"
     },
     "mode": "",
     "duration": "15.2s",
@@ -1709,7 +1904,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/cinematic-action-in-a-dim-corridor/video-8f54de431fae2ff2.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/cinematic-action-in-a-dim-corridor/poster-1a0ee6d923c8261c.jpg"
@@ -1720,18 +1916,21 @@
     "title": {
       "en": "A Thanksgiving host races between rooms",
       "zh": "穿梭在房间里的感恩节主人",
-      "ja": "部屋を駆け回る感謝祭のホスト"
+      "ja": "部屋を駆け回る感謝祭のホスト",
+      "zh-TW": "穿梭在房間裡的感恩節主人"
     },
     "description": {
       "en": "Comedy by @airina_xyz · 20.3s · 16:9",
       "zh": "@airina_xyz 的喜剧作品 · 20.3 秒 · 16:9",
-      "ja": "@airina_xyz のコメディ作品 · 20.3秒 · 16:9"
+      "ja": "@airina_xyz のコメディ作品 · 20.3秒 · 16:9",
+      "zh-TW": "@airina_xyz 的喜劇作品 · 20.3 秒 · 16:9"
     },
     "category": "comedy",
     "categoryLabel": {
       "en": "Comedy",
       "zh": "喜剧",
-      "ja": "コメディ"
+      "ja": "コメディ",
+      "zh-TW": "喜劇"
     },
     "mode": "",
     "duration": "20.3s",
@@ -1744,7 +1943,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-thanksgiving-host-races-between-rooms/video-d0e0fc1899a30ca9.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-thanksgiving-host-races-between-rooms/poster-9bca2a3eda120529.jpg"
@@ -1755,18 +1955,21 @@
     "title": {
       "en": "Inside a chibi Coca-Cola factory",
       "zh": "走进迷你可乐工厂",
-      "ja": "ミニチュアのコーラ工場へ"
+      "ja": "ミニチュアのコーラ工場へ",
+      "zh-TW": "走進迷你可樂工廠"
     },
     "description": {
       "en": "Advertising by @AIwithSynthia · 30.3s · 16:9",
       "zh": "@AIwithSynthia 的广告作品 · 30.3 秒 · 16:9",
-      "ja": "@AIwithSynthia の広告作品 · 30.3秒 · 16:9"
+      "ja": "@AIwithSynthia の広告作品 · 30.3秒 · 16:9",
+      "zh-TW": "@AIwithSynthia 的廣告作品 · 30.3 秒 · 16:9"
     },
     "category": "advertising",
     "categoryLabel": {
       "en": "Advertising",
       "zh": "广告",
-      "ja": "広告"
+      "ja": "広告",
+      "zh-TW": "廣告"
     },
     "mode": "",
     "duration": "30.3s",
@@ -1779,7 +1982,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/inside-a-chibi-coca-cola-factory/video-e2abd168da3e0529.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/inside-a-chibi-coca-cola-factory/poster-dff28037703b26df.jpg"
@@ -1790,18 +1994,21 @@
     "title": {
       "en": "The woodcutter and the breathing hillside",
       "zh": "樵夫与会呼吸的山丘",
-      "ja": "木こりと呼吸する丘"
+      "ja": "木こりと呼吸する丘",
+      "zh-TW": "樵夫與會呼吸的山丘"
     },
     "description": {
       "en": "Fantasy by @HarrysKomi · 22.6s · 16:9",
       "zh": "@HarrysKomi 的奇幻作品 · 22.6 秒 · 16:9",
-      "ja": "@HarrysKomi のファンタジー作品 · 22.6秒 · 16:9"
+      "ja": "@HarrysKomi のファンタジー作品 · 22.6秒 · 16:9",
+      "zh-TW": "@HarrysKomi 的奇幻作品 · 22.6 秒 · 16:9"
     },
     "category": "fantasy",
     "categoryLabel": {
       "en": "Fantasy",
       "zh": "奇幻",
-      "ja": "ファンタジー"
+      "ja": "ファンタジー",
+      "zh-TW": "奇幻"
     },
     "mode": "",
     "duration": "22.6s",
@@ -1814,7 +2021,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-woodcutter-and-the-breathing-hillside/video-084f05ecac73b10c.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-woodcutter-and-the-breathing-hillside/poster-53f8013b7e0b4245.jpg"
@@ -1825,18 +2033,21 @@
     "title": {
       "en": "Keeping the lighthouse running in a storm",
       "zh": "风暴中守住灯塔",
-      "ja": "嵐の中で灯台を守る"
+      "ja": "嵐の中で灯台を守る",
+      "zh-TW": "風暴中守住燈塔"
     },
     "description": {
       "en": "Short films by @johnAGI168 · 30.2s · 16:9",
       "zh": "@johnAGI168 的剧情短片作品 · 30.2 秒 · 16:9",
-      "ja": "@johnAGI168 の短編映画作品 · 30.2秒 · 16:9"
+      "ja": "@johnAGI168 の短編映画作品 · 30.2秒 · 16:9",
+      "zh-TW": "@johnAGI168 的劇情短片作品 · 30.2 秒 · 16:9"
     },
     "category": "short-films",
     "categoryLabel": {
       "en": "Short films",
       "zh": "剧情短片",
-      "ja": "短編映画"
+      "ja": "短編映画",
+      "zh-TW": "劇情短片"
     },
     "mode": "",
     "duration": "30.2s",
@@ -1849,7 +2060,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/keeping-the-lighthouse-running-in-a-storm/video-aefea8e47dd279a9.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/keeping-the-lighthouse-running-in-a-storm/poster-b63e0c9cdbdd281a.jpg"
@@ -1860,18 +2072,21 @@
     "title": {
       "en": "A tiny kitchen crew cooks a giant breakfast",
       "zh": "迷你厨师团做巨型早餐",
-      "ja": "小さな料理人たちの巨大な朝食"
+      "ja": "小さな料理人たちの巨大な朝食",
+      "zh-TW": "迷你廚師團做巨型早餐"
     },
     "description": {
       "en": "Animation by @RuzainaMeer · 30.2s · 16:9",
       "zh": "@RuzainaMeer 的动画作品 · 30.2 秒 · 16:9",
-      "ja": "@RuzainaMeer のアニメーション作品 · 30.2秒 · 16:9"
+      "ja": "@RuzainaMeer のアニメーション作品 · 30.2秒 · 16:9",
+      "zh-TW": "@RuzainaMeer 的動畫作品 · 30.2 秒 · 16:9"
     },
     "category": "animation",
     "categoryLabel": {
       "en": "Animation",
       "zh": "动画",
-      "ja": "アニメーション"
+      "ja": "アニメーション",
+      "zh-TW": "動畫"
     },
     "mode": "",
     "duration": "30.2s",
@@ -1884,7 +2099,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-tiny-kitchen-crew-cooks-a-giant-breakfast/video-ccf2c70db14cfb34.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-tiny-kitchen-crew-cooks-a-giant-breakfast/poster-793b2fb15f9b0c37.jpg"
@@ -1895,18 +2111,21 @@
     "title": {
       "en": "A miniature Thanksgiving pie factory",
       "zh": "微缩感恩节派工厂",
-      "ja": "ミニチュアのパイ工場"
+      "ja": "ミニチュアのパイ工場",
+      "zh-TW": "微縮感恩節派工廠"
     },
     "description": {
       "en": "Animation by @airina_xyz · 20.3s · 16:9",
       "zh": "@airina_xyz 的动画作品 · 20.3 秒 · 16:9",
-      "ja": "@airina_xyz のアニメーション作品 · 20.3秒 · 16:9"
+      "ja": "@airina_xyz のアニメーション作品 · 20.3秒 · 16:9",
+      "zh-TW": "@airina_xyz 的動畫作品 · 20.3 秒 · 16:9"
     },
     "category": "animation",
     "categoryLabel": {
       "en": "Animation",
       "zh": "动画",
-      "ja": "アニメーション"
+      "ja": "アニメーション",
+      "zh-TW": "動畫"
     },
     "mode": "",
     "duration": "20.3s",
@@ -1919,7 +2138,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-miniature-thanksgiving-pie-factory/video-6ce47e71524b26d4.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-miniature-thanksgiving-pie-factory/poster-1a7106db9f02197c.jpg"
@@ -1930,18 +2150,21 @@
     "title": {
       "en": "A winter day from a camera roll",
       "zh": "相册里的冬日生活",
-      "ja": "カメラロールの冬の一日"
+      "ja": "カメラロールの冬の一日",
+      "zh-TW": "相簿裡的冬日生活"
     },
     "description": {
       "en": "Vlog by @Ciri_ai · 30.2s · 16:9",
       "zh": "@Ciri_ai 的生活记录作品 · 30.2 秒 · 16:9",
-      "ja": "@Ciri_ai の日常記録作品 · 30.2秒 · 16:9"
+      "ja": "@Ciri_ai の日常記録作品 · 30.2秒 · 16:9",
+      "zh-TW": "@Ciri_ai 的生活記錄作品 · 30.2 秒 · 16:9"
     },
     "category": "vlog",
     "categoryLabel": {
       "en": "Vlog",
       "zh": "生活记录",
-      "ja": "日常記録"
+      "ja": "日常記録",
+      "zh-TW": "生活記錄"
     },
     "mode": "",
     "duration": "30.2s",
@@ -1954,7 +2177,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-winter-day-from-a-camera-roll/video-fe74b6b6a7bf9064.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-winter-day-from-a-camera-roll/poster-e9e3ebc75ebc02d8.jpg"
@@ -1965,18 +2189,21 @@
     "title": {
       "en": "Thanksgiving dinner on the runway",
       "zh": "把感恩节晚餐穿上秀场",
-      "ja": "感謝祭の料理をまとうランウェイ"
+      "ja": "感謝祭の料理をまとうランウェイ",
+      "zh-TW": "把感恩節晚餐穿上秀場"
     },
     "description": {
       "en": "Fashion by @airina_xyz · 20.3s · 16:9",
       "zh": "@airina_xyz 的时尚作品 · 20.3 秒 · 16:9",
-      "ja": "@airina_xyz のファッション作品 · 20.3秒 · 16:9"
+      "ja": "@airina_xyz のファッション作品 · 20.3秒 · 16:9",
+      "zh-TW": "@airina_xyz 的時尚作品 · 20.3 秒 · 16:9"
     },
     "category": "fashion",
     "categoryLabel": {
       "en": "Fashion",
       "zh": "时尚",
-      "ja": "ファッション"
+      "ja": "ファッション",
+      "zh-TW": "時尚"
     },
     "mode": "",
     "duration": "20.3s",
@@ -1989,7 +2216,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-dinner-on-the-runway/video-ffce540c6d60c8a4.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-dinner-on-the-runway/poster-5e72e4df4d539c4a.jpg"
@@ -2000,18 +2228,21 @@
     "title": {
       "en": "The last train home",
       "zh": "回家的末班列车",
-      "ja": "帰りの最終列車"
+      "ja": "帰りの最終列車",
+      "zh-TW": "回家的末班列車"
     },
     "description": {
       "en": "Horror by @oggii_0 · 30.2s · 16:9",
       "zh": "@oggii_0 的惊悚作品 · 30.2 秒 · 16:9",
-      "ja": "@oggii_0 のホラー作品 · 30.2秒 · 16:9"
+      "ja": "@oggii_0 のホラー作品 · 30.2秒 · 16:9",
+      "zh-TW": "@oggii_0 的驚悚作品 · 30.2 秒 · 16:9"
     },
     "category": "horror",
     "categoryLabel": {
       "en": "Horror",
       "zh": "惊悚",
-      "ja": "ホラー"
+      "ja": "ホラー",
+      "zh-TW": "驚悚"
     },
     "mode": "",
     "duration": "30.2s",
@@ -2024,7 +2255,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-last-train-home/video-bdeaafbd0dac691c.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-last-train-home/poster-84d0389d43c00156.jpg"
@@ -2035,18 +2267,21 @@
     "title": {
       "en": "A master chef's food commercial",
       "zh": "主厨的美食广告",
-      "ja": "シェフが魅せる料理CM"
+      "ja": "シェフが魅せる料理CM",
+      "zh-TW": "主廚的美食廣告"
     },
     "description": {
       "en": "Advertising by @ChillaiKalan__ · 15.2s · 16:9",
       "zh": "@ChillaiKalan__ 的广告作品 · 15.2 秒 · 16:9",
-      "ja": "@ChillaiKalan__ の広告作品 · 15.2秒 · 16:9"
+      "ja": "@ChillaiKalan__ の広告作品 · 15.2秒 · 16:9",
+      "zh-TW": "@ChillaiKalan__ 的廣告作品 · 15.2 秒 · 16:9"
     },
     "category": "advertising",
     "categoryLabel": {
       "en": "Advertising",
       "zh": "广告",
-      "ja": "広告"
+      "ja": "広告",
+      "zh-TW": "廣告"
     },
     "mode": "",
     "duration": "15.2s",
@@ -2059,7 +2294,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-master-chef-s-food-commercial/video-12c6eb84317306a8.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-master-chef-s-food-commercial/poster-774c7715594750aa.jpg"
@@ -2070,18 +2306,21 @@
     "title": {
       "en": "A thirty-second open-world gameplay reel",
       "zh": "三十秒开放世界游戏演示",
-      "ja": "三十秒のオープンワールドゲーム映像"
+      "ja": "三十秒のオープンワールドゲーム映像",
+      "zh-TW": "三十秒開放世界遊戲演示"
     },
     "description": {
       "en": "Gameplay by @mehvishs25 · 30.3s · 16:9",
       "zh": "@mehvishs25 的游戏作品 · 30.3 秒 · 16:9",
-      "ja": "@mehvishs25 のゲーム作品 · 30.3秒 · 16:9"
+      "ja": "@mehvishs25 のゲーム作品 · 30.3秒 · 16:9",
+      "zh-TW": "@mehvishs25 的遊戲作品 · 30.3 秒 · 16:9"
     },
     "category": "gameplay",
     "categoryLabel": {
       "en": "Gameplay",
       "zh": "游戏",
-      "ja": "ゲーム"
+      "ja": "ゲーム",
+      "zh-TW": "遊戲"
     },
     "mode": "",
     "duration": "30.3s",
@@ -2094,7 +2333,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-thirty-second-open-world-gameplay-reel/video-706804173e5007d1.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-thirty-second-open-world-gameplay-reel/poster-1bef96a736434c9d.jpg"
@@ -2105,18 +2345,21 @@
     "title": {
       "en": "One dinner table in eight settings",
       "zh": "一张餐桌，八个场景",
-      "ja": "八つの場所を巡る一つの食卓"
+      "ja": "八つの場所を巡る一つの食卓",
+      "zh-TW": "一張餐桌，八個場景"
     },
     "description": {
       "en": "Fantasy by @airina_xyz · 20.3s · 16:9",
       "zh": "@airina_xyz 的奇幻作品 · 20.3 秒 · 16:9",
-      "ja": "@airina_xyz のファンタジー作品 · 20.3秒 · 16:9"
+      "ja": "@airina_xyz のファンタジー作品 · 20.3秒 · 16:9",
+      "zh-TW": "@airina_xyz 的奇幻作品 · 20.3 秒 · 16:9"
     },
     "category": "fantasy",
     "categoryLabel": {
       "en": "Fantasy",
       "zh": "奇幻",
-      "ja": "ファンタジー"
+      "ja": "ファンタジー",
+      "zh-TW": "奇幻"
     },
     "mode": "",
     "duration": "20.3s",
@@ -2129,7 +2372,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/one-dinner-table-in-eight-settings/video-fbe1259cfb79d8b1.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/one-dinner-table-in-eight-settings/poster-9f7a69e2726a7fcd.jpg"
@@ -2140,18 +2384,21 @@
     "title": {
       "en": "A chameleon chase at the floating market",
       "zh": "水上集市的变色龙追逐战",
-      "ja": "水上市場のカメレオン騒動"
+      "ja": "水上市場のカメレオン騒動",
+      "zh-TW": "水上集市的變色龍追逐戰"
     },
     "description": {
       "en": "Animation by @sebatheepan · 28.6s · 16:9",
       "zh": "@sebatheepan 的动画作品 · 28.6 秒 · 16:9",
-      "ja": "@sebatheepan のアニメーション作品 · 28.6秒 · 16:9"
+      "ja": "@sebatheepan のアニメーション作品 · 28.6秒 · 16:9",
+      "zh-TW": "@sebatheepan 的動畫作品 · 28.6 秒 · 16:9"
     },
     "category": "animation",
     "categoryLabel": {
       "en": "Animation",
       "zh": "动画",
-      "ja": "アニメーション"
+      "ja": "アニメーション",
+      "zh-TW": "動畫"
     },
     "mode": "",
     "duration": "28.6s",
@@ -2164,7 +2411,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-chameleon-chase-at-the-floating-market/video-6ad22d2406019e26.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-chameleon-chase-at-the-floating-market/poster-e428f1f2549faf5d.jpg"
@@ -2175,18 +2423,21 @@
     "title": {
       "en": "In a hurry from bedroom to taxi",
       "zh": "从卧室一路赶到出租车",
-      "ja": "寝室からタクシーまで大急ぎ"
+      "ja": "寝室からタクシーまで大急ぎ",
+      "zh-TW": "從臥室一路趕到計程車"
     },
     "description": {
       "en": "Comedy by @AIwithSynthia · 30.3s · 16:9",
       "zh": "@AIwithSynthia 的喜剧作品 · 30.3 秒 · 16:9",
-      "ja": "@AIwithSynthia のコメディ作品 · 30.3秒 · 16:9"
+      "ja": "@AIwithSynthia のコメディ作品 · 30.3秒 · 16:9",
+      "zh-TW": "@AIwithSynthia 的喜劇作品 · 30.3 秒 · 16:9"
     },
     "category": "comedy",
     "categoryLabel": {
       "en": "Comedy",
       "zh": "喜剧",
-      "ja": "コメディ"
+      "ja": "コメディ",
+      "zh-TW": "喜劇"
     },
     "mode": "",
     "duration": "30.3s",
@@ -2199,7 +2450,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/in-a-hurry-from-bedroom-to-taxi/video-d701d8f63342f97c.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/in-a-hurry-from-bedroom-to-taxi/poster-78bc8ecbcc76b2ad.jpg"
@@ -2210,18 +2462,21 @@
     "title": {
       "en": "A canyon romance on 35mm film",
       "zh": "35 毫米胶片里的峡谷爱情",
-      "ja": "35ミリで描く峡谷の恋"
+      "ja": "35ミリで描く峡谷の恋",
+      "zh-TW": "35 毫米底片裡的峽谷愛情"
     },
     "description": {
       "en": "Short films by @johnAGI168 · 24.2s · 9:16",
       "zh": "@johnAGI168 的剧情短片作品 · 24.2 秒 · 9:16",
-      "ja": "@johnAGI168 の短編映画作品 · 24.2秒 · 9:16"
+      "ja": "@johnAGI168 の短編映画作品 · 24.2秒 · 9:16",
+      "zh-TW": "@johnAGI168 的劇情短片作品 · 24.2 秒 · 9:16"
     },
     "category": "short-films",
     "categoryLabel": {
       "en": "Short films",
       "zh": "剧情短片",
-      "ja": "短編映画"
+      "ja": "短編映画",
+      "zh-TW": "劇情短片"
     },
     "mode": "",
     "duration": "24.2s",
@@ -2234,7 +2489,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-canyon-romance-on-35mm-film/video-c7aef2aeac0a2928.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-canyon-romance-on-35mm-film/poster-9059aebcbff83417.jpg"
@@ -2245,18 +2501,21 @@
     "title": {
       "en": "A busy morning in twelve home-video shots",
       "zh": "十二个家用镜头里的早晨",
-      "ja": "十二カットで追う慌ただしい朝"
+      "ja": "十二カットで追う慌ただしい朝",
+      "zh-TW": "十二個家用鏡頭裡的早晨"
     },
     "description": {
       "en": "Vlog by @john_my07 · 30.3s · 16:9",
       "zh": "@john_my07 的生活记录作品 · 30.3 秒 · 16:9",
-      "ja": "@john_my07 の日常記録作品 · 30.3秒 · 16:9"
+      "ja": "@john_my07 の日常記録作品 · 30.3秒 · 16:9",
+      "zh-TW": "@john_my07 的生活記錄作品 · 30.3 秒 · 16:9"
     },
     "category": "vlog",
     "categoryLabel": {
       "en": "Vlog",
       "zh": "生活记录",
-      "ja": "日常記録"
+      "ja": "日常記録",
+      "zh-TW": "生活記錄"
     },
     "mode": "",
     "duration": "30.3s",
@@ -2269,7 +2528,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-busy-morning-in-twelve-home-video-shots/video-f68a446a41b25b74.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-busy-morning-in-twelve-home-video-shots/poster-142876a45c992698.jpg"
@@ -2280,18 +2540,21 @@
     "title": {
       "en": "A miniature athlete in a giant sports shop",
       "zh": "巨型体育用品店里的迷你运动员",
-      "ja": "巨大なスポーツ店の小さな選手"
+      "ja": "巨大なスポーツ店の小さな選手",
+      "zh-TW": "巨型體育用品店裡的迷你運動員"
     },
     "description": {
       "en": "Animation by @AIwithkhan · 30.3s · 16:9",
       "zh": "@AIwithkhan 的动画作品 · 30.3 秒 · 16:9",
-      "ja": "@AIwithkhan のアニメーション作品 · 30.3秒 · 16:9"
+      "ja": "@AIwithkhan のアニメーション作品 · 30.3秒 · 16:9",
+      "zh-TW": "@AIwithkhan 的動畫作品 · 30.3 秒 · 16:9"
     },
     "category": "animation",
     "categoryLabel": {
       "en": "Animation",
       "zh": "动画",
-      "ja": "アニメーション"
+      "ja": "アニメーション",
+      "zh-TW": "動畫"
     },
     "mode": "",
     "duration": "30.3s",
@@ -2304,7 +2567,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-miniature-athlete-in-a-giant-sports-shop/video-e731edc9314adadd.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-miniature-athlete-in-a-giant-sports-shop/poster-5b73a867c7fb6046.jpg"
@@ -2315,18 +2579,21 @@
     "title": {
       "en": "A routine stop through a body camera",
       "zh": "执法记录仪里的例行停车",
-      "ja": "ボディカメラから見た車の停止"
+      "ja": "ボディカメラから見た車の停止",
+      "zh-TW": "執法記錄儀裡的例行停車"
     },
     "description": {
       "en": "Comedy by @weiinberg · 12.4s · 16:9",
       "zh": "@weiinberg 的喜剧作品 · 12.4 秒 · 16:9",
-      "ja": "@weiinberg のコメディ作品 · 12.4秒 · 16:9"
+      "ja": "@weiinberg のコメディ作品 · 12.4秒 · 16:9",
+      "zh-TW": "@weiinberg 的喜劇作品 · 12.4 秒 · 16:9"
     },
     "category": "comedy",
     "categoryLabel": {
       "en": "Comedy",
       "zh": "喜剧",
-      "ja": "コメディ"
+      "ja": "コメディ",
+      "zh-TW": "喜劇"
     },
     "mode": "",
     "duration": "12.4s",
@@ -2339,7 +2606,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-routine-stop-through-a-body-camera/video-b5c79d96e9610766.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-routine-stop-through-a-body-camera/poster-50ae85465dc1f791.jpg"
@@ -2350,18 +2618,21 @@
     "title": {
       "en": "Two streaks of light in a bamboo forest",
       "zh": "竹林里的两道光",
-      "ja": "竹林を走る二筋の光"
+      "ja": "竹林を走る二筋の光",
+      "zh-TW": "竹林裡的兩道光"
     },
     "description": {
       "en": "Fantasy by @HarrysKomi · 18.8s · 16:9",
       "zh": "@HarrysKomi 的奇幻作品 · 18.8 秒 · 16:9",
-      "ja": "@HarrysKomi のファンタジー作品 · 18.8秒 · 16:9"
+      "ja": "@HarrysKomi のファンタジー作品 · 18.8秒 · 16:9",
+      "zh-TW": "@HarrysKomi 的奇幻作品 · 18.8 秒 · 16:9"
     },
     "category": "fantasy",
     "categoryLabel": {
       "en": "Fantasy",
       "zh": "奇幻",
-      "ja": "ファンタジー"
+      "ja": "ファンタジー",
+      "zh-TW": "奇幻"
     },
     "mode": "",
     "duration": "18.8s",
@@ -2374,7 +2645,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/two-streaks-of-light-in-a-bamboo-forest/video-c067a8c34baa3921.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/two-streaks-of-light-in-a-bamboo-forest/poster-fe72ce2159a2dc9c.jpg"
@@ -2385,18 +2657,21 @@
     "title": {
       "en": "The Thanksgiving interrogation",
       "zh": "感恩节餐桌上的盘问",
-      "ja": "感謝祭の食卓での質問攻め"
+      "ja": "感謝祭の食卓での質問攻め",
+      "zh-TW": "感恩節餐桌上的盤問"
     },
     "description": {
       "en": "Comedy by @airina_xyz · 20.3s · 16:9",
       "zh": "@airina_xyz 的喜剧作品 · 20.3 秒 · 16:9",
-      "ja": "@airina_xyz のコメディ作品 · 20.3秒 · 16:9"
+      "ja": "@airina_xyz のコメディ作品 · 20.3秒 · 16:9",
+      "zh-TW": "@airina_xyz 的喜劇作品 · 20.3 秒 · 16:9"
     },
     "category": "comedy",
     "categoryLabel": {
       "en": "Comedy",
       "zh": "喜剧",
-      "ja": "コメディ"
+      "ja": "コメディ",
+      "zh-TW": "喜劇"
     },
     "mode": "",
     "duration": "20.3s",
@@ -2409,7 +2684,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-thanksgiving-interrogation/video-28f5ea2625f13e88.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-thanksgiving-interrogation/poster-8494bc0cd70950ed.jpg"
@@ -2420,18 +2696,21 @@
     "title": {
       "en": "The dream after Thanksgiving dinner",
       "zh": "感恩节晚餐后的一场梦",
-      "ja": "感謝祭の夕食後の夢"
+      "ja": "感謝祭の夕食後の夢",
+      "zh-TW": "感恩節晚餐後的一場夢"
     },
     "description": {
       "en": "Fantasy by @airina_xyz · 20.3s · 16:9",
       "zh": "@airina_xyz 的奇幻作品 · 20.3 秒 · 16:9",
-      "ja": "@airina_xyz のファンタジー作品 · 20.3秒 · 16:9"
+      "ja": "@airina_xyz のファンタジー作品 · 20.3秒 · 16:9",
+      "zh-TW": "@airina_xyz 的奇幻作品 · 20.3 秒 · 16:9"
     },
     "category": "fantasy",
     "categoryLabel": {
       "en": "Fantasy",
       "zh": "奇幻",
-      "ja": "ファンタジー"
+      "ja": "ファンタジー",
+      "zh-TW": "奇幻"
     },
     "mode": "",
     "duration": "20.3s",
@@ -2444,7 +2723,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-dream-after-thanksgiving-dinner/video-9d039245d304971d.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-dream-after-thanksgiving-dinner/poster-43b1c8e533fe935a.jpg"
@@ -2455,18 +2735,21 @@
     "title": {
       "en": "Thanksgiving dinner with sports commentary",
       "zh": "用体育解说播报感恩节晚餐",
-      "ja": "スポーツ実況で送る感謝祭の夕食"
+      "ja": "スポーツ実況で送る感謝祭の夕食",
+      "zh-TW": "用體育解說播報感恩節晚餐"
     },
     "description": {
       "en": "Comedy by @airina_xyz · 20.3s · 16:9",
       "zh": "@airina_xyz 的喜剧作品 · 20.3 秒 · 16:9",
-      "ja": "@airina_xyz のコメディ作品 · 20.3秒 · 16:9"
+      "ja": "@airina_xyz のコメディ作品 · 20.3秒 · 16:9",
+      "zh-TW": "@airina_xyz 的喜劇作品 · 20.3 秒 · 16:9"
     },
     "category": "comedy",
     "categoryLabel": {
       "en": "Comedy",
       "zh": "喜剧",
-      "ja": "コメディ"
+      "ja": "コメディ",
+      "zh-TW": "喜劇"
     },
     "mode": "",
     "duration": "20.3s",
@@ -2479,7 +2762,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-dinner-with-sports-commentary/video-85fca187170ad0ff.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-dinner-with-sports-commentary/poster-58f8b5aaa942010d.jpg"
@@ -2490,18 +2774,21 @@
     "title": {
       "en": "Three brothers meet a drunken master",
       "zh": "三兄弟遇上醉拳师傅",
-      "ja": "三兄弟と酔拳の達人"
+      "ja": "三兄弟と酔拳の達人",
+      "zh-TW": "三兄弟遇上醉拳師傅"
     },
     "description": {
       "en": "Comedy by @abulu8 · 30.3s · 16:9",
       "zh": "@abulu8 的喜剧作品 · 30.3 秒 · 16:9",
-      "ja": "@abulu8 のコメディ作品 · 30.3秒 · 16:9"
+      "ja": "@abulu8 のコメディ作品 · 30.3秒 · 16:9",
+      "zh-TW": "@abulu8 的喜劇作品 · 30.3 秒 · 16:9"
     },
     "category": "comedy",
     "categoryLabel": {
       "en": "Comedy",
       "zh": "喜剧",
-      "ja": "コメディ"
+      "ja": "コメディ",
+      "zh-TW": "喜劇"
     },
     "mode": "",
     "duration": "30.3s",
@@ -2514,7 +2801,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/three-brothers-meet-a-drunken-master/video-f7971c7a981b6e76.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/three-brothers-meet-a-drunken-master/poster-f88081e2ea5104fb.jpg"
@@ -2525,18 +2813,21 @@
     "title": {
       "en": "A swordswoman pours wine in disguise",
       "zh": "伪装成侍者倒酒的女剑客",
-      "ja": "給仕に扮して酒を注ぐ剣士"
+      "ja": "給仕に扮して酒を注ぐ剣士",
+      "zh-TW": "偽裝成侍者倒酒的女劍客"
     },
     "description": {
       "en": "Short films by @HarrysKomi · 22.7s · 16:9",
       "zh": "@HarrysKomi 的剧情短片作品 · 22.7 秒 · 16:9",
-      "ja": "@HarrysKomi の短編映画作品 · 22.7秒 · 16:9"
+      "ja": "@HarrysKomi の短編映画作品 · 22.7秒 · 16:9",
+      "zh-TW": "@HarrysKomi 的劇情短片作品 · 22.7 秒 · 16:9"
     },
     "category": "short-films",
     "categoryLabel": {
       "en": "Short films",
       "zh": "剧情短片",
-      "ja": "短編映画"
+      "ja": "短編映画",
+      "zh-TW": "劇情短片"
     },
     "mode": "",
     "duration": "22.7s",
@@ -2549,7 +2840,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-swordswoman-pours-wine-in-disguise/video-ed26a17645149b5a.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-swordswoman-pours-wine-in-disguise/poster-690d7ae7b588cfd1.jpg"
@@ -2560,18 +2852,21 @@
     "title": {
       "en": "A yak becomes a clock hand",
       "zh": "牦牛变成了时钟指针",
-      "ja": "時計の針になったヤク"
+      "ja": "時計の針になったヤク",
+      "zh-TW": "犛牛變成了時鐘指標"
     },
     "description": {
       "en": "Animation by @sebatheepan · 28.6s · 16:9",
       "zh": "@sebatheepan 的动画作品 · 28.6 秒 · 16:9",
-      "ja": "@sebatheepan のアニメーション作品 · 28.6秒 · 16:9"
+      "ja": "@sebatheepan のアニメーション作品 · 28.6秒 · 16:9",
+      "zh-TW": "@sebatheepan 的動畫作品 · 28.6 秒 · 16:9"
     },
     "category": "animation",
     "categoryLabel": {
       "en": "Animation",
       "zh": "动画",
-      "ja": "アニメーション"
+      "ja": "アニメーション",
+      "zh-TW": "動畫"
     },
     "mode": "",
     "duration": "28.6s",
@@ -2584,7 +2879,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-yak-becomes-a-clock-hand/video-39e67c1cea06a8b6.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-yak-becomes-a-clock-hand/poster-544038005a43ba22.jpg"
@@ -2595,18 +2891,21 @@
     "title": {
       "en": "A quiet cup of noodles in anime",
       "zh": "动画里的一杯泡面",
-      "ja": "アニメで描くカップ麺"
+      "ja": "アニメで描くカップ麺",
+      "zh-TW": "動畫裡的一杯泡麵"
     },
     "description": {
       "en": "Anime by @studio_oneroom · 17.1s · 16:9",
       "zh": "@studio_oneroom 的日式动画作品 · 17.1 秒 · 16:9",
-      "ja": "@studio_oneroom のアニメ作品 · 17.1秒 · 16:9"
+      "ja": "@studio_oneroom のアニメ作品 · 17.1秒 · 16:9",
+      "zh-TW": "@studio_oneroom 的日式動畫作品 · 17.1 秒 · 16:9"
     },
     "category": "anime",
     "categoryLabel": {
       "en": "Anime",
       "zh": "日式动画",
-      "ja": "アニメ"
+      "ja": "アニメ",
+      "zh-TW": "日式動畫"
     },
     "mode": "",
     "duration": "17.1s",
@@ -2619,7 +2918,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-quiet-cup-of-noodles-in-anime/video-12940c144831a0e4.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-quiet-cup-of-noodles-in-anime/poster-371fe005b2b15db1.jpg"
@@ -2630,18 +2930,21 @@
     "title": {
       "en": "Transferring a duet to two new characters",
       "zh": "把双人舞迁移到新角色",
-      "ja": "二人の新キャラクターに移すダンス"
+      "ja": "二人の新キャラクターに移すダンス",
+      "zh-TW": "把雙人舞遷移到新角色"
     },
     "description": {
       "en": "Dance by @johnAGI168 · 15.2s · 9:16",
       "zh": "@johnAGI168 的舞蹈作品 · 15.2 秒 · 9:16",
-      "ja": "@johnAGI168 のダンス作品 · 15.2秒 · 9:16"
+      "ja": "@johnAGI168 のダンス作品 · 15.2秒 · 9:16",
+      "zh-TW": "@johnAGI168 的舞蹈作品 · 15.2 秒 · 9:16"
     },
     "category": "dance",
     "categoryLabel": {
       "en": "Dance",
       "zh": "舞蹈",
-      "ja": "ダンス"
+      "ja": "ダンス",
+      "zh-TW": "舞蹈"
     },
     "mode": "",
     "duration": "15.2s",
@@ -2654,7 +2957,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/transferring-a-duet-to-two-new-characters/video-9dbfb6c0e2a87858.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/transferring-a-duet-to-two-new-characters/poster-897351715e0b9662.jpg"
@@ -2665,18 +2969,21 @@
     "title": {
       "en": "The thirteenth floor chooses you",
       "zh": "被十三楼选中",
-      "ja": "十三階に選ばれる"
+      "ja": "十三階に選ばれる",
+      "zh-TW": "被十三樓選中"
     },
     "description": {
       "en": "Horror by @Hope_Ai01 · 30.2s · 16:9",
       "zh": "@Hope_Ai01 的惊悚作品 · 30.2 秒 · 16:9",
-      "ja": "@Hope_Ai01 のホラー作品 · 30.2秒 · 16:9"
+      "ja": "@Hope_Ai01 のホラー作品 · 30.2秒 · 16:9",
+      "zh-TW": "@Hope_Ai01 的驚悚作品 · 30.2 秒 · 16:9"
     },
     "category": "horror",
     "categoryLabel": {
       "en": "Horror",
       "zh": "惊悚",
-      "ja": "ホラー"
+      "ja": "ホラー",
+      "zh-TW": "驚悚"
     },
     "mode": "",
     "duration": "30.2s",
@@ -2689,7 +2996,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-thirteenth-floor-chooses-you/video-e806cd749d44ca8f.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-thirteenth-floor-chooses-you/poster-c5cc6ac10f91c634.jpg"
@@ -2700,18 +3008,21 @@
     "title": {
       "en": "A disaster movie on a dinner plate",
       "zh": "餐盘上的灾难片",
-      "ja": "皿の上のパニック映画"
+      "ja": "皿の上のパニック映画",
+      "zh-TW": "餐盤上的災難片"
     },
     "description": {
       "en": "Comedy by @airina_xyz · 20.3s · 16:9",
       "zh": "@airina_xyz 的喜剧作品 · 20.3 秒 · 16:9",
-      "ja": "@airina_xyz のコメディ作品 · 20.3秒 · 16:9"
+      "ja": "@airina_xyz のコメディ作品 · 20.3秒 · 16:9",
+      "zh-TW": "@airina_xyz 的喜劇作品 · 20.3 秒 · 16:9"
     },
     "category": "comedy",
     "categoryLabel": {
       "en": "Comedy",
       "zh": "喜剧",
-      "ja": "コメディ"
+      "ja": "コメディ",
+      "zh-TW": "喜劇"
     },
     "mode": "",
     "duration": "20.3s",
@@ -2724,7 +3035,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-disaster-movie-on-a-dinner-plate/video-9b1d2a4046617910.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-disaster-movie-on-a-dinner-plate/poster-6cf7077bf13f1fde.jpg"
@@ -2735,18 +3047,21 @@
     "title": {
       "en": "A city escape and a superhero reveal",
       "zh": "逃离城市后的英雄变装",
-      "ja": "街からの脱出とヒーローの変身"
+      "ja": "街からの脱出とヒーローの変身",
+      "zh-TW": "逃離城市後的英雄變裝"
     },
     "description": {
       "en": "Fantasy by @Gwsubsa · 15.2s · 16:9",
       "zh": "@Gwsubsa 的奇幻作品 · 15.2 秒 · 16:9",
-      "ja": "@Gwsubsa のファンタジー作品 · 15.2秒 · 16:9"
+      "ja": "@Gwsubsa のファンタジー作品 · 15.2秒 · 16:9",
+      "zh-TW": "@Gwsubsa 的奇幻作品 · 15.2 秒 · 16:9"
     },
     "category": "fantasy",
     "categoryLabel": {
       "en": "Fantasy",
       "zh": "奇幻",
-      "ja": "ファンタジー"
+      "ja": "ファンタジー",
+      "zh-TW": "奇幻"
     },
     "mode": "",
     "duration": "15.2s",
@@ -2759,7 +3074,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-city-escape-and-a-superhero-reveal/video-8134113ffa3aaad1.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-city-escape-and-a-superhero-reveal/poster-53cbde8cbffb8071.jpg"
@@ -2770,18 +3086,21 @@
     "title": {
       "en": "A marriage proposal at the market",
       "zh": "菜市场里的婚期谈判",
-      "ja": "市場で交わす結婚の相談"
+      "ja": "市場で交わす結婚の相談",
+      "zh-TW": "菜市場裡的婚期談判"
     },
     "description": {
       "en": "Comedy by @abulu8 · 30.3s · 16:9",
       "zh": "@abulu8 的喜剧作品 · 30.3 秒 · 16:9",
-      "ja": "@abulu8 のコメディ作品 · 30.3秒 · 16:9"
+      "ja": "@abulu8 のコメディ作品 · 30.3秒 · 16:9",
+      "zh-TW": "@abulu8 的喜劇作品 · 30.3 秒 · 16:9"
     },
     "category": "comedy",
     "categoryLabel": {
       "en": "Comedy",
       "zh": "喜剧",
-      "ja": "コメディ"
+      "ja": "コメディ",
+      "zh-TW": "喜劇"
     },
     "mode": "",
     "duration": "30.3s",
@@ -2794,7 +3113,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-marriage-proposal-at-the-market/video-c84278eeedf6a4f9.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-marriage-proposal-at-the-market/poster-9d46ac875ec2ce43.jpg"
@@ -2805,18 +3125,21 @@
     "title": {
       "en": "An afternoon at a Japanese school baseball field",
       "zh": "日本校园棒球场的午后",
-      "ja": "学校の野球場の午後"
+      "ja": "学校の野球場の午後",
+      "zh-TW": "日本校園棒球場的午後"
     },
     "description": {
       "en": "Short films by @TanLuAI · 30.2s · 16:9",
       "zh": "@TanLuAI 的剧情短片作品 · 30.2 秒 · 16:9",
-      "ja": "@TanLuAI の短編映画作品 · 30.2秒 · 16:9"
+      "ja": "@TanLuAI の短編映画作品 · 30.2秒 · 16:9",
+      "zh-TW": "@TanLuAI 的劇情短片作品 · 30.2 秒 · 16:9"
     },
     "category": "short-films",
     "categoryLabel": {
       "en": "Short films",
       "zh": "剧情短片",
-      "ja": "短編映画"
+      "ja": "短編映画",
+      "zh-TW": "劇情短片"
     },
     "mode": "",
     "duration": "30.2s",
@@ -2829,7 +3152,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/an-afternoon-at-a-japanese-school-baseball-field/video-ff1668037585426c.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/an-afternoon-at-a-japanese-school-baseball-field/poster-d920a3ed78f1cdd1.jpg"
@@ -2840,18 +3164,21 @@
     "title": {
       "en": "Almost missing the flight",
       "zh": "差点错过的航班",
-      "ja": "飛行機に乗り遅れそうな日"
+      "ja": "飛行機に乗り遅れそうな日",
+      "zh-TW": "差點錯過的航班"
     },
     "description": {
       "en": "Animation by @mehvishs25 · 30.3s · 16:9",
       "zh": "@mehvishs25 的动画作品 · 30.3 秒 · 16:9",
-      "ja": "@mehvishs25 のアニメーション作品 · 30.3秒 · 16:9"
+      "ja": "@mehvishs25 のアニメーション作品 · 30.3秒 · 16:9",
+      "zh-TW": "@mehvishs25 的動畫作品 · 30.3 秒 · 16:9"
     },
     "category": "animation",
     "categoryLabel": {
       "en": "Animation",
       "zh": "动画",
-      "ja": "アニメーション"
+      "ja": "アニメーション",
+      "zh-TW": "動畫"
     },
     "mode": "",
     "duration": "30.3s",
@@ -2864,7 +3191,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/almost-missing-the-flight/video-9437c4a893ebdefe.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/almost-missing-the-flight/poster-2a3a59fa95645f74.jpg"
@@ -2875,18 +3203,21 @@
     "title": {
       "en": "The turkey negotiates at Thanksgiving",
       "zh": "会谈判的感恩节火鸡",
-      "ja": "感謝祭に交渉する七面鳥"
+      "ja": "感謝祭に交渉する七面鳥",
+      "zh-TW": "會談判的感恩節火雞"
     },
     "description": {
       "en": "Comedy by @airina_xyz · 20.3s · 16:9",
       "zh": "@airina_xyz 的喜剧作品 · 20.3 秒 · 16:9",
-      "ja": "@airina_xyz のコメディ作品 · 20.3秒 · 16:9"
+      "ja": "@airina_xyz のコメディ作品 · 20.3秒 · 16:9",
+      "zh-TW": "@airina_xyz 的喜劇作品 · 20.3 秒 · 16:9"
     },
     "category": "comedy",
     "categoryLabel": {
       "en": "Comedy",
       "zh": "喜剧",
-      "ja": "コメディ"
+      "ja": "コメディ",
+      "zh-TW": "喜劇"
     },
     "mode": "",
     "duration": "20.3s",
@@ -2899,7 +3230,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-turkey-negotiates-at-thanksgiving/video-47106d8edc7ddf82.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-turkey-negotiates-at-thanksgiving/poster-74b8420f99c7df0f.jpg"
@@ -2910,18 +3242,21 @@
     "title": {
       "en": "The miniature lighthouse keeper",
       "zh": "微缩世界的守塔人",
-      "ja": "小さな世界の灯台守"
+      "ja": "小さな世界の灯台守",
+      "zh-TW": "微縮世界的守塔人"
     },
     "description": {
       "en": "Animation by @Gwsubsa · 20.3s · 16:9",
       "zh": "@Gwsubsa 的动画作品 · 20.3 秒 · 16:9",
-      "ja": "@Gwsubsa のアニメーション作品 · 20.3秒 · 16:9"
+      "ja": "@Gwsubsa のアニメーション作品 · 20.3秒 · 16:9",
+      "zh-TW": "@Gwsubsa 的動畫作品 · 20.3 秒 · 16:9"
     },
     "category": "animation",
     "categoryLabel": {
       "en": "Animation",
       "zh": "动画",
-      "ja": "アニメーション"
+      "ja": "アニメーション",
+      "zh-TW": "動畫"
     },
     "mode": "",
     "duration": "20.3s",
@@ -2934,7 +3269,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-miniature-lighthouse-keeper/video-797938e0e0d00b57.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-miniature-lighthouse-keeper/poster-e8c57f4ddd898a68.jpg"
@@ -2945,18 +3281,21 @@
     "title": {
       "en": "A hand-drawn miniature adventurer",
       "zh": "手绘迷你冒险家",
-      "ja": "手描きの小さな冒険家"
+      "ja": "手描きの小さな冒険家",
+      "zh-TW": "手繪迷你冒險家"
     },
     "description": {
       "en": "Anime by @john_my07 · 30.3s · 16:9",
       "zh": "@john_my07 的日式动画作品 · 30.3 秒 · 16:9",
-      "ja": "@john_my07 のアニメ作品 · 30.3秒 · 16:9"
+      "ja": "@john_my07 のアニメ作品 · 30.3秒 · 16:9",
+      "zh-TW": "@john_my07 的日式動畫作品 · 30.3 秒 · 16:9"
     },
     "category": "anime",
     "categoryLabel": {
       "en": "Anime",
       "zh": "日式动画",
-      "ja": "アニメ"
+      "ja": "アニメ",
+      "zh-TW": "日式動畫"
     },
     "mode": "",
     "duration": "30.3s",
@@ -2969,7 +3308,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-hand-drawn-miniature-adventurer/video-8aed92c414134ac6.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-hand-drawn-miniature-adventurer/poster-bc298cafaa8013a1.jpg"
@@ -2980,18 +3320,21 @@
     "title": {
       "en": "A day in London",
       "zh": "伦敦的一天",
-      "ja": "ロンドンの一日"
+      "ja": "ロンドンの一日",
+      "zh-TW": "倫敦的一天"
     },
     "description": {
       "en": "Comedy by @AIwithkhan · 30.3s · 16:9",
       "zh": "@AIwithkhan 的喜剧作品 · 30.3 秒 · 16:9",
-      "ja": "@AIwithkhan のコメディ作品 · 30.3秒 · 16:9"
+      "ja": "@AIwithkhan のコメディ作品 · 30.3秒 · 16:9",
+      "zh-TW": "@AIwithkhan 的喜劇作品 · 30.3 秒 · 16:9"
     },
     "category": "comedy",
     "categoryLabel": {
       "en": "Comedy",
       "zh": "喜剧",
-      "ja": "コメディ"
+      "ja": "コメディ",
+      "zh-TW": "喜劇"
     },
     "mode": "",
     "duration": "30.3s",
@@ -3004,7 +3347,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-day-in-london/video-b14ed67c58e1e6cd.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-day-in-london/poster-e3a48997fc4d88aa.jpg"
@@ -3015,18 +3359,21 @@
     "title": {
       "en": "An old-school Hong Kong kung fu sequence",
       "zh": "复古港式功夫片段",
-      "ja": "往年の香港カンフー映画"
+      "ja": "往年の香港カンフー映画",
+      "zh-TW": "復古港式功夫片段"
     },
     "description": {
       "en": "Action by @abulu8 · 30.3s · 16:9",
       "zh": "@abulu8 的动作作品 · 30.3 秒 · 16:9",
-      "ja": "@abulu8 のアクション作品 · 30.3秒 · 16:9"
+      "ja": "@abulu8 のアクション作品 · 30.3秒 · 16:9",
+      "zh-TW": "@abulu8 的動作作品 · 30.3 秒 · 16:9"
     },
     "category": "action",
     "categoryLabel": {
       "en": "Action",
       "zh": "动作",
-      "ja": "アクション"
+      "ja": "アクション",
+      "zh-TW": "動作"
     },
     "mode": "",
     "duration": "30.3s",
@@ -3039,7 +3386,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/an-old-school-hong-kong-kung-fu-sequence/video-21fc81cf6aa2b6bb.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/an-old-school-hong-kong-kung-fu-sequence/poster-eab013502d55a80c.jpg"
@@ -3050,18 +3398,21 @@
     "title": {
       "en": "A Christmas greeting on a skyscraper",
       "zh": "摩天楼上的圣诞问候",
-      "ja": "高層ビルに浮かぶクリスマスの挨拶"
+      "ja": "高層ビルに浮かぶクリスマスの挨拶",
+      "zh-TW": "摩天樓上的聖誕問候"
     },
     "description": {
       "en": "Short films by @airina_xyz · 20.3s · 16:9",
       "zh": "@airina_xyz 的剧情短片作品 · 20.3 秒 · 16:9",
-      "ja": "@airina_xyz の短編映画作品 · 20.3秒 · 16:9"
+      "ja": "@airina_xyz の短編映画作品 · 20.3秒 · 16:9",
+      "zh-TW": "@airina_xyz 的劇情短片作品 · 20.3 秒 · 16:9"
     },
     "category": "short-films",
     "categoryLabel": {
       "en": "Short films",
       "zh": "剧情短片",
-      "ja": "短編映画"
+      "ja": "短編映画",
+      "zh-TW": "劇情短片"
     },
     "mode": "",
     "duration": "20.3s",
@@ -3074,7 +3425,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-christmas-greeting-on-a-skyscraper/video-940f2e73e89fa855.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-christmas-greeting-on-a-skyscraper/poster-961269a3f087c1a8.jpg"
@@ -3085,18 +3437,21 @@
     "title": {
       "en": "A winter evening in a pink-and-white pajama set",
       "zh": "粉白睡衣的冬夜居家镜头",
-      "ja": "ピンクのルームウェアで過ごす冬の夜"
+      "ja": "ピンクのルームウェアで過ごす冬の夜",
+      "zh-TW": "粉白睡衣的冬夜居家鏡頭"
     },
     "description": {
       "en": "Vlog by @ai_japan_muse · 30.2s · 9:16",
       "zh": "@ai_japan_muse 的生活记录作品 · 30.2 秒 · 9:16",
-      "ja": "@ai_japan_muse の日常記録作品 · 30.2秒 · 9:16"
+      "ja": "@ai_japan_muse の日常記録作品 · 30.2秒 · 9:16",
+      "zh-TW": "@ai_japan_muse 的生活記錄作品 · 30.2 秒 · 9:16"
     },
     "category": "vlog",
     "categoryLabel": {
       "en": "Vlog",
       "zh": "生活记录",
-      "ja": "日常記録"
+      "ja": "日常記録",
+      "zh-TW": "生活記錄"
     },
     "mode": "",
     "duration": "30.2s",
@@ -3109,7 +3464,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-winter-evening-in-a-pink-and-white-pajama-set/video-0a972c3ad3fb5b98.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-winter-evening-in-a-pink-and-white-pajama-set/poster-93a50deb896224f0.jpg"
@@ -3120,18 +3476,21 @@
     "title": {
       "en": "A giant black bird on the observation deck",
       "zh": "观景台上的巨型黑鸟",
-      "ja": "展望台に現れた巨大な黒い鳥"
+      "ja": "展望台に現れた巨大な黒い鳥",
+      "zh-TW": "觀景臺上的巨型黑鳥"
     },
     "description": {
       "en": "Fantasy by @MinaminAiXX · 15.2s · 16:9",
       "zh": "@MinaminAiXX 的奇幻作品 · 15.2 秒 · 16:9",
-      "ja": "@MinaminAiXX のファンタジー作品 · 15.2秒 · 16:9"
+      "ja": "@MinaminAiXX のファンタジー作品 · 15.2秒 · 16:9",
+      "zh-TW": "@MinaminAiXX 的奇幻作品 · 15.2 秒 · 16:9"
     },
     "category": "fantasy",
     "categoryLabel": {
       "en": "Fantasy",
       "zh": "奇幻",
-      "ja": "ファンタジー"
+      "ja": "ファンタジー",
+      "zh-TW": "奇幻"
     },
     "mode": "",
     "duration": "15.2s",
@@ -3144,7 +3503,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-giant-black-bird-on-the-observation-deck/video-c4c6be44203fb4ef.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-giant-black-bird-on-the-observation-deck/poster-bb2d8a6ea91ed1fb.jpg"
@@ -3155,18 +3515,21 @@
     "title": {
       "en": "An encounter at the Colosseum",
       "zh": "斗兽场里的意外相遇",
-      "ja": "コロッセオでの遭遇"
+      "ja": "コロッセオでの遭遇",
+      "zh-TW": "鬥獸場裡的意外相遇"
     },
     "description": {
       "en": "Fantasy by @MinaminAiXX · 15.3s · 16:9",
       "zh": "@MinaminAiXX 的奇幻作品 · 15.3 秒 · 16:9",
-      "ja": "@MinaminAiXX のファンタジー作品 · 15.3秒 · 16:9"
+      "ja": "@MinaminAiXX のファンタジー作品 · 15.3秒 · 16:9",
+      "zh-TW": "@MinaminAiXX 的奇幻作品 · 15.3 秒 · 16:9"
     },
     "category": "fantasy",
     "categoryLabel": {
       "en": "Fantasy",
       "zh": "奇幻",
-      "ja": "ファンタジー"
+      "ja": "ファンタジー",
+      "zh-TW": "奇幻"
     },
     "mode": "",
     "duration": "15.3s",
@@ -3179,7 +3542,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/an-encounter-at-the-colosseum/video-32884145ec1e4350.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/an-encounter-at-the-colosseum/poster-9b9364a10fb4953f.jpg"
@@ -3190,18 +3554,21 @@
     "title": {
       "en": "Christmas beneath the ocean",
       "zh": "海底圣诞节",
-      "ja": "海の底のクリスマス"
+      "ja": "海の底のクリスマス",
+      "zh-TW": "海底聖誕節"
     },
     "description": {
       "en": "Fantasy by @airina_xyz · 20.3s · 16:9",
       "zh": "@airina_xyz 的奇幻作品 · 20.3 秒 · 16:9",
-      "ja": "@airina_xyz のファンタジー作品 · 20.3秒 · 16:9"
+      "ja": "@airina_xyz のファンタジー作品 · 20.3秒 · 16:9",
+      "zh-TW": "@airina_xyz 的奇幻作品 · 20.3 秒 · 16:9"
     },
     "category": "fantasy",
     "categoryLabel": {
       "en": "Fantasy",
       "zh": "奇幻",
-      "ja": "ファンタジー"
+      "ja": "ファンタジー",
+      "zh-TW": "奇幻"
     },
     "mode": "",
     "duration": "20.3s",
@@ -3214,7 +3581,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-beneath-the-ocean/video-1646fcd7ac24c4a7.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-beneath-the-ocean/poster-e94acce6fb8c4304.jpg"
@@ -3225,18 +3593,21 @@
     "title": {
       "en": "Christmas cooking cut like an action film",
       "zh": "用动作片节奏剪圣诞大餐",
-      "ja": "アクション映画のようなクリスマス料理"
+      "ja": "アクション映画のようなクリスマス料理",
+      "zh-TW": "用動作片節奏剪聖誕大餐"
     },
     "description": {
       "en": "Short films by @airina_xyz · 20.3s · 16:9",
       "zh": "@airina_xyz 的剧情短片作品 · 20.3 秒 · 16:9",
-      "ja": "@airina_xyz の短編映画作品 · 20.3秒 · 16:9"
+      "ja": "@airina_xyz の短編映画作品 · 20.3秒 · 16:9",
+      "zh-TW": "@airina_xyz 的劇情短片作品 · 20.3 秒 · 16:9"
     },
     "category": "short-films",
     "categoryLabel": {
       "en": "Short films",
       "zh": "剧情短片",
-      "ja": "短編映画"
+      "ja": "短編映画",
+      "zh-TW": "劇情短片"
     },
     "mode": "",
     "duration": "20.3s",
@@ -3249,7 +3620,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-cooking-cut-like-an-action-film/video-586c9282e243643f.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-cooking-cut-like-an-action-film/poster-87d1cb0784db4406.jpg"
@@ -3260,18 +3632,21 @@
     "title": {
       "en": "A transformation at the cliff edge",
       "zh": "悬崖边的变身长镜头",
-      "ja": "崖の縁での変身を長回しで"
+      "ja": "崖の縁での変身を長回しで",
+      "zh-TW": "懸崖邊的變身長鏡頭"
     },
     "description": {
       "en": "Fantasy by @Refiner_Studio · 30.1s · 9:16",
       "zh": "@Refiner_Studio 的奇幻作品 · 30.1 秒 · 9:16",
-      "ja": "@Refiner_Studio のファンタジー作品 · 30.1秒 · 9:16"
+      "ja": "@Refiner_Studio のファンタジー作品 · 30.1秒 · 9:16",
+      "zh-TW": "@Refiner_Studio 的奇幻作品 · 30.1 秒 · 9:16"
     },
     "category": "fantasy",
     "categoryLabel": {
       "en": "Fantasy",
       "zh": "奇幻",
-      "ja": "ファンタジー"
+      "ja": "ファンタジー",
+      "zh-TW": "奇幻"
     },
     "mode": "",
     "duration": "30.1s",
@@ -3284,7 +3659,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-transformation-at-the-cliff-edge/video-653e22dbd128b12b.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-transformation-at-the-cliff-edge/poster-35c37a224bb23711.jpg"
@@ -3295,18 +3671,21 @@
     "title": {
       "en": "Christmas Eve at the robot factory",
       "zh": "机器人工厂的平安夜",
-      "ja": "ロボット工場のクリスマスイブ"
+      "ja": "ロボット工場のクリスマスイブ",
+      "zh-TW": "機器人工廠的平安夜"
     },
     "description": {
       "en": "Animation by @airina_xyz · 20.3s · 16:9",
       "zh": "@airina_xyz 的动画作品 · 20.3 秒 · 16:9",
-      "ja": "@airina_xyz のアニメーション作品 · 20.3秒 · 16:9"
+      "ja": "@airina_xyz のアニメーション作品 · 20.3秒 · 16:9",
+      "zh-TW": "@airina_xyz 的動畫作品 · 20.3 秒 · 16:9"
     },
     "category": "animation",
     "categoryLabel": {
       "en": "Animation",
       "zh": "动画",
-      "ja": "アニメーション"
+      "ja": "アニメーション",
+      "zh-TW": "動畫"
     },
     "mode": "",
     "duration": "20.3s",
@@ -3319,7 +3698,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-eve-at-the-robot-factory/video-059e8a05ae5cff38.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-eve-at-the-robot-factory/poster-12768b1e8b468b3d.jpg"
@@ -3330,18 +3710,21 @@
     "title": {
       "en": "A pink basketball rolls through Hong Kong",
       "zh": "粉色篮球穿过香港街市",
-      "ja": "香港の市場を転がるピンクのボール"
+      "ja": "香港の市場を転がるピンクのボール",
+      "zh-TW": "粉色籃球穿過香港街市"
     },
     "description": {
       "en": "Animation by @samiphere · 30.2s · 16:9",
       "zh": "@samiphere 的动画作品 · 30.2 秒 · 16:9",
-      "ja": "@samiphere のアニメーション作品 · 30.2秒 · 16:9"
+      "ja": "@samiphere のアニメーション作品 · 30.2秒 · 16:9",
+      "zh-TW": "@samiphere 的動畫作品 · 30.2 秒 · 16:9"
     },
     "category": "animation",
     "categoryLabel": {
       "en": "Animation",
       "zh": "动画",
-      "ja": "アニメーション"
+      "ja": "アニメーション",
+      "zh-TW": "動畫"
     },
     "mode": "",
     "duration": "30.2s",
@@ -3354,7 +3737,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-pink-basketball-rolls-through-hong-kong/video-15557505643e0224.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-pink-basketball-rolls-through-hong-kong/poster-bad06fb1fb0cc14b.jpg"
@@ -3365,18 +3749,21 @@
     "title": {
       "en": "A daughter's last goodbye",
       "zh": "女儿的最后一次告别",
-      "ja": "娘が告げる最後の別れ"
+      "ja": "娘が告げる最後の別れ",
+      "zh-TW": "女兒的最後一次告別"
     },
     "description": {
       "en": "Short films by @AIwithSynthia · 30.3s · 16:9",
       "zh": "@AIwithSynthia 的剧情短片作品 · 30.3 秒 · 16:9",
-      "ja": "@AIwithSynthia の短編映画作品 · 30.3秒 · 16:9"
+      "ja": "@AIwithSynthia の短編映画作品 · 30.3秒 · 16:9",
+      "zh-TW": "@AIwithSynthia 的劇情短片作品 · 30.3 秒 · 16:9"
     },
     "category": "short-films",
     "categoryLabel": {
       "en": "Short films",
       "zh": "剧情短片",
-      "ja": "短編映画"
+      "ja": "短編映画",
+      "zh-TW": "劇情短片"
     },
     "mode": "",
     "duration": "30.3s",
@@ -3389,7 +3776,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-daughter-s-last-goodbye/video-520027769747f983.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-daughter-s-last-goodbye/poster-c5b2604712ef0980.jpg"
@@ -3400,18 +3788,21 @@
     "title": {
       "en": "Storm of the Black Tide",
       "zh": "黑潮风暴",
-      "ja": "黒潮の嵐"
+      "ja": "黒潮の嵐",
+      "zh-TW": "黑潮風暴"
     },
     "description": {
       "en": "Action by @Hope_Ai01 · 30.2s · 16:9",
       "zh": "@Hope_Ai01 的动作作品 · 30.2 秒 · 16:9",
-      "ja": "@Hope_Ai01 のアクション作品 · 30.2秒 · 16:9"
+      "ja": "@Hope_Ai01 のアクション作品 · 30.2秒 · 16:9",
+      "zh-TW": "@Hope_Ai01 的動作作品 · 30.2 秒 · 16:9"
     },
     "category": "action",
     "categoryLabel": {
       "en": "Action",
       "zh": "动作",
-      "ja": "アクション"
+      "ja": "アクション",
+      "zh-TW": "動作"
     },
     "mode": "",
     "duration": "30.2s",
@@ -3424,7 +3815,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/storm-of-the-black-tide/video-d96fb2e58b01a5b2.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/storm-of-the-black-tide/poster-39e124670f13f0df.jpg"
@@ -3435,18 +3827,21 @@
     "title": {
       "en": "A racing final decided in milliseconds",
       "zh": "毫秒之差的赛车决赛",
-      "ja": "ミリ秒で決まるレースの決勝"
+      "ja": "ミリ秒で決まるレースの決勝",
+      "zh-TW": "毫秒之差的賽車決賽"
     },
     "description": {
       "en": "Action by @Hope_Ai01 · 30.2s · 16:9",
       "zh": "@Hope_Ai01 的动作作品 · 30.2 秒 · 16:9",
-      "ja": "@Hope_Ai01 のアクション作品 · 30.2秒 · 16:9"
+      "ja": "@Hope_Ai01 のアクション作品 · 30.2秒 · 16:9",
+      "zh-TW": "@Hope_Ai01 的動作作品 · 30.2 秒 · 16:9"
     },
     "category": "action",
     "categoryLabel": {
       "en": "Action",
       "zh": "动作",
-      "ja": "アクション"
+      "ja": "アクション",
+      "zh-TW": "動作"
     },
     "mode": "",
     "duration": "30.2s",
@@ -3459,7 +3854,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-racing-final-decided-in-milliseconds/video-1843ca80f089d2c7.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-racing-final-decided-in-milliseconds/poster-f0639db38d720e18.jpg"
@@ -3470,18 +3866,21 @@
     "title": {
       "en": "A silver-haired runner in hand-drawn animation",
       "zh": "手绘动画里的银发疾跑者",
-      "ja": "手描きアニメの銀髪のランナー"
+      "ja": "手描きアニメの銀髪のランナー",
+      "zh-TW": "手繪動畫裡的銀髮疾跑者"
     },
     "description": {
       "en": "Anime by @yachimat_manga · 25.6s · 16:9",
       "zh": "@yachimat_manga 的日式动画作品 · 25.6 秒 · 16:9",
-      "ja": "@yachimat_manga のアニメ作品 · 25.6秒 · 16:9"
+      "ja": "@yachimat_manga のアニメ作品 · 25.6秒 · 16:9",
+      "zh-TW": "@yachimat_manga 的日式動畫作品 · 25.6 秒 · 16:9"
     },
     "category": "anime",
     "categoryLabel": {
       "en": "Anime",
       "zh": "日式动画",
-      "ja": "アニメ"
+      "ja": "アニメ",
+      "zh-TW": "日式動畫"
     },
     "mode": "",
     "duration": "25.6s",
@@ -3494,7 +3893,8 @@
     "provenanceLabel": {
       "en": "Creator example",
       "zh": "创作者案例",
-      "ja": "クリエイターの作例"
+      "ja": "クリエイターの作例",
+      "zh-TW": "創作者案例"
     },
     "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-silver-haired-runner-in-hand-drawn-animation/video-45a628d76f2e6947.webm",
     "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-silver-haired-runner-in-hand-drawn-animation/poster-d93d29218a099c0a.jpg"

@@ -4,18 +4,21 @@
   "title": {
     "en": "A yak becomes a clock hand",
     "zh": "牦牛变成了时钟指针",
-    "ja": "時計の針になったヤク"
+    "ja": "時計の針になったヤク",
+    "zh-TW": "犛牛變成了時鐘指標"
   },
   "description": {
     "en": "Animation by @sebatheepan · 28.6s · 16:9",
     "zh": "@sebatheepan 的动画作品 · 28.6 秒 · 16:9",
-    "ja": "@sebatheepan のアニメーション作品 · 28.6秒 · 16:9"
+    "ja": "@sebatheepan のアニメーション作品 · 28.6秒 · 16:9",
+    "zh-TW": "@sebatheepan 的動畫作品 · 28.6 秒 · 16:9"
   },
   "category": "animation",
   "categoryLabel": {
     "en": "Animation",
     "zh": "动画",
-    "ja": "アニメーション"
+    "ja": "アニメーション",
+    "zh-TW": "動畫"
   },
   "mode": "",
   "duration": "28.6s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-yak-becomes-a-clock-hand/video-39e67c1cea06a8b6.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-yak-becomes-a-clock-hand/poster-544038005a43ba22.jpg"

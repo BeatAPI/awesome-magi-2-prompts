@@ -4,18 +4,21 @@
   "title": {
     "en": "A day in London",
     "zh": "伦敦的一天",
-    "ja": "ロンドンの一日"
+    "ja": "ロンドンの一日",
+    "zh-TW": "倫敦的一天"
   },
   "description": {
     "en": "Comedy by @AIwithkhan · 30.3s · 16:9",
     "zh": "@AIwithkhan 的喜剧作品 · 30.3 秒 · 16:9",
-    "ja": "@AIwithkhan のコメディ作品 · 30.3秒 · 16:9"
+    "ja": "@AIwithkhan のコメディ作品 · 30.3秒 · 16:9",
+    "zh-TW": "@AIwithkhan 的喜劇作品 · 30.3 秒 · 16:9"
   },
   "category": "comedy",
   "categoryLabel": {
     "en": "Comedy",
     "zh": "喜剧",
-    "ja": "コメディ"
+    "ja": "コメディ",
+    "zh-TW": "喜劇"
   },
   "mode": "",
   "duration": "30.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-day-in-london/video-b14ed67c58e1e6cd.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-day-in-london/poster-e3a48997fc4d88aa.jpg"

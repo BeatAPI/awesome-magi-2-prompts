@@ -4,18 +4,21 @@
   "title": {
     "en": "Christmas Eve at the robot factory",
     "zh": "机器人工厂的平安夜",
-    "ja": "ロボット工場のクリスマスイブ"
+    "ja": "ロボット工場のクリスマスイブ",
+    "zh-TW": "機器人工廠的平安夜"
   },
   "description": {
     "en": "Animation by @airina_xyz · 20.3s · 16:9",
     "zh": "@airina_xyz 的动画作品 · 20.3 秒 · 16:9",
-    "ja": "@airina_xyz のアニメーション作品 · 20.3秒 · 16:9"
+    "ja": "@airina_xyz のアニメーション作品 · 20.3秒 · 16:9",
+    "zh-TW": "@airina_xyz 的動畫作品 · 20.3 秒 · 16:9"
   },
   "category": "animation",
   "categoryLabel": {
     "en": "Animation",
     "zh": "动画",
-    "ja": "アニメーション"
+    "ja": "アニメーション",
+    "zh-TW": "動畫"
   },
   "mode": "",
   "duration": "20.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-eve-at-the-robot-factory/video-059e8a05ae5cff38.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-eve-at-the-robot-factory/poster-12768b1e8b468b3d.jpg"

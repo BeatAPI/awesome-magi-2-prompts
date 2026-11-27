@@ -4,18 +4,21 @@
   "title": {
     "en": "A cel-animated dance at 120 BPM",
     "zh": "每分钟 120 拍的赛璐璐舞蹈",
-    "ja": "120 BPMのセルアニメダンス"
+    "ja": "120 BPMのセルアニメダンス",
+    "zh-TW": "每分鐘 120 拍的賽璐璐舞蹈"
   },
   "description": {
     "en": "Music video by @criscxuan · 9.1s · 16:9",
     "zh": "@criscxuan 的音乐短片作品 · 9.1 秒 · 16:9",
-    "ja": "@criscxuan のミュージックビデオ作品 · 9.1秒 · 16:9"
+    "ja": "@criscxuan のミュージックビデオ作品 · 9.1秒 · 16:9",
+    "zh-TW": "@criscxuan 的音樂短片作品 · 9.1 秒 · 16:9"
   },
   "category": "music-video",
   "categoryLabel": {
     "en": "Music video",
     "zh": "音乐短片",
-    "ja": "ミュージックビデオ"
+    "ja": "ミュージックビデオ",
+    "zh-TW": "音樂短片"
   },
   "mode": "",
   "duration": "9.1s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-cel-animated-dance-at-120-bpm/video-5491047b51d55d12.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-cel-animated-dance-at-120-bpm/poster-5997a965a282e820.jpg"

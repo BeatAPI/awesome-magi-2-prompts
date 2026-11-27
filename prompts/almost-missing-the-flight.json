@@ -4,18 +4,21 @@
   "title": {
     "en": "Almost missing the flight",
     "zh": "差点错过的航班",
-    "ja": "飛行機に乗り遅れそうな日"
+    "ja": "飛行機に乗り遅れそうな日",
+    "zh-TW": "差點錯過的航班"
   },
   "description": {
     "en": "Animation by @mehvishs25 · 30.3s · 16:9",
     "zh": "@mehvishs25 的动画作品 · 30.3 秒 · 16:9",
-    "ja": "@mehvishs25 のアニメーション作品 · 30.3秒 · 16:9"
+    "ja": "@mehvishs25 のアニメーション作品 · 30.3秒 · 16:9",
+    "zh-TW": "@mehvishs25 的動畫作品 · 30.3 秒 · 16:9"
   },
   "category": "animation",
   "categoryLabel": {
     "en": "Animation",
     "zh": "动画",
-    "ja": "アニメーション"
+    "ja": "アニメーション",
+    "zh-TW": "動畫"
   },
   "mode": "",
   "duration": "30.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/almost-missing-the-flight/video-9437c4a893ebdefe.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/almost-missing-the-flight/poster-2a3a59fa95645f74.jpg"

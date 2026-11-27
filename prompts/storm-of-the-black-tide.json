@@ -4,18 +4,21 @@
   "title": {
     "en": "Storm of the Black Tide",
     "zh": "黑潮风暴",
-    "ja": "黒潮の嵐"
+    "ja": "黒潮の嵐",
+    "zh-TW": "黑潮風暴"
   },
   "description": {
     "en": "Action by @Hope_Ai01 · 30.2s · 16:9",
     "zh": "@Hope_Ai01 的动作作品 · 30.2 秒 · 16:9",
-    "ja": "@Hope_Ai01 のアクション作品 · 30.2秒 · 16:9"
+    "ja": "@Hope_Ai01 のアクション作品 · 30.2秒 · 16:9",
+    "zh-TW": "@Hope_Ai01 的動作作品 · 30.2 秒 · 16:9"
   },
   "category": "action",
   "categoryLabel": {
     "en": "Action",
     "zh": "动作",
-    "ja": "アクション"
+    "ja": "アクション",
+    "zh-TW": "動作"
   },
   "mode": "",
   "duration": "30.2s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/storm-of-the-black-tide/video-d96fb2e58b01a5b2.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/storm-of-the-black-tide/poster-39e124670f13f0df.jpg"

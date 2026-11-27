@@ -4,18 +4,21 @@
   "title": {
     "en": "A miniature Thanksgiving pie factory",
     "zh": "微缩感恩节派工厂",
-    "ja": "ミニチュアのパイ工場"
+    "ja": "ミニチュアのパイ工場",
+    "zh-TW": "微縮感恩節派工廠"
   },
   "description": {
     "en": "Animation by @airina_xyz · 20.3s · 16:9",
     "zh": "@airina_xyz 的动画作品 · 20.3 秒 · 16:9",
-    "ja": "@airina_xyz のアニメーション作品 · 20.3秒 · 16:9"
+    "ja": "@airina_xyz のアニメーション作品 · 20.3秒 · 16:9",
+    "zh-TW": "@airina_xyz 的動畫作品 · 20.3 秒 · 16:9"
   },
   "category": "animation",
   "categoryLabel": {
     "en": "Animation",
     "zh": "动画",
-    "ja": "アニメーション"
+    "ja": "アニメーション",
+    "zh-TW": "動畫"
   },
   "mode": "",
   "duration": "20.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-miniature-thanksgiving-pie-factory/video-6ce47e71524b26d4.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-miniature-thanksgiving-pie-factory/poster-1a7106db9f02197c.jpg"

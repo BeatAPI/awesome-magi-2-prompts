@@ -4,18 +4,21 @@
   "title": {
     "en": "The last train home",
     "zh": "回家的末班列车",
-    "ja": "帰りの最終列車"
+    "ja": "帰りの最終列車",
+    "zh-TW": "回家的末班列車"
   },
   "description": {
     "en": "Horror by @oggii_0 · 30.2s · 16:9",
     "zh": "@oggii_0 的惊悚作品 · 30.2 秒 · 16:9",
-    "ja": "@oggii_0 のホラー作品 · 30.2秒 · 16:9"
+    "ja": "@oggii_0 のホラー作品 · 30.2秒 · 16:9",
+    "zh-TW": "@oggii_0 的驚悚作品 · 30.2 秒 · 16:9"
   },
   "category": "horror",
   "categoryLabel": {
     "en": "Horror",
     "zh": "惊悚",
-    "ja": "ホラー"
+    "ja": "ホラー",
+    "zh-TW": "驚悚"
   },
   "mode": "",
   "duration": "30.2s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-last-train-home/video-bdeaafbd0dac691c.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-last-train-home/poster-84d0389d43c00156.jpg"

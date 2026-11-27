@@ -4,18 +4,21 @@
   "title": {
     "en": "The door in the sky",
     "zh": "天空之门",
-    "ja": "空に開く扉"
+    "ja": "空に開く扉",
+    "zh-TW": "天空之門"
   },
   "description": {
     "en": "Fantasy by @Naiknelofar788 · 15.2s · 16:9",
     "zh": "@Naiknelofar788 的奇幻作品 · 15.2 秒 · 16:9",
-    "ja": "@Naiknelofar788 のファンタジー作品 · 15.2秒 · 16:9"
+    "ja": "@Naiknelofar788 のファンタジー作品 · 15.2秒 · 16:9",
+    "zh-TW": "@Naiknelofar788 的奇幻作品 · 15.2 秒 · 16:9"
   },
   "category": "fantasy",
   "categoryLabel": {
     "en": "Fantasy",
     "zh": "奇幻",
-    "ja": "ファンタジー"
+    "ja": "ファンタジー",
+    "zh-TW": "奇幻"
   },
   "mode": "",
   "duration": "15.2s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-door-in-the-sky/video-0001c52b78e19e24.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-door-in-the-sky/poster-948acfa5bc72f6fb.jpg"

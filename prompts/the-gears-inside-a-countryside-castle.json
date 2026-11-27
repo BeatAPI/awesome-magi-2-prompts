@@ -4,18 +4,21 @@
   "title": {
     "en": "The gears inside a countryside castle",
     "zh": "乡间城堡里的齿轮",
-    "ja": "田園の城で回る歯車"
+    "ja": "田園の城で回る歯車",
+    "zh-TW": "鄉間城堡裡的齒輪"
   },
   "description": {
     "en": "Fantasy by @deebeeeff · 15.2s · 16:9",
     "zh": "@deebeeeff 的奇幻作品 · 15.2 秒 · 16:9",
-    "ja": "@deebeeeff のファンタジー作品 · 15.2秒 · 16:9"
+    "ja": "@deebeeeff のファンタジー作品 · 15.2秒 · 16:9",
+    "zh-TW": "@deebeeeff 的奇幻作品 · 15.2 秒 · 16:9"
   },
   "category": "fantasy",
   "categoryLabel": {
     "en": "Fantasy",
     "zh": "奇幻",
-    "ja": "ファンタジー"
+    "ja": "ファンタジー",
+    "zh-TW": "奇幻"
   },
   "mode": "",
   "duration": "15.2s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-gears-inside-a-countryside-castle/video-cd6c7f5455cec241.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-gears-inside-a-countryside-castle/poster-10431d91c77cec48.jpg"

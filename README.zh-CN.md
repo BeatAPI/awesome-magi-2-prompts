@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-hero.webp" alt="MAGI-2 Video Prompt Gallery by BeatAPI" width="100%" />
+</p>
+
 # MAGI-2 视频提示词库
 
 看成片，展开作者原词，再到原帖查看分镜和参考素材。
@@ -5,6 +9,10 @@
 [English](./README.md) · [查看全部 100 组](./prompts/README.md) · [MAGI-2 API](https://beatapi.io/zh/magi-2-api) · [提交案例](https://github.com/BeatAPI/awesome-magi-2-prompts/issues/new?template=submit-a-case.yml)
 
 案例来自 Sand.ai 的 MAGI-2 正式版。每条保留作者公开的提示词原文。部分作品还需要原作者的参考图、视频或分镜表。
+
+想看 MAGI-2 怎样同时处理声音和画面？从[公园棋桌上的两句对白](./prompts/use-cases/dialogue.md#two-chess-players-and-a-familiar-trap)开始。想研究切镜，试试[按节拍换装的广告](./prompts/use-cases/fashion.md#one-hit-fashion-lookbook)。[城堡分镜案例](./prompts/use-cases/fantasy.md#the-gears-inside-a-countryside-castle)则展示了如何分别给分镜表和场景参考图分配任务。
+
+## 按用途浏览
 
 [动作 (9)](./prompts/use-cases/action.md) · [剧情短片 (12)](./prompts/use-cases/short-films.md) · [广告 (4)](./prompts/use-cases/advertising.md) · [对白 (4)](./prompts/use-cases/dialogue.md) · [音乐短片 (1)](./prompts/use-cases/music-video.md) · [动画 (16)](./prompts/use-cases/animation.md) · [时尚 (3)](./prompts/use-cases/fashion.md) · [喜剧 (14)](./prompts/use-cases/comedy.md) · [日式动画 (9)](./prompts/use-cases/anime.md) · [奇幻 (18)](./prompts/use-cases/fantasy.md) · [惊悚 (4)](./prompts/use-cases/horror.md) · [生活记录 (4)](./prompts/use-cases/vlog.md) · [游戏 (1)](./prompts/use-cases/gameplay.md) · [舞蹈 (1)](./prompts/use-cases/dance.md)
 

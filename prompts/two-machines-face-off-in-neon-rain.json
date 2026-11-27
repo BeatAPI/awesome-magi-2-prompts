@@ -4,18 +4,21 @@
   "title": {
     "en": "Two machines face off in neon rain",
     "zh": "霓虹雨夜的机械对决",
-    "ja": "ネオンの雨で対峙する二機"
+    "ja": "ネオンの雨で対峙する二機",
+    "zh-TW": "霓虹雨夜的機械對決"
   },
   "description": {
     "en": "Action by @VirgowatiShema · 17.4s · 16:9",
     "zh": "@VirgowatiShema 的动作作品 · 17.4 秒 · 16:9",
-    "ja": "@VirgowatiShema のアクション作品 · 17.4秒 · 16:9"
+    "ja": "@VirgowatiShema のアクション作品 · 17.4秒 · 16:9",
+    "zh-TW": "@VirgowatiShema 的動作作品 · 17.4 秒 · 16:9"
   },
   "category": "action",
   "categoryLabel": {
     "en": "Action",
     "zh": "动作",
-    "ja": "アクション"
+    "ja": "アクション",
+    "zh-TW": "動作"
   },
   "mode": "",
   "duration": "17.4s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/two-machines-face-off-in-neon-rain/video-5312b91d0347ba23.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/two-machines-face-off-in-neon-rain/poster-0c40080b3464995a.jpg"

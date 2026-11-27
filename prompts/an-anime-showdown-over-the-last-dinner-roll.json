@@ -4,18 +4,21 @@
   "title": {
     "en": "An anime showdown over the last dinner roll",
     "zh": "争夺最后一个餐包",
-    "ja": "最後のパンをめぐるアニメ対決"
+    "ja": "最後のパンをめぐるアニメ対決",
+    "zh-TW": "爭奪最後一個餐包"
   },
   "description": {
     "en": "Anime by @airina_xyz · 20.3s · 16:9",
     "zh": "@airina_xyz 的日式动画作品 · 20.3 秒 · 16:9",
-    "ja": "@airina_xyz のアニメ作品 · 20.3秒 · 16:9"
+    "ja": "@airina_xyz のアニメ作品 · 20.3秒 · 16:9",
+    "zh-TW": "@airina_xyz 的日式動畫作品 · 20.3 秒 · 16:9"
   },
   "category": "anime",
   "categoryLabel": {
     "en": "Anime",
     "zh": "日式动画",
-    "ja": "アニメ"
+    "ja": "アニメ",
+    "zh-TW": "日式動畫"
   },
   "mode": "",
   "duration": "20.3s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/an-anime-showdown-over-the-last-dinner-roll/video-04c6aa1647810f90.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/an-anime-showdown-over-the-last-dinner-roll/poster-d5820091a78de43e.jpg"

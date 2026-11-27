@@ -4,18 +4,21 @@
   "title": {
     "en": "An autumn confession in a Korean romance",
     "zh": "秋日暖阳下的韩剧告白",
-    "ja": "秋の陽だまりの告白"
+    "ja": "秋の陽だまりの告白",
+    "zh-TW": "秋日暖陽下的韓劇告白"
   },
   "description": {
     "en": "Dialogue by @johnAGI168 · 15.2s · 16:9",
     "zh": "@johnAGI168 的对白作品 · 15.2 秒 · 16:9",
-    "ja": "@johnAGI168 の会話劇作品 · 15.2秒 · 16:9"
+    "ja": "@johnAGI168 の会話劇作品 · 15.2秒 · 16:9",
+    "zh-TW": "@johnAGI168 的對白作品 · 15.2 秒 · 16:9"
   },
   "category": "dialogue",
   "categoryLabel": {
     "en": "Dialogue",
     "zh": "对白",
-    "ja": "会話劇"
+    "ja": "会話劇",
+    "zh-TW": "對白"
   },
   "mode": "",
   "duration": "15.2s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/an-autumn-confession-in-a-korean-romance/video-18ea5aa7403c41d4.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/an-autumn-confession-in-a-korean-romance/poster-2e6458067317a8bd.jpg"

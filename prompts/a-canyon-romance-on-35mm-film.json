@@ -4,18 +4,21 @@
   "title": {
     "en": "A canyon romance on 35mm film",
     "zh": "35 毫米胶片里的峡谷爱情",
-    "ja": "35ミリで描く峡谷の恋"
+    "ja": "35ミリで描く峡谷の恋",
+    "zh-TW": "35 毫米底片裡的峽谷愛情"
   },
   "description": {
     "en": "Short films by @johnAGI168 · 24.2s · 9:16",
     "zh": "@johnAGI168 的剧情短片作品 · 24.2 秒 · 9:16",
-    "ja": "@johnAGI168 の短編映画作品 · 24.2秒 · 9:16"
+    "ja": "@johnAGI168 の短編映画作品 · 24.2秒 · 9:16",
+    "zh-TW": "@johnAGI168 的劇情短片作品 · 24.2 秒 · 9:16"
   },
   "category": "short-films",
   "categoryLabel": {
     "en": "Short films",
     "zh": "剧情短片",
-    "ja": "短編映画"
+    "ja": "短編映画",
+    "zh-TW": "劇情短片"
   },
   "mode": "",
   "duration": "24.2s",
@@ -28,7 +31,8 @@
   "provenanceLabel": {
     "en": "Creator example",
     "zh": "创作者案例",
-    "ja": "クリエイターの作例"
+    "ja": "クリエイターの作例",
+    "zh-TW": "創作者案例"
   },
   "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-canyon-romance-on-35mm-film/video-c7aef2aeac0a2928.webm",
   "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-canyon-romance-on-35mm-film/poster-9059aebcbff83417.jpg"
