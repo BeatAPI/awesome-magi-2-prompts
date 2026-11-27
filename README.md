@@ -19,7 +19,6 @@ Watch 100 videos made with Sand.ai’s MAGI-2 and read the full prompts their cr
 - [Short films and dialogue](#short-films-and-dialogue) (20)
 - [Comedy](#comedy) (14)
 - [Commercials, fashion and music](#commercials-fashion-and-music) (9)
-- [Recent creator posts](#recent-creator-posts)
 - [How to use a prompt](#how-to-use-a-prompt)
 - [Credits](#credits)
 
@@ -617,17 +616,6 @@ Watch 100 videos made with Sand.ai’s MAGI-2 and read the full prompts their cr
 <sub>Dance · 15.2s</sub></td>
 </tr>
 </table>
-
-## Recent creator posts
-
-- 2026-11-26 · [A silver-haired runner in hand-drawn animation](./prompts/a-silver-haired-runner-in-hand-drawn-animation.md) · [@yachimat_manga](https://x.com/yachimat_manga/status/2126084218660827582)
-- 2026-11-26 · [A racing final decided in milliseconds](./prompts/a-racing-final-decided-in-milliseconds.md) · [@Hope_Ai01](https://x.com/Hope_Ai01/status/2126045556946731324)
-- 2026-11-26 · [Storm of the Black Tide](./prompts/storm-of-the-black-tide.md) · [@Hope_Ai01](https://x.com/Hope_Ai01/status/2126002457939702011)
-- 2026-11-26 · [A daughter's last goodbye](./prompts/a-daughter-s-last-goodbye.md) · [@AIwithSynthia](https://x.com/AIwithSynthia/status/2126002009656766654)
-- 2026-11-26 · [A pink basketball rolls through Hong Kong](./prompts/a-pink-basketball-rolls-through-hong-kong.md) · [@samiphere](https://x.com/samiphere/status/2125998492200194281)
-- 2026-11-26 · [Christmas Eve at the robot factory](./prompts/christmas-eve-at-the-robot-factory.md) · [@airina_xyz](https://x.com/airina_xyz/status/2125998335849017350)
-- 2026-11-26 · [A transformation at the cliff edge](./prompts/a-transformation-at-the-cliff-edge.md) · [@Refiner_Studio](https://x.com/Refiner_Studio/status/2125983559962042580)
-- 2026-11-26 · [Christmas cooking cut like an action film](./prompts/christmas-cooking-cut-like-an-action-film.md) · [@airina_xyz](https://x.com/airina_xyz/status/2125983454135562254)
 
 ## How to use a prompt
 

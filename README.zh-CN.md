@@ -19,7 +19,6 @@
 - [短片与对白](#短片与对白) (20)
 - [喜剧](#喜剧) (14)
 - [广告、时尚与音乐](#广告时尚与音乐) (9)
-- [近期作者作品](#近期作者作品)
 - [如何使用原词](#如何使用原词)
 - [作者与来源](#作者与来源)
 
@@ -617,17 +616,6 @@
 <sub>舞蹈 · 15.2s</sub></td>
 </tr>
 </table>
-
-## 近期作者作品
-
-- 2026-11-26 · [手绘动画里的银发疾跑者](./prompts/a-silver-haired-runner-in-hand-drawn-animation.md) · [@yachimat_manga](https://x.com/yachimat_manga/status/2126084218660827582)
-- 2026-11-26 · [毫秒之差的赛车决赛](./prompts/a-racing-final-decided-in-milliseconds.md) · [@Hope_Ai01](https://x.com/Hope_Ai01/status/2126045556946731324)
-- 2026-11-26 · [黑潮风暴](./prompts/storm-of-the-black-tide.md) · [@Hope_Ai01](https://x.com/Hope_Ai01/status/2126002457939702011)
-- 2026-11-26 · [女儿的最后一次告别](./prompts/a-daughter-s-last-goodbye.md) · [@AIwithSynthia](https://x.com/AIwithSynthia/status/2126002009656766654)
-- 2026-11-26 · [粉色篮球穿过香港街市](./prompts/a-pink-basketball-rolls-through-hong-kong.md) · [@samiphere](https://x.com/samiphere/status/2125998492200194281)
-- 2026-11-26 · [机器人工厂的平安夜](./prompts/christmas-eve-at-the-robot-factory.md) · [@airina_xyz](https://x.com/airina_xyz/status/2125998335849017350)
-- 2026-11-26 · [悬崖边的变身长镜头](./prompts/a-transformation-at-the-cliff-edge.md) · [@Refiner_Studio](https://x.com/Refiner_Studio/status/2125983559962042580)
-- 2026-11-26 · [用动作片节奏剪圣诞大餐](./prompts/christmas-cooking-cut-like-an-action-film.md) · [@airina_xyz](https://x.com/airina_xyz/status/2125983454135562254)
 
 ## 如何使用原词
 

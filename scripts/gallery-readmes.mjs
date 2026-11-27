@@ -53,13 +53,6 @@ function headingAnchor(text) {
   return text.toLowerCase().replace(/[,，、]/g, '').replaceAll(' ', '-');
 }
 
-// X status IDs encode publication time. Other sources can supply publishedAt.
-function sourceDate(item) {
-  if (item.publishedAt) return Date.parse(item.publishedAt);
-  const statusId = new URL(item.sourceUrl).pathname.match(/\/status\/(\d+)\/?$/)?.[1];
-  return statusId ? Number((BigInt(statusId) >> 22n) + 1288834974657n) : NaN;
-}
-
 function promptPage(item) {
   const longest = Math.max(0, ...(item.prompt.match(/~+/g) ?? []).map((run) => run.length));
   const fence = '~'.repeat(Math.max(4, longest + 1));
@@ -78,13 +71,10 @@ function readme(catalog, sections, language) {
   const zh = language === 'zh';
   const count = catalog.length;
   const browse = gallery(language);
-  const recentTitle = zh ? '近期作者作品' : 'Recent creator posts';
   const how = zh ? '如何使用原词' : 'How to use a prompt';
   const credits = zh ? '作者与来源' : 'Credits';
   const contents = sections.map(({ group, items }) => '- [' + group[language] + '](#' + headingAnchor(group[language]) + ') (' + items.length + ')');
-  contents.push(...[recentTitle, how, credits].map((title) => '- [' + title + '](#' + headingAnchor(title) + ')'));
-  const recent = catalog.map((item) => ({ item, at: sourceDate(item) })).filter(({ at }) => Number.isFinite(at))
-    .sort((a, b) => b.at - a.at).slice(0, 8);
+  contents.push(...[how, credits].map((title) => '- [' + title + '](#' + headingAnchor(title) + ')'));
   return [
     zh ? '# MAGI-2 视频提示词库' : '# Awesome MAGI-2 Prompts',
     '[![MAGI-2 Video Prompt Gallery](./assets/readme-hero.webp)](' + browse + ')',
@@ -97,8 +87,6 @@ function readme(catalog, sections, language) {
     '## ' + (zh ? '目录' : 'Contents'),
     contents.join('\n'),
     ...sections.flatMap(({ group, items }) => ['## ' + group[language], grid(items, language)]),
-    '## ' + recentTitle,
-    recent.map(({ item, at }) => '- ' + new Date(at).toISOString().slice(0, 10) + ' · [' + item.title[language] + '](./prompts/' + item.slug + '.md) · [' + item.sourceName + '](' + item.sourceUrl + ')').join('\n'),
     '## ' + how,
     zh ? '1. 点预览图到官网看成片，或点「完整原词」在 GitHub 阅读和复制全文。\n2. 在 [MAGI-2 Generator](https://beatapi.io/zh/generator?model=magi-2) 中准备自己的输入。单次请求最多 5,000 个字符；长原词可以分镜研读，自行选择这次要用的段落。\n3. 如果原词引用图片、视频或音频，请打开作者原帖核对素材，并在 Generator 中自行上传。'
        : '1. Select a preview to watch the clip on BeatAPI, or choose **Full prompt** to read and copy the original on GitHub.\n2. Prepare your input in the [MAGI-2 Generator](https://beatapi.io/generator?model=magi-2). Each request accepts up to 5,000 characters. For a longer prompt, choose the passage you want to try.\n3. If the creator refers to images, video or audio, check the source post and upload the corresponding references in Generator.',
