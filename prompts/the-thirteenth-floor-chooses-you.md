@@ -1,0 +1,37 @@
+# The thirteenth floor chooses you
+
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/the-thirteenth-floor-chooses-you-010313004) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/the-thirteenth-floor-chooses-you/video-e806cd749d44ca8f.webm) · [JSON](./the-thirteenth-floor-chooses-you.json)
+
+[![The thirteenth floor chooses you](../assets/previews/the-thirteenth-floor-chooses-you.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/the-thirteenth-floor-chooses-you/video-e806cd749d44ca8f.webm)
+
+[@Hope_Ai01](https://x.com/Hope_Ai01/status/2125920173903184107) · Horror · 30.2s · 16:9
+
+## Original prompt
+
+~~~~text
+GENRE: Cinematic mystery thriller
+DURATION: Exactly 30 seconds, 16:9, photorealistic live-action film look
+
+STYLE: Shot like a real feature film. Natural real-time motion at normal speed, NO slow motion, NO time-lapse. Handheld-steady cinematography, shallow depth of field, realistic skin texture, cold fluorescent lighting, subtle film grain. Moody teal and green color grade.
+
+CHARACTER (keep identical in every shot):
+Emma, 30-year-old woman, shoulder-length brown hair, beige trench coat, black work bag on her shoulder, tired but alert expression.
+
+SETTING: A modern 12-floor office building, late at night, empty and quiet.
+
+SHOT 1 (0-6s): Medium tracking shot. Emma walks quickly across the empty lobby, heels clicking on marble. She presses the elevator button, the doors open, she steps in and checks her phone. Natural walking speed.
+
+SHOT 2 (6-13s): Inside the elevator, close-up on the button panel: floors 1 to 12, and above them an extra glowing button labeled "13". Emma notices it, frowns, and says quietly: "This building only has twelve floors." She presses "Lobby". The elevator starts moving UP instead, the floor display counting 10... 11... 12... 13.
+
+SHOT 3 (13-20s): The elevator dings and stops. Doors open slowly at normal speed to a dim corridor with flickering lights. Emma hesitates, then steps out. Camera follows from behind as she walks down the hallway. Her footsteps echo. The elevator doors close behind her.
+
+SHOT 4 (20-26s): The corridor opens into an office floor that is an exact copy of her own workplace: same desks, same posters, same coffee mug. On the last desk, her own desk, a phone starts ringing. Emma approaches, looks at the phone screen. Close-up of her face reflecting the glow of the screen.
+
+SHOT 5 (26-30s): Close-up on the phone screen: caller ID reads "EMMA". Emma whispers: "That's... my number." Sudden cut to black. White text on screen: "THE 13TH FLOOR".
+
+AUDIO: Empty building ambience, fluorescent light hum, elevator ding, echoing footsteps, ringing phone, low tense cinematic score building slowly. English dialogue with natural voice, no music lyrics.
+
+AVOID: Slow motion, horror, ghosts, monsters, blood, cartoon look, slideshow effect, static images, face or outfit changes between shots.
+~~~~
+
+[Prompt source](https://x.com/Hope_Ai01/status/2125920173903184107) · [All prompts](./README.md)

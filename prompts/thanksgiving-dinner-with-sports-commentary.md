@@ -1,0 +1,25 @@
+# Thanksgiving dinner with sports commentary
+
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/thanksgiving-dinner-with-sports-commentary-010307009) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-dinner-with-sports-commentary/video-85fca187170ad0ff.webm) · [JSON](./thanksgiving-dinner-with-sports-commentary.json)
+
+[![Thanksgiving dinner with sports commentary](../assets/previews/thanksgiving-dinner-with-sports-commentary.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-dinner-with-sports-commentary/video-85fca187170ad0ff.webm)
+
+[@airina_xyz](https://x.com/airina_xyz/status/2125907956541849634) · Comedy · 20.3s · 16:9
+
+## Original prompt
+
+~~~~text
+20-second absurdist Thanksgiving comedy filmed like a professional live sports broadcast. An original enthusiastic sports commentator wearing a navy blazer and a large headset provides dramatic commentary on an ordinary family passing dishes around the Thanksgiving dinner table. The family remains completely oblivious to the seriousness of the coverage.
+- 00:00–00:02: Extreme close-up of the commentator shouting, "Here comes the opening pass!"
+- 00:02–00:04: Slow-motion tracking shot of a grandmother passing a bowl of mashed potatoes across the table.
+- 00:04–00:06: Overhead shot following the bowl's trajectory between two relatives.
+- 00:06–00:08: The commentator excitedly announces, "Beautiful technique!"
+- 00:08–00:10: Macro shot of a guest catching a sliding breadbasket.
+- 00:10–00:12: A young adult reaches dramatically across the table for the gravy.
+- 00:12–00:14: Slow-motion replay of the gravy boat being intercepted by another relative.
+- 00:14–00:17: Close-up of the commentator shouting, "An incredible interception!"
+- 00:17–00:20: Wide reveal of the commentator sitting at the dinner table, talking into a spoon. His wife quietly says, "Please stop."
+Maintain consistent family members, table geography, dish trajectories and natural reactions. Authentic sports-broadcast framing, dramatic slow-motion replay and accurate lip-sync. No broadcaster logos or graphics. SFX: cutlery, dishes sliding, energetic commentary and awkward silence. No music.
+~~~~
+
+[Prompt source](https://x.com/airina_xyz/status/2125907956541849634) · [All prompts](./README.md)

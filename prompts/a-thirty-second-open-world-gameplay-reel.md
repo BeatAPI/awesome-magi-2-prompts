@@ -1,0 +1,43 @@
+# A thirty-second open-world gameplay reel
+
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-thirty-second-open-world-gameplay-reel-010312001) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-thirty-second-open-world-gameplay-reel/video-706804173e5007d1.webm) · [JSON](./a-thirty-second-open-world-gameplay-reel.json)
+
+[![A thirty-second open-world gameplay reel](../assets/previews/a-thirty-second-open-world-gameplay-reel.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-thirty-second-open-world-gameplay-reel/video-706804173e5007d1.webm)
+
+[@mehvishs25](https://x.com/mehvishs25/status/2125859663866679782) · Gameplay · 30.3s · 16:9
+
+## Original prompt
+
+~~~~text
+Create a 30-second ultra-realistic, next-generation open-world action-adventure gameplay showcase inspired by GTA VI. 16:9 widescreen, photorealistic AAA graphics, smooth third-person camera, realistic physics, detailed environments, neon-soaked Vice City atmosphere, and authentic in-game HUD.
+
+CHARACTER LOCK – JAMIE: Young adult woman with a natural attractive face, long dark hair in a high ponytail, fitted black tank top, loose light-blue denim jeans, white sneakers, and silver necklace. Maintain identical face, hairstyle, outfit, and proportions throughout.
+
+30-SECOND GAMEPLAY – 9 CONNECTED MOMENTS
+
+0–3s | Downtown Trouble: Jamie walks through a busy Vice City street at sunset. A black luxury SUV speeds past with two police cruisers chasing it. Pedestrians react naturally. Mission: “Something’s going down.”
+
+3–6s | Running Escape: Jamie runs into a multilevel parking garage as police sirens echo through the streets. Dynamic over-the-shoulder gameplay camera.
+
+6–9s | Rooftop Shortcut: She races up a parking ramp and reaches the rooftop, revealing a spectacular city skyline and ocean.
+
+9–12s | Stunt Jump: Jamie leaps across a gap between two parking structures and lands on the opposite rooftop. Brief cinematic camera movement, realistic landing animation.
+
+12–15s | Motorcycle Getaway: She descends a metal fire escape into an alley, approaches a parked motorcycle, and gets on. Interaction: “Press E – Enter Vehicle.”
+
+15–18s | Police Chase: Jamie accelerates through busy neon-lit streets, weaving between traffic as police cruisers follow. Wanted level rises to two stars.
+
+18–21s | Waterfront Ride: She takes a sharp turn onto a seaside boulevard, passing palm trees, luxury hotels, restaurants, and glowing storefronts.
+
+21–25s | Escape: Jamie rides through an underpass and reaches a quiet marina. Police lights disappear in the distance. HUD: “WANTED LEVEL CLEARED.”
+
+25–30s | City Finale: She parks beside luxury yachts and walks toward the waterfront railing. Camera slowly pulls back and rises, revealing the spectacular illuminated Vice City skyline, ocean reflections, and nighttime atmosphere. Mission: “Explore Vice City.”
+
+HUD: Consistent circular mini-map bottom-left, cash counter top-right, wanted stars, mission objectives, interaction prompts, and contextual notifications. Keep everything legible.
+
+VISUAL QUALITY: Premium AAA gameplay graphics, realistic character animations, believable NPC behavior, detailed vehicles, dynamic lighting, ray-traced reflections, natural movement, and seamless scene transitions.
+
+Make it feel like actual uninterrupted gameplay footage, not a slideshow or collection of cinematic clips. No character morphing, outfit changes, duplicated characters, unnatural physics, or artificial-looking environments. Preserve Jamie’s identity in every scene.
+~~~~
+
+[Prompt source](https://x.com/mehvishs25/status/2125859663866679782) · [All prompts](./README.md)

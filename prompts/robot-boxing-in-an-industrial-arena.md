@@ -1,0 +1,15 @@
+# Robot boxing in an industrial arena
+
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/robot-boxing-in-an-industrial-arena-010304005) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/robot-boxing-in-an-industrial-arena/video-60842de90fbe8040.webm) · [JSON](./robot-boxing-in-an-industrial-arena.json)
+
+[![Robot boxing in an industrial arena](../assets/previews/robot-boxing-in-an-industrial-arena.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/robot-boxing-in-an-industrial-arena/video-60842de90fbe8040.webm)
+
+[@VirgowatiShema](https://x.com/VirgowatiShema/status/2125775625797632020) · Action · 17.7s · 16:9
+
+## Original prompt
+
+~~~~text
+A premium futuristic robot boxing match inside a huge industrial arena. Two athletic humanoid robots stand opposite each other inside a glowing circular ring. One robot is white and chrome, the other is matte black with orange illuminated details. They exchange extremely fast but believable boxing combinations: jab, block, dodge, body movement, counterpunch and spinning strike. Their feet maintain realistic contact with the floor and every movement has convincing mechanical weight. The camera moves around the ring with dynamic sports cinematography, alternating wide shots, close-ups of mechanical fists, slow-motion impact moments and tracking shots. Spectators appear only as abstract silhouettes. No visible damage or gore. Ultra HD, sharp colors, realistic metal textures, dramatic arena lighting, cinematic 1080p, 16:9.
+~~~~
+
+[Prompt source](https://x.com/VirgowatiShema/status/2125779194303152500) · [All prompts](./README.md)
