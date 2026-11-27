@@ -2,7 +2,7 @@
 
 Watch the clip, open the creator’s prompt, and follow the source for storyboards and reference inputs.
 
-[简体中文](./README.zh-CN.md) · [Browse all 100 cases](./prompts/README.md) · [MAGI-2 API](https://beatapi.io/magi-2-api)
+[简体中文](./README.zh-CN.md) · [Browse all 100 cases](./prompts/README.md) · [MAGI-2 API](https://beatapi.io/magi-2-api) · [Submit a case](https://github.com/BeatAPI/awesome-magi-2-prompts/issues/new?template=submit-a-case.yml)
 
 These examples use the flagship MAGI-2 from Sand.ai. Prompts retain the language shared by their creators. Some call for reference images, footage or storyboards in the source thread.
 

@@ -2,7 +2,7 @@
 
 看成片，展开作者原词，再到原帖查看分镜和参考素材。
 
-[English](./README.md) · [查看全部 100 组](./prompts/README.md) · [MAGI-2 API](https://beatapi.io/zh/magi-2-api)
+[English](./README.md) · [查看全部 100 组](./prompts/README.md) · [MAGI-2 API](https://beatapi.io/zh/magi-2-api) · [提交案例](https://github.com/BeatAPI/awesome-magi-2-prompts/issues/new?template=submit-a-case.yml)
 
 案例来自 Sand.ai 的 MAGI-2 正式版。每条保留作者公开的提示词原文。部分作品还需要原作者的参考图、视频或分镜表。
 

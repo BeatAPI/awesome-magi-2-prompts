@@ -1,0 +1,28 @@
+name: Submit a MAGI-2 example
+description: Share a finished clip and the exact prompt used to make it.
+title: "[Case] "
+body:
+  - type: input
+    id: clip
+    attributes:
+      label: Original video post
+      placeholder: https://x.com/creator/status/…
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: Where does the creator identify MAGI-2 and share the prompt?
+      description: A reply by the same creator is welcome.
+    validations:
+      required: true
+  - type: textarea
+    id: inputs
+    attributes:
+      label: Reference inputs and creator credit
+      description: Include any character sheets, storyboards or reference clips the prompt calls for.
+  - type: textarea
+    id: media
+    attributes:
+      label: Media permission
+      description: Tell us whether BeatAPI may host the clip and how the creator wishes to be credited.
