@@ -1,0 +1,35 @@
+{
+  "publicId": "010322003",
+  "slug": "thanksgiving-dinner-on-the-runway",
+  "title": {
+    "en": "Thanksgiving dinner on the runway",
+    "zh": "把感恩节晚餐穿上秀场",
+    "ja": "感謝祭の料理をまとうランウェイ"
+  },
+  "description": {
+    "en": "Fashion by @airina_xyz · 20.3s · 16:9",
+    "zh": "@airina_xyz 的时尚作品 · 20.3 秒 · 16:9",
+    "ja": "@airina_xyz のファッション作品 · 20.3秒 · 16:9"
+  },
+  "category": "fashion",
+  "categoryLabel": {
+    "en": "Fashion",
+    "zh": "时尚",
+    "ja": "ファッション"
+  },
+  "mode": "",
+  "duration": "20.3s",
+  "aspectRatio": "16:9",
+  "prompt": "20-second humorous luxury fashion film featuring three original adult models wearing spectacular sculptural outfits inspired by Thanksgiving foods. All outfits are modest, fully covering and made from realistic artistic textiles rather than actual food. A dramatic minimalist runway with warm amber spotlights and autumn-colored décor.\n- 00:00–00:02: Extreme macro of golden pleated fabric resembling a beautifully baked pie crust.\n- 00:02–00:04: Full-body tracking shot of an elegant model wearing a sculptural pumpkin-pie-inspired gown.\n- 00:04–00:06: Side-angle shot as the layered golden fabric moves naturally with her steps.\n- 00:06–00:08: A second model appears wearing a sophisticated burgundy coat covered in cranberry-like velvet spheres.\n- 00:08–00:10: Macro shot of the decorative spheres gently moving against the fabric.\n- 00:10–00:12: Low-angle shot of a third model wearing an elaborate cream-colored sculptural outfit inspired by mashed potatoes.\n- 00:12–00:14: Dynamic orbit as all three models pose together.\n- 00:14–00:17: Reverse shot revealing an intensely serious fashion critic taking notes.\n- 00:17–00:20: Close-up of the critic whispering, \"I'm getting hungry.\"\nMaintain exact garment construction and consistent character identities. Realistic textile weight, fabric inertia, sophisticated runway cinematography and deadpan performances. SFX: measured footsteps, fabric movement, camera shutters and synchronized dialogue. No music.",
+  "sourceName": "@airina_xyz",
+  "sourceUrl": "https://x.com/airina_xyz/status/2125847082108121454",
+  "promptSourceUrl": "https://x.com/airina_xyz/status/2125847082108121454",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-dinner-on-the-runway/video-ffce540c6d60c8a4.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-dinner-on-the-runway/poster-5e72e4df4d539c4a.jpg"
+}

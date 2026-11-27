@@ -1,0 +1,35 @@
+{
+  "publicId": "010301003",
+  "slug": "a-cartoon-frog-s-chain-reaction",
+  "title": {
+    "en": "A cartoon frog's chain reaction",
+    "zh": "青蛙引发的连锁反应",
+    "ja": "カエルが巻き起こす連鎖反応"
+  },
+  "description": {
+    "en": "Animation by @AskChief_Leo · 12.3s · 16:9",
+    "zh": "@AskChief_Leo 的动画作品 · 12.3 秒 · 16:9",
+    "ja": "@AskChief_Leo のアニメーション作品 · 12.3秒 · 16:9"
+  },
+  "category": "animation",
+  "categoryLabel": {
+    "en": "Animation",
+    "zh": "动画",
+    "ja": "アニメーション"
+  },
+  "mode": "",
+  "duration": "12.3s",
+  "aspectRatio": "16:9",
+  "prompt": "CHARACTER LOCK Style: premium 3D animated comedy film, Pixar/Illumination quality, glossy soft-light render, rich saturated colours, sunny wetland valley with tall green reeds and brown cattails, crisp blue sky with fluffy clouds, 16:9, cinematic 24fps, dynamic but readable camera, fast slapstick timing, no text, no subtitles. Characters (keep identical in every shot): FROG – chubby bright-green frog, huge glossy red lips, bulging yellow eyes, dramatic over-the-top expressions. PIG – small round pink piglet, big ears, shiny pink skin, cute curly tail. HAMSTER – tiny orange-and-cream hamster, huge black eyes, round cheeks. WOLF – grumpy grey wolf with thick shaggy fur, light-grey belly, pale eyes, villain scowl, eyes pop out like ping-pong balls when shocked. HYENA – goofy spotted brown hyena with a messy hair bun on top of her head, buck-toothed grin, spiral-eyed when dizzy. Sound (always): loud, crisp, full-range cinematic cartoon mix — punchy whooshes, boings, splats, thuds, squeaks, cartoon voices (gasps, yells, giggles, screams, no words), bright orchestral comedy score, deep clean bass, no muffled audio.  \nClip 1 – Cliff & eagle (0:00–0:12)  \nHigh on a mossy cliff edge above a wide wetland valley, a twig nest with big speckled eggs. FROG clings to the rock, stretching for the eggs with greedy eyes; PIG and HAMSTER peek over the ledge behind him. A huge bald eagle dives out of the clouds straight at camera, wings spread wide, and snatches PIG in its talons; PIG grabs FROG's leg, HAMSTER clings on top — a dangling chain of three swinging through the open sky. The chain slips loose: all three plunge down the vertical cliff face, bouncing off the rock wall in fast tumbling shots, then smash into the wall in a cartoon pile — HAMSTER on PIG on FROG — and peel off, flipping downward. Sound: eagle screech, wind rush, wing flaps, squeals and frog scream, fast rock bonks, comic slide-whistle fall.",
+  "sourceName": "@AskChief_Leo",
+  "sourceUrl": "https://x.com/AskChief_Leo/status/2125608844764262805",
+  "promptSourceUrl": "https://x.com/AskChief_Leo/status/2125608986536002042",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-cartoon-frog-s-chain-reaction/video-86197b62d988fad3.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-cartoon-frog-s-chain-reaction/poster-6eaee9023eba6730.jpg"
+}

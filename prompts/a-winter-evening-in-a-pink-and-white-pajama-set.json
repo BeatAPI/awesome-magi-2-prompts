@@ -1,0 +1,35 @@
+{
+  "publicId": "010321004",
+  "slug": "a-winter-evening-in-a-pink-and-white-pajama-set",
+  "title": {
+    "en": "A winter evening in a pink-and-white pajama set",
+    "zh": "粉白睡衣的冬夜居家镜头",
+    "ja": "ピンクのルームウェアで過ごす冬の夜"
+  },
+  "description": {
+    "en": "Vlog by @ai_japan_muse · 30.2s · 9:16",
+    "zh": "@ai_japan_muse 的生活记录作品 · 30.2 秒 · 9:16",
+    "ja": "@ai_japan_muse の日常記録作品 · 30.2秒 · 9:16"
+  },
+  "category": "vlog",
+  "categoryLabel": {
+    "en": "Vlog",
+    "zh": "生活记录",
+    "ja": "日常記録"
+  },
+  "mode": "",
+  "duration": "30.2s",
+  "aspectRatio": "9:16",
+  "prompt": "Create an exactly 30-second, vertical 9:16, ultra-photorealistic smartphone video. Use the provided reference image as the primary visual reference for the woman's facial identity, hairstyle, fluffy pink-and-white pajamas, and bedroom environment. Maintain exactly the same woman and consistent facial features throughout the entire video.\n\nSCENE:\nA cute Japanese woman in her early 20s is relaxing on a soft light-pink cushion in her cozy bedroom late at night. She wears adorable, fluffy, warm-looking pajamas. Her bedroom is filled with charming pastel-pink decorations, soft plush toys, cute cushions, warm bedside lighting, and cozy details. The atmosphere is intimate, peaceful, and comforting.\n\nCAMERA:\nA natural handheld smartphone camera positioned at her eye level, as if a close friend is talking with her before bedtime. Slight natural handheld movement, realistic autofocus, authentic smartphone video quality. One continuous take with no cuts.\n\nTIMELINE:\n\n0-5 seconds:\nShe looks directly into the camera with a bright, refreshing smile. She slightly tilts her head and gently waves one hand.\nShe says in natural, cheerful Japanese:\n「こんばんは！今日も一日お疲れさま！」\n\n5-11 seconds:\nShe relaxes her shoulders, gently hugs a soft cushion, and looks into the camera with a friendly expression.\nShe says:\n「今日はどんな一日だった？楽しいことあった？」\n\n11-17 seconds:\nShe gives a small playful smile, tilts her head slightly, and briefly looks upward as if thinking.\nShe then looks back at the camera and says:\n「私はね、こうしてみんなとお話しできるのが楽しみなんだ♪」\n\n17-23 seconds:\nShe gently adjusts her fluffy pajama sleeves, leans comfortably toward the camera, and smiles warmly.\nShe says in a softer, affectionate voice:\n「そろそろ寝る時間かな？あんまり夜更かししちゃダメだよ？」\n\n23-27 seconds:\nShe moves a little closer to the camera, maintaining warm eye contact. Her expression becomes tender and slightly bashful. She gives a small, gentle smile and says:\n「明日もまた会おうね。」\n\n27-30 seconds:\nShe slowly brings her face close to the smartphone camera until her face fills most of the frame. She looks directly into the lens with a lovely, intimate smile, gives a tiny goodnight wave, and softly whispers:\n「おやすみなさい♡」\n\nAt the final moment, she gently closes her eyes and smiles.\n\nAUDIO:\nNatural, clear Japanese female voice, youthful and sweet, with authentic conversational intonation. Accurate Japanese lip synchronization for every spoken line. Soft, gentle bedtime background music with delicate piano and music-box tones, kept quiet beneath the dialogue. No narration, no additional voices.\n\nVISUAL QUALITY:\nExtremely realistic human appearance, natural skin texture, realistic eye movements, subtle facial expressions, believable body movements, soft nighttime lighting, warm pastel color grading.\n\nIMPORTANT:\nPreserve the exact same facial identity throughout. No face morphing, no character changes, no anime, no illustrations, no CGI appearance, no artificial beauty filters, no sudden scene transitions, no subtitles, no captions, no logos, no watermarks. The final close-up must feel natural and emotionally intimate.",
+  "sourceName": "@ai_japan_muse",
+  "sourceUrl": "https://x.com/ai_japan_muse/status/2125961035328921722",
+  "promptSourceUrl": "https://x.com/ai_japan_muse/status/2125961035328921722",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-winter-evening-in-a-pink-and-white-pajama-set/video-0a972c3ad3fb5b98.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-winter-evening-in-a-pink-and-white-pajama-set/poster-93a50deb896224f0.jpg"
+}

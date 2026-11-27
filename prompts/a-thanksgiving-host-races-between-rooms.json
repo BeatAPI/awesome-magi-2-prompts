@@ -1,0 +1,35 @@
+{
+  "publicId": "010307005",
+  "slug": "a-thanksgiving-host-races-between-rooms",
+  "title": {
+    "en": "A Thanksgiving host races between rooms",
+    "zh": "穿梭在房间里的感恩节主人",
+    "ja": "部屋を駆け回る感謝祭のホスト"
+  },
+  "description": {
+    "en": "Comedy by @airina_xyz · 20.3s · 16:9",
+    "zh": "@airina_xyz 的喜剧作品 · 20.3 秒 · 16:9",
+    "ja": "@airina_xyz のコメディ作品 · 20.3秒 · 16:9"
+  },
+  "category": "comedy",
+  "categoryLabel": {
+    "en": "Comedy",
+    "zh": "喜剧",
+    "ja": "コメディ"
+  },
+  "mode": "",
+  "duration": "20.3s",
+  "aspectRatio": "16:9",
+  "prompt": "20-second fast-paced Thanksgiving sitcom following an exhausted female host with short curly hair, a burgundy blouse and a cream apron. Every time she attempts to sit down and eat, another family member asks her for something. Cozy suburban dining room connected to a warm kitchen.\n- 00:00–00:02: Close-up of the host finally raising a forkful of food toward her mouth.\n- 00:02–00:04: A relative calls, \"More gravy, please!\"\n- 00:04–00:06: Tracking shot of her returning from the kitchen with a gravy boat.\n- 00:06–00:08: She sits down again. Another guest asks, \"Do we have extra napkins?\"\n- 00:08–00:10: Rapid cut as she distributes napkins around the table.\n- 00:10–00:12: She raises her fork again. Someone asks, \"Where's the butter?\"\n- 00:12–00:14: Close-up of her eye twitching.\n- 00:14–00:17: She quietly carries her plate into the kitchen and closes the door.\n- 00:17–00:20: Wide shot of her peacefully eating at the kitchen counter while muffled requests continue outside.\nMaintain consistent facial identity, costume, plate contents and connected kitchen-dining-room geography. Natural ensemble performances, fast reaction cuts and believable conversational pacing. SFX: footsteps, cutlery, plates, door closing and synchronized dialogue. No music.",
+  "sourceName": "@airina_xyz",
+  "sourceUrl": "https://x.com/airina_xyz/status/2125817109007773872",
+  "promptSourceUrl": "https://x.com/airina_xyz/status/2125817109007773872",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-thanksgiving-host-races-between-rooms/video-d0e0fc1899a30ca9.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-thanksgiving-host-races-between-rooms/poster-9bca2a3eda120529.jpg"
+}

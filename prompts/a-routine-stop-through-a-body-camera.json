@@ -1,0 +1,35 @@
+{
+  "publicId": "010307007",
+  "slug": "a-routine-stop-through-a-body-camera",
+  "title": {
+    "en": "A routine stop through a body camera",
+    "zh": "执法记录仪里的例行停车",
+    "ja": "ボディカメラから見た車の停止"
+  },
+  "description": {
+    "en": "Comedy by @weiinberg · 12.4s · 16:9",
+    "zh": "@weiinberg 的喜剧作品 · 12.4 秒 · 16:9",
+    "ja": "@weiinberg のコメディ作品 · 12.4秒 · 16:9"
+  },
+  "category": "comedy",
+  "categoryLabel": {
+    "en": "Comedy",
+    "zh": "喜剧",
+    "ja": "コメディ"
+  },
+  "mode": "",
+  "duration": "12.4s",
+  "aspectRatio": "16:9",
+  "prompt": "16:9, 12 seconds, chest-mounted bodycam, wide fisheye lens with edge distortion, slightly overexposed highlights, compression artifacts, timestamp overlay in the corner reading 23:14:08. Setting: a dark suburban street at night, one flickering streetlight, a parked sedan with its engine running, breath fogging in the cold. 0-4s: The camera sways with walking steps toward the car, flashlight beam sweeping across the rear window, radio chatter crackling. 4-8s: The beam lands on the driver, a man in his 40s in a gray hoodie, who keeps his hands on the wheel and says, \"I didn't do anything, man.\" Camera stays steady, hand briefly entering frame. 8-11s: The man's hands slowly rise off the wheel and his eyes flick to the passenger seat. 11-12s: The footage cuts abruptly to black. Audio: radio static, boots on asphalt, idling engine, tense breathing, no music.",
+  "sourceName": "@weiinberg",
+  "sourceUrl": "https://x.com/weiinberg/status/2125873134322733507",
+  "promptSourceUrl": "https://x.com/weiinberg/status/2125873134322733507",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-routine-stop-through-a-body-camera/video-b5c79d96e9610766.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-routine-stop-through-a-body-camera/poster-50ae85465dc1f791.jpg"
+}

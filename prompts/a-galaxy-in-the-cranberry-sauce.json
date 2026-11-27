@@ -1,0 +1,35 @@
+{
+  "publicId": "010311009",
+  "slug": "a-galaxy-in-the-cranberry-sauce",
+  "title": {
+    "en": "A galaxy in the cranberry sauce",
+    "zh": "蔓越莓酱里的银河",
+    "ja": "クランベリーソースの銀河"
+  },
+  "description": {
+    "en": "Fantasy by @airina_xyz · 20.3s · 16:9",
+    "zh": "@airina_xyz 的奇幻作品 · 20.3 秒 · 16:9",
+    "ja": "@airina_xyz のファンタジー作品 · 20.3秒 · 16:9"
+  },
+  "category": "fantasy",
+  "categoryLabel": {
+    "en": "Fantasy",
+    "zh": "奇幻",
+    "ja": "ファンタジー"
+  },
+  "mode": "",
+  "duration": "20.3s",
+  "aspectRatio": "16:9",
+  "prompt": "20-second visually hypnotic experimental Thanksgiving food film. Fresh cranberries, ruby-red cranberry sauce and delicate golden orange zest transform into an imaginative astronomical landscape through elegant macro match cuts. Deep burgundy studio background, sophisticated directional lighting and photorealistic materials.\n00:00–00:02: Extreme macro of a single glossy cranberry suspended against a black background like a distant planet.\n00:02–00:04: Smooth orbit around the cranberry, revealing tiny droplets of water on its surface.\n00:04–00:06: Match cut to hundreds of cranberries floating through a dark, space-like environment.\n00:06–00:08: Slow-motion shot of the cranberries falling into a swirling pool of ruby-red sauce.\n00:08–00:10: Overhead macro shot of concentric liquid ripples resembling planetary rings.\n00:10–00:12: Fine golden orange zest falls through the scene like a shower of meteor particles.\n00:12–00:14: Extreme close-up of the sauce forming an elegant spiral.\n00:14–00:17: Smooth pullback revealing the spiral inside a white porcelain serving bowl.\n00:17–00:20: Elegant hero shot of the cranberry sauce on a beautifully arranged Thanksgiving table.\nPhotorealistic fruit texture, believable liquid viscosity, sophisticated studio reflections and visually coherent match cuts between astronomical and culinary imagery. SFX: delicate water droplets, fruit impacts, liquid movement and fine particles falling. No music, text or logos.",
+  "sourceName": "@airina_xyz",
+  "sourceUrl": "https://x.com/airina_xyz/status/2125801504145895651",
+  "promptSourceUrl": "https://x.com/airina_xyz/status/2125801504145895651",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-galaxy-in-the-cranberry-sauce/video-87a491f8af8b00fd.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-galaxy-in-the-cranberry-sauce/poster-4969ee4a92936b74.jpg"
+}

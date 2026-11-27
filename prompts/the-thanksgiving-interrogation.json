@@ -1,0 +1,35 @@
+{
+  "publicId": "010307008",
+  "slug": "the-thanksgiving-interrogation",
+  "title": {
+    "en": "The Thanksgiving interrogation",
+    "zh": "感恩节餐桌上的盘问",
+    "ja": "感謝祭の食卓での質問攻め"
+  },
+  "description": {
+    "en": "Comedy by @airina_xyz · 20.3s · 16:9",
+    "zh": "@airina_xyz 的喜剧作品 · 20.3 秒 · 16:9",
+    "ja": "@airina_xyz のコメディ作品 · 20.3秒 · 16:9"
+  },
+  "category": "comedy",
+  "categoryLabel": {
+    "en": "Comedy",
+    "zh": "喜剧",
+    "ja": "コメディ"
+  },
+  "mode": "",
+  "duration": "20.3s",
+  "aspectRatio": "16:9",
+  "prompt": "Style: Vintage hand-drawn editorial caricature\n20-second fast-paced animated comedy with intricate pen-and-ink cross-hatching, colored-pencil shading, warm watercolor washes and exaggerated vintage caricature proportions. An awkward young adult man with enormous round glasses and a mustard sweater sits at a Thanksgiving dinner table surrounded by excessively curious elderly relatives.\n00:00–00:02: Extreme close-up of the young man's nervous eyes as an elderly aunt leans toward him.\n00:02–00:04: The aunt asks, \"So, are you dating anyone?\"\n00:04–00:06: Before he can answer, an uncle asks, \"How's your career?\"\n00:06–00:08: Another aunt interrupts, \"When are you buying a house?\"\n00:08–00:10: Rapid rotating camera around the increasingly overwhelmed young man.\n00:10–00:12: Close-up of sweat forming beneath his oversized glasses.\n00:12–00:14: His grandmother suddenly raises her hand to silence everyone.\n00:14–00:17: She gently asks, \"Would you like more potatoes?\"\n00:17–00:20: He grabs her hands, looks at her with enormous grateful eyes and whispers, \"You're my favorite.\"\nMaintain distinct caricature faces, clothing, seating arrangements and organic sketchy textures. Rapid conversational timing, expressive reaction animation and accurate speaker-specific lip-sync. SFX: overlapping room chatter, cutlery, nervous breathing and synchronized dialogue. No music.",
+  "sourceName": "@airina_xyz",
+  "sourceUrl": "https://x.com/airina_xyz/status/2125878259632234612",
+  "promptSourceUrl": "https://x.com/airina_xyz/status/2125878259632234612",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-thanksgiving-interrogation/video-28f5ea2625f13e88.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-thanksgiving-interrogation/poster-8494bc0cd70950ed.jpg"
+}

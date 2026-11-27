@@ -1,0 +1,35 @@
+{
+  "publicId": "010311013",
+  "slug": "the-dream-after-thanksgiving-dinner",
+  "title": {
+    "en": "The dream after Thanksgiving dinner",
+    "zh": "感恩节晚餐后的一场梦",
+    "ja": "感謝祭の夕食後の夢"
+  },
+  "description": {
+    "en": "Fantasy by @airina_xyz · 20.3s · 16:9",
+    "zh": "@airina_xyz 的奇幻作品 · 20.3 秒 · 16:9",
+    "ja": "@airina_xyz のファンタジー作品 · 20.3秒 · 16:9"
+  },
+  "category": "fantasy",
+  "categoryLabel": {
+    "en": "Fantasy",
+    "zh": "奇幻",
+    "ja": "ファンタジー"
+  },
+  "mode": "",
+  "duration": "20.3s",
+  "aspectRatio": "16:9",
+  "prompt": "20-second humorous cinematic fantasy following an original middle-aged man with curly brown hair, round glasses and an orange knitted sweater experiencing an overwhelming wave of sleepiness after Thanksgiving dinner. Begin with naturalistic live-action cinematography, then transition into an elaborate surreal dreamscape.\n00:00–00:02: Extreme close-up of the man swallowing his final bite of pumpkin pie.\n00:02–00:04: Medium shot as he leans backward with a deeply satisfied expression.\n00:04–00:06: Extreme close-up of his eyelids slowly closing.\n00:06–00:08: Match cut to him falling backward through an enormous sky filled with floating pillows.\n00:08–00:10: Wide aerial shot as he lands on a gigantic soft mashed potato mountain.\n00:10–00:12: A river of warm gravy flows peacefully beside him.\n00:12–00:14: He wraps himself in a gigantic fluffy dinner roll like a blanket.\n00:14–00:17: Match cut back to reality, where he is asleep on the living-room sofa.\n00:17–00:20: Wide reveal of every other family member asleep in identical positions around him.\nMaintain the protagonist's facial identity and clothing across the realistic and surreal environments. Soft dreamy physics, elegant match cuts, rich food textures and natural sleeping poses. SFX: cutlery, exaggerated yawning, gentle wind, soft landing and rhythmic snoring. No music.",
+  "sourceName": "@airina_xyz",
+  "sourceUrl": "https://x.com/airina_xyz/status/2125893108101685511",
+  "promptSourceUrl": "https://x.com/airina_xyz/status/2125893108101685511",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-dream-after-thanksgiving-dinner/video-9d039245d304971d.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-dream-after-thanksgiving-dinner/poster-43b1c8e533fe935a.jpg"
+}

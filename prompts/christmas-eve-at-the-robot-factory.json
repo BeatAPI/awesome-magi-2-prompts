@@ -1,0 +1,35 @@
+{
+  "publicId": "010301015",
+  "slug": "christmas-eve-at-the-robot-factory",
+  "title": {
+    "en": "Christmas Eve at the robot factory",
+    "zh": "机器人工厂的平安夜",
+    "ja": "ロボット工場のクリスマスイブ"
+  },
+  "description": {
+    "en": "Animation by @airina_xyz · 20.3s · 16:9",
+    "zh": "@airina_xyz 的动画作品 · 20.3 秒 · 16:9",
+    "ja": "@airina_xyz のアニメーション作品 · 20.3秒 · 16:9"
+  },
+  "category": "animation",
+  "categoryLabel": {
+    "en": "Animation",
+    "zh": "动画",
+    "ja": "アニメーション"
+  },
+  "mode": "",
+  "duration": "20.3s",
+  "aspectRatio": "16:9",
+  "prompt": "Style: Retro-futuristic industrial science fiction.\n20-second cinematic retro-futuristic fantasy inside a spectacular Christmas toy factory. Polished brass, copper machinery, colorful mechanical components and hundreds of glowing indicator lights. A small cream-colored maintenance robot with turquoise eyes secretly prepares a Christmas present for its supervisor, a larger gray industrial robot.\n- 00:00–00:02: Macro shot of a mechanical claw attaching a golden ribbon to a moving present.\n- 00:02–00:04: Sweeping tracking shot along a bustling automated toy assembly line.\n- 00:04–00:06: The small robot secretly removes an empty gift box from the conveyor.\n- 00:06–00:08: Close-up as it places a carefully polished brass gear inside.\n- 00:08–00:10: A mechanical arm ties a red ribbon around the wrapped box.\n- 00:10–00:12: Low-angle tracking shot of the little robot carrying the present toward its supervisor.\n- 00:12–00:14: The imposing gray robot opens the gift and examines the brass gear.\n- 00:14–00:17: Close-up as the supervisor inserts the gear into an empty compartment in its chest.\n- 00:17–00:20: Its stern rectangular display changes into a glowing heart symbol. The little robot jumps enthusiastically.\nConsistent mechanical construction, believable moving components, warm festive factory lighting and expressive robotic body language. SFX: mechanical clicks, servo motors, conveyor belts, paper folding and electronic chirps. No music.",
+  "sourceName": "@airina_xyz",
+  "sourceUrl": "https://x.com/airina_xyz/status/2125998335849017350",
+  "promptSourceUrl": "https://x.com/airina_xyz/status/2125998335849017350",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-eve-at-the-robot-factory/video-059e8a05ae5cff38.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-eve-at-the-robot-factory/poster-12768b1e8b468b3d.jpg"
+}

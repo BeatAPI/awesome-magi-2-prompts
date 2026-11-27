@@ -1,0 +1,35 @@
+{
+  "publicId": "010304008",
+  "slug": "storm-of-the-black-tide",
+  "title": {
+    "en": "Storm of the Black Tide",
+    "zh": "黑潮风暴",
+    "ja": "黒潮の嵐"
+  },
+  "description": {
+    "en": "Action by @Hope_Ai01 · 30.2s · 16:9",
+    "zh": "@Hope_Ai01 的动作作品 · 30.2 秒 · 16:9",
+    "ja": "@Hope_Ai01 のアクション作品 · 30.2秒 · 16:9"
+  },
+  "category": "action",
+  "categoryLabel": {
+    "en": "Action",
+    "zh": "动作",
+    "ja": "アクション"
+  },
+  "mode": "",
+  "duration": "30.2s",
+  "aspectRatio": "16:9",
+  "prompt": "GENRE: Cinematic sea adventure action\nDURATION: Exactly 30 seconds, 16:9, photorealistic live-action film look\n\nSTYLE: Shot like a real Hollywood sea adventure film. Natural real-time motion at normal speed, NO slow motion, NO time-lapse. Dynamic handheld camera, sweeping drone shots, low-angle deck shots, shallow depth of field, realistic skin texture, heavy rain, dark storm clouds, lightning flashes, cold blue and grey color grade with warm lantern highlights, subtle film grain, realistic water spray and motion blur.\n\nCHARACTERS (keep identical in every shot):\n- Captain Elena: 35-year-old woman, long dark brown hair tied back and wet from rain, dark red long coat, black tricorn hat, leather belt, determined expression.\n- Jack: 40-year-old man, short grey beard, brown vest, white shirt with rolled sleeves, first mate, strong and focused.\n(Generic fictional crew, no real movie characters.)\n\nSHIP: A large wooden 18th-century pirate sailing ship named \"Black Tide\" with dark sails and a carved figurehead.\n\nSETTING: Open ocean at night in a violent storm, huge waves, lightning in the sky, rocky sea cliffs ahead.\n\nSHOT 1 (0-6s): Wide drone shot of the Black Tide being tossed on huge waves, sails flapping, lightning cracking across the sky. Cut to deck level: crew members run across the wet deck pulling ropes. Elena stands at the helm holding the wheel with both hands.\n\nSHOT 2 (6-13s): Close-up of Elena's face, rain streaming down. She shouts: \"Hold the sails, Jack!\" Jack grabs a rope and hauls it with all his strength, boots sliding on the wet deck. A massive wave crashes over the bow and water floods the deck.\n\nSHOT 3 (13-20s): The main mast creaks. A thick rope snaps and whips across the deck. Jack ducks, then jumps and catches a loose rope, tying it fast around a post. Elena turns the wheel hard. Camera follows from behind as the ship tilts sharply.\n\nSHOT 4 (20-26s): Wide shot: giant rocky cliffs appear through the storm, with a narrow gap between them. Elena says: \"Hold on!\" The ship surges forward and squeezes through the gap, wood scraping rock, spray flying in all directions.\n\nSHOT 5 (26-30s): The ship exits into calmer water. Clouds break and a beam of golden sunrise light hits the sails. Close-up of Elena exhaling, a small smile on her face, Jack beside her nodding. Cut to black. White text on screen: \"STORM OF THE BLACK TIDE\".\n\nAUDIO: Thunder, roaring waves, howling wind, creaking wood, flapping sails, rope snapping, crew shouting, powerful orchestral action score. English dialogue with natural voice, no music lyrics.\n\nAVOID: Slow motion, blood, gore, guns, cannons firing, skeletons, ghosts, monsters, cartoon look, slideshow effect, static images, real movie characters, face or outfit changes between shots, ship changing shape or color between shots.",
+  "sourceName": "@Hope_Ai01",
+  "sourceUrl": "https://x.com/Hope_Ai01/status/2126002457939702011",
+  "promptSourceUrl": "https://x.com/Hope_Ai01/status/2126002457939702011",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/storm-of-the-black-tide/video-d96fb2e58b01a5b2.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/storm-of-the-black-tide/poster-39e124670f13f0df.jpg"
+}

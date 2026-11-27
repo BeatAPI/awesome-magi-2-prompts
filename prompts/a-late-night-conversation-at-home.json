@@ -1,0 +1,35 @@
+{
+  "publicId": "010309004",
+  "slug": "a-late-night-conversation-at-home",
+  "title": {
+    "en": "A late-night conversation at home",
+    "zh": "深夜客厅的对话",
+    "ja": "深夜の居間での会話"
+  },
+  "description": {
+    "en": "Dialogue by @prjcthrzn_ · 30.8s · 16:9",
+    "zh": "@prjcthrzn_ 的对白作品 · 30.8 秒 · 16:9",
+    "ja": "@prjcthrzn_ の会話劇作品 · 30.8秒 · 16:9"
+  },
+  "category": "dialogue",
+  "categoryLabel": {
+    "en": "Dialogue",
+    "zh": "对白",
+    "ja": "会話劇"
+  },
+  "mode": "",
+  "duration": "30.8s",
+  "aspectRatio": "16:9",
+  "prompt": "A 30-second emotional domestic drama. Late at night, a run-down, cramped living room in a small American house during heavy rain. A torn, ripped old sofa with stuffing coming out, a small coffee table covered with empty liquor bottles, laundry and trash on the floor, peeling wallpaper, a front door on the left side of the room. A tired husband who works as a party clown comes home to his drunk, hot-tempered wife. She abuses him, he never fights back, she leaves him, and he dies alone on the floor.\n\nACTIVE REFERENCES:\n@[Image 1](image_1): Benny, the husband. Heavyset man in his mid-50s, curly orange, green and purple wig, smudged white greasepaint on real skin, red foam nose, painted red smile, small blue teardrop under his left eye, worn teal-and-purple patchwork jumpsuit, brown leather suspenders, black bow tie, oversized muddy clown shoes. Gentle, quiet, soft-spoken, exhausted, visibly unwell.\n@[Image 2](image_2): Linda, the wife. Woman in her early 30s, messy shoulder-length wavy dark brown hair, freckles, small silver hoop earrings, worn mustard-yellow corduroy jacket, white t-shirt, faded dark grey jeans, dirty white sneakers. Drunk, bitter, hot-tempered, loud.\nBoth characters must match their reference images exactly in every shot. Benny keeps his wig and red nose on for the entire video.\n\nFORMAT MODE:\nControlled multi-shot sequence, 5 shots, HARD CUTs at 6.0s, 12.0s, 19.0s and 24.0s. Each shot has one main action and one simple camera behavior.\n\nLENS LOCK:\n35mm cinema lens, eye-level unless stated, shallow depth of field, steady and grounded camera.\n\nLIGHT LOGIC:\nOne warm yellow table lamp beside the sofa is the main light, bright enough to clearly read both faces. Cold blue rainy light comes through the window. Deep but readable shadows. Faces must always be clearly visible.\n\nSHOT 1 — 0.0s to 6.0s — MEDIUM SHOT, STATIC CAMERA:\n@[Image 1](image_1) Benny steps in through the front door, soaked from the rain, breathing heavily, one hand pressed against his chest. @[Image 2](image_2) Linda is slumped drunk on the torn sofa, a bottle in her hand. Linda, slurring and impatient: \"Where's the money?\" Benny slowly hands her a few crumpled dollar bills. Benny, softly: \"That's all I have tonight.\"\n\nSHOT 2 — 6.0s to 12.0s — CLOSE TWO-SHOT, SUBTLE HANDHELD:\nLinda stands up and slaps Benny hard across the face; his head turns with the impact and he lowers his eyes. Linda, furious: \"Liar! You're useless!\" Benny, quietly pleading: \"Please, Linda...\"\n\nSHOT 3 — 12.0s to 19.0s — LOW-ANGLE SHOT, STATIC CAMERA:\nLinda shoves Benny back into the corner of the room. He slides down the wall to the floor and curls up, and she kicks at him while he covers his head, never fighting back. Linda, screaming: \"You're NOTHING! A pathetic clown!\"\n\nSHOT 4 — 19.0s to 24.0s — WIDE SHOT, STATIC CAMERA:\nBenny sits slumped in the corner in the foreground. Behind him, Linda grabs the crumpled money from the table and walks out without looking back. Linda, cold: \"I'm done with you.\" She slams the front door; the lamp shade swings.\n\nSHOT 5 — 24.0s to 30.0s — CLOSE-UP ON BENNY, VERY SLOW PUSH-IN:\nBenny alone on the floor in the silent room, his back against the wall. Tears run through his white greasepaint, smearing the makeup. His breathing grows weaker. He whispers, barely audible, to the empty room: \"I'm sorry, Linda... I failed you as a husband.\" His breathing stops, his hand slides slowly off his chest onto the floor, and his eyes gently close.\n\nPHYSICS:\nRealistic, weighted body motion. The slap turns his head naturally. His back hits the wall and he slides down slowly. The kicks are restrained and not fast. The door slam shakes the lamp and the bottles on the table. His final breaths are slow and shallow. No blood, no visible injuries, no gore.\n\nAUDIO:\nNo music. Diegetic sound and dialogue only, in natural American English with lips precisely synced. Heavy rain outside, the creak of the door, Benny's heavy breathing, a sharp slap, his body thudding against the wall, Linda's shouting, the loud door slam, then near silence with only distant rain, Benny's fading breaths and his final whisper.\n\nSTYLE:\nCinematic, grounded, intimate drama. Ultra-sharp detail, natural realistic skin textures with visible pores, sweat, tears and smeared clown makeup. Warm yellow and cold blue color contrast, high contrast, subtle 35mm film grain. Real film footage, not CGI.",
+  "sourceName": "@prjcthrzn_",
+  "sourceUrl": "https://x.com/prjcthrzn_/status/2125792550623834185",
+  "promptSourceUrl": "https://x.com/prjcthrzn_/status/2125792821445828733",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-late-night-conversation-at-home/video-c2148d5dd530ce32.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-late-night-conversation-at-home/poster-d3b735d4a0fdc8ef.jpg"
+}

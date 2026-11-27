@@ -1,0 +1,35 @@
+{
+  "publicId": "010307009",
+  "slug": "thanksgiving-dinner-with-sports-commentary",
+  "title": {
+    "en": "Thanksgiving dinner with sports commentary",
+    "zh": "用体育解说播报感恩节晚餐",
+    "ja": "スポーツ実況で送る感謝祭の夕食"
+  },
+  "description": {
+    "en": "Comedy by @airina_xyz · 20.3s · 16:9",
+    "zh": "@airina_xyz 的喜剧作品 · 20.3 秒 · 16:9",
+    "ja": "@airina_xyz のコメディ作品 · 20.3秒 · 16:9"
+  },
+  "category": "comedy",
+  "categoryLabel": {
+    "en": "Comedy",
+    "zh": "喜剧",
+    "ja": "コメディ"
+  },
+  "mode": "",
+  "duration": "20.3s",
+  "aspectRatio": "16:9",
+  "prompt": "20-second absurdist Thanksgiving comedy filmed like a professional live sports broadcast. An original enthusiastic sports commentator wearing a navy blazer and a large headset provides dramatic commentary on an ordinary family passing dishes around the Thanksgiving dinner table. The family remains completely oblivious to the seriousness of the coverage.\n- 00:00–00:02: Extreme close-up of the commentator shouting, \"Here comes the opening pass!\"\n- 00:02–00:04: Slow-motion tracking shot of a grandmother passing a bowl of mashed potatoes across the table.\n- 00:04–00:06: Overhead shot following the bowl's trajectory between two relatives.\n- 00:06–00:08: The commentator excitedly announces, \"Beautiful technique!\"\n- 00:08–00:10: Macro shot of a guest catching a sliding breadbasket.\n- 00:10–00:12: A young adult reaches dramatically across the table for the gravy.\n- 00:12–00:14: Slow-motion replay of the gravy boat being intercepted by another relative.\n- 00:14–00:17: Close-up of the commentator shouting, \"An incredible interception!\"\n- 00:17–00:20: Wide reveal of the commentator sitting at the dinner table, talking into a spoon. His wife quietly says, \"Please stop.\"\nMaintain consistent family members, table geography, dish trajectories and natural reactions. Authentic sports-broadcast framing, dramatic slow-motion replay and accurate lip-sync. No broadcaster logos or graphics. SFX: cutlery, dishes sliding, energetic commentary and awkward silence. No music.",
+  "sourceName": "@airina_xyz",
+  "sourceUrl": "https://x.com/airina_xyz/status/2125907956541849634",
+  "promptSourceUrl": "https://x.com/airina_xyz/status/2125907956541849634",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-dinner-with-sports-commentary/video-85fca187170ad0ff.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-dinner-with-sports-commentary/poster-58f8b5aaa942010d.jpg"
+}

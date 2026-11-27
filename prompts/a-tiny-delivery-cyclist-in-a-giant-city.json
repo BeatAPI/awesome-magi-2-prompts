@@ -1,0 +1,35 @@
+{
+  "publicId": "010301002",
+  "slug": "a-tiny-delivery-cyclist-in-a-giant-city",
+  "title": {
+    "en": "A tiny delivery cyclist in a giant city",
+    "zh": "巨型城市里的迷你配送员",
+    "ja": "巨大都市の小さな配達員"
+  },
+  "description": {
+    "en": "Animation by @AIwithSynthia · 30.3s · 16:9",
+    "zh": "@AIwithSynthia 的动画作品 · 30.3 秒 · 16:9",
+    "ja": "@AIwithSynthia のアニメーション作品 · 30.3秒 · 16:9"
+  },
+  "category": "animation",
+  "categoryLabel": {
+    "en": "Animation",
+    "zh": "动画",
+    "ja": "アニメーション"
+  },
+  "mode": "",
+  "duration": "30.3s",
+  "aspectRatio": "16:9",
+  "prompt": "Create a whimsical mixed-reality animation featuring a miniature hand-drawn 2D young woman with long black hair, a pink hoodie, denim shorts, white sneakers, and a tiny red delivery backpack exploring a gigantic photorealistic New York street. She encounters a massive pedestrian crossing where passing cars create powerful gusts of wind that nearly blow her away, climbs onto a giant sneaker left on the pavement, slides down a newspaper stand, discovers a giant hot-dog cart where she narrowly escapes a rolling pickle, sails across a huge puddle using a discarded coffee cup lid as a boat, and gets lifted into the air by a gust of wind using her delivery bag as an improvised parachute. Finally, she lands on top of a giant pizza slice and celebrates triumphantly until a human hand suddenly picks up the slice, leaving her dangling in disbelief.\nCombine expressive hand-drawn 2D animation with photorealistic urban environments, exaggerated scale, playful physics, cinematic macro close-ups, smooth camera movements, and seamless mixed-media compositing. Include realistic city ambience, traffic, footsteps, car horns, street vendor sounds, water splashes, wind, and playful comedic sound effects. No dialogue. Ultra-detailed visuals, consistent character design, cinematic depth of field, and high-end commercial animation quality.",
+  "sourceName": "@AIwithSynthia",
+  "sourceUrl": "https://x.com/AIwithSynthia/status/2125574502285529485",
+  "promptSourceUrl": "https://x.com/AIwithSynthia/status/2125574502285529485",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-tiny-delivery-cyclist-in-a-giant-city/video-056aab4c508a8437.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-tiny-delivery-cyclist-in-a-giant-city/poster-bf6911323d4d0bf9.jpg"
+}

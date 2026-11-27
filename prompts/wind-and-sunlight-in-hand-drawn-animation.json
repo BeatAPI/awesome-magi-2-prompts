@@ -1,0 +1,35 @@
+{
+  "publicId": "010302002",
+  "slug": "wind-and-sunlight-in-hand-drawn-animation",
+  "title": {
+    "en": "Wind and sunlight in hand-drawn animation",
+    "zh": "手绘动画里的风和日光",
+    "ja": "手描きアニメの風と日差し"
+  },
+  "description": {
+    "en": "Anime by @airina_xyz · 30.2s · 16:9",
+    "zh": "@airina_xyz 的日式动画作品 · 30.2 秒 · 16:9",
+    "ja": "@airina_xyz のアニメ作品 · 30.2秒 · 16:9"
+  },
+  "category": "anime",
+  "categoryLabel": {
+    "en": "Anime",
+    "zh": "日式动画",
+    "ja": "アニメ"
+  },
+  "mode": "",
+  "duration": "30.2s",
+  "aspectRatio": "16:9",
+  "prompt": "Exquisitely detailed hand-drawn anime with traditional painted backgrounds, delicate linework, golden autumn colors and subtle character animation. An original young adult woman with short black hair, a mustard-yellow coat and a red scarf travels on an old countryside train.\n00:00–00:04: Extreme close-up of an autumn maple leaf pressed against the moving train window before the wind carries it away.\n00:04–00:09: Wide aerial tracking shot of a cream-and-green train winding through a vast golden forest.\n00:09–00:14: Interior profile shot of the woman watching the scenery, shifting sunlight passing across her face.\n00:14–00:19: Over-the-shoulder shot as she opens a small notebook and sketches the mountains outside.\n00:19–00:24: Exterior low-angle shot as the train crosses a stone bridge above a glittering river, scattering autumn leaves.\n00:24–00:30: Close-up of her sketchbook. A real maple leaf blows through the slightly open window and lands precisely on her drawing. She smiles.\nRich layered backgrounds, natural parallax, consistent character design, convincing wind and cloth movement. SFX: rhythmic railway sounds, rustling leaves, pencil strokes and gentle wind. No music or dialogue.",
+  "sourceName": "@airina_xyz",
+  "sourceUrl": "https://x.com/airina_xyz/status/2125737839417872491",
+  "promptSourceUrl": "https://x.com/airina_xyz/status/2125737839417872491",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/wind-and-sunlight-in-hand-drawn-animation/video-c7ebfaa1a87ccbc8.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/wind-and-sunlight-in-hand-drawn-animation/poster-75f3c316f638ddc6.jpg"
+}

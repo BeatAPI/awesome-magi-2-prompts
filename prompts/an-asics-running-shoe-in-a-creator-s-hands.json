@@ -1,0 +1,35 @@
+{
+  "publicId": "010317001",
+  "slug": "an-asics-running-shoe-in-a-creator-s-hands",
+  "title": {
+    "en": "An ASICS running shoe in a creator's hands",
+    "zh": "跑者手中的 ASICS 跑鞋",
+    "ja": "ランナーが紹介するASICSの一足"
+  },
+  "description": {
+    "en": "Advertising by @Sheldon056 · 30.2s · 9:16",
+    "zh": "@Sheldon056 的广告作品 · 30.2 秒 · 9:16",
+    "ja": "@Sheldon056 の広告作品 · 30.2秒 · 9:16"
+  },
+  "category": "advertising",
+  "categoryLabel": {
+    "en": "Advertising",
+    "zh": "广告",
+    "ja": "広告"
+  },
+  "mode": "",
+  "duration": "30.2s",
+  "aspectRatio": "9:16",
+  "prompt": "Create a polished, highly realistic 30-second UGC-style advertisement for ASICS Gel Nimbus running shoes.\n\nA young, attractive woman named Maya is the presenter. She should look and sound like a real lifestyle content creator recording a genuine product recommendation, not a professional actress reading a script.\n\nScene 1: Doorway hook (0–6 sec)\n\nMaya stands at her apartment doorway, holding her ASICS Gel Nimbus shoes. She looks directly into the camera with an excited but natural expression.\n\nDialogue:\n\n“Okay, I think I just found my new favourite running shoes. Look at these!”\n\nShe brings the teal ASICS Gel Nimbus close to the camera, showing the design.\n\nScene 2: First impressions (6–14 sec)\n\nCut to Maya sitting down and putting on the shoes. Show close-up shots of the teal upper, cushioning, ASICS logo, and sole.\n\nDialogue:\n\n“These are the ASICS Gel Nimbus, and first of all, they’re so comfortable. I love how they feel on my feet.”\n\nScene 3: Lifestyle montage (14–23 sec)\n\nMaya walks out onto the sidewalk, followed by shots of her jogging through a beautiful green park. Capture natural movement, shoe close-ups, and a few candid moments.\n\nVoiceover:\n\n“They feel soft, supportive, and honestly, I love how they look too. Perfect for my everyday walks and running sessions.”\n\nScene 4: Final recommendation (23–30 sec)\n\nMaya stops on a park pathway, looks into the camera, and smiles.\n\nDialogue:\n\n“If you’re looking for a pair that feels as good as it looks, definitely check these out.”\n\nEnd with a premium close-up hero shot of the teal ASICS Gel Nimbus and the ASICS logo.\n\nProduction requirements:\n\nNatural female voice with conversational delivery.\nAccurate lip synchronization.\nAuthentic UGC filming style mixed with premium commercial shots.\nConsistent Maya appearance and identical shoes throughout.\nTeal ASICS Gel Nimbus prominently visible.\nRealistic outdoor lighting and natural skin textures.\nSoft upbeat background music mixed below the dialogue.\nNatural ambient sounds during the outdoor montage.\nNo robotic voice, exaggerated expressions, or artificial-looking movements.\nVertical 9:16 format, 30 seconds.\n\nFinished ad direction: A genuine creator-style product recommendation with a strong opening hook, natural praise, lifestyle footage, and a clear product reveal.",
+  "sourceName": "@Sheldon056",
+  "sourceUrl": "https://x.com/Sheldon056/status/2125445425520083116",
+  "promptSourceUrl": "https://x.com/Sheldon056/status/2125445430725226653",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/an-asics-running-shoe-in-a-creator-s-hands/video-3bbb2f436e24bbfd.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/an-asics-running-shoe-in-a-creator-s-hands/poster-2578547704f3fec2.jpg"
+}

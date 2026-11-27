@@ -1,0 +1,35 @@
+{
+  "publicId": "010307013",
+  "slug": "the-turkey-negotiates-at-thanksgiving",
+  "title": {
+    "en": "The turkey negotiates at Thanksgiving",
+    "zh": "会谈判的感恩节火鸡",
+    "ja": "感謝祭に交渉する七面鳥"
+  },
+  "description": {
+    "en": "Comedy by @airina_xyz · 20.3s · 16:9",
+    "zh": "@airina_xyz 的喜剧作品 · 20.3 秒 · 16:9",
+    "ja": "@airina_xyz のコメディ作品 · 20.3秒 · 16:9"
+  },
+  "category": "comedy",
+  "categoryLabel": {
+    "en": "Comedy",
+    "zh": "喜剧",
+    "ja": "コメディ"
+  },
+  "mode": "",
+  "duration": "20.3s",
+  "aspectRatio": "16:9",
+  "prompt": "20-second cinematic comedy inside a cozy American farmhouse kitchen decorated with autumn leaves, pumpkins and harvest garlands. An exhausted middle-aged woman wearing a mustard-yellow apron discovers a large, extremely confident living turkey sitting at her kitchen table. The turkey behaves physically like a real bird but speaks with a sophisticated, authoritative male voice.\n00:00–00:02: Extreme close-up of the turkey staring intensely at the camera.\n00:02–00:04: Wide shot revealing the turkey seated opposite the bewildered woman.\n00:04–00:06: The turkey slides a handwritten document toward her using its beak.\n00:06–00:08: Over-the-shoulder shot revealing a photograph of a vegetable casserole attached to the document.\n00:08–00:10: The woman raises one eyebrow.\n00:10–00:12: Close-up of the turkey saying, \"I believe this benefits us both.\"\n00:12–00:15: The woman thoughtfully examines the photograph.\n00:15–00:17: Match cut to a beautifully arranged Thanksgiving vegetable feast.\n00:17–00:20: Wide shot revealing the turkey sitting at the family table, wearing a tiny bow tie and looking extremely pleased.\nMaintain realistic turkey anatomy, consistent human identity, coherent kitchen geography and natural comedic performances. SFX: feather rustling, paper sliding, subtle kitchen ambience and synchronized dialogue. No music.",
+  "sourceName": "@airina_xyz",
+  "sourceUrl": "https://x.com/airina_xyz/status/2125937907236258036",
+  "promptSourceUrl": "https://x.com/airina_xyz/status/2125937907236258036",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-turkey-negotiates-at-thanksgiving/video-47106d8edc7ddf82.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-turkey-negotiates-at-thanksgiving/poster-74b8420f99c7df0f.jpg"
+}

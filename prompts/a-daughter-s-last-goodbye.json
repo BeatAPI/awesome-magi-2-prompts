@@ -1,0 +1,35 @@
+{
+  "publicId": "010305012",
+  "slug": "a-daughter-s-last-goodbye",
+  "title": {
+    "en": "A daughter's last goodbye",
+    "zh": "女儿的最后一次告别",
+    "ja": "娘が告げる最後の別れ"
+  },
+  "description": {
+    "en": "Short films by @AIwithSynthia · 30.3s · 16:9",
+    "zh": "@AIwithSynthia 的剧情短片作品 · 30.3 秒 · 16:9",
+    "ja": "@AIwithSynthia の短編映画作品 · 30.3秒 · 16:9"
+  },
+  "category": "short-films",
+  "categoryLabel": {
+    "en": "Short films",
+    "zh": "剧情短片",
+    "ja": "短編映画"
+  },
+  "mode": "",
+  "duration": "30.3s",
+  "aspectRatio": "16:9",
+  "prompt": "Create a 30-second, 1080p ultra-realistic live-action emotional drama about a little girl saying goodbye to her father at a railway station as he prepares to leave for another country to work. Focus entirely on authentic human emotions, realistic facial expressions, natural tears, subtle gestures and heartbreaking silence. Make the scene feel like a real moment captured by a professional film crew. No melodrama or exaggerated acting.\n\nMAIN CHARACTERS\n\nA little girl, approximately 6 years old, with expressive brown eyes, naturally curly dark hair, wearing a yellow sweater, blue jeans and small white sneakers.\n\nHer father, approximately 35 years old, with short black hair, a neatly trimmed beard, wearing a dark winter jacket, jeans and carrying a travel suitcase.\n\nMaintain exact facial identity, clothing, hairstyle, body proportions and appearance throughout the entire video.\n\nLOCATION\n\nA realistic railway station on a cold winter morning. Light rain outside, mist surrounding the railway tracks, passengers waiting with luggage, station announcements echoing softly, a train standing on the platform.\n\nSCENE\n\nThe father kneels down in front of his little daughter, holding both her tiny hands.\n\nHe gently tells her:\n\"Be a good girl, okay? Daddy will come back soon.\"\n\nThe little girl looks at him without saying anything.\n\nShe suddenly wraps both arms tightly around his neck.\n\nHer father smiles gently, trying to hide his emotions.\n\nThe little girl whispers:\n\"Please don't go, Daddy.\"\n\nHis smile slowly disappears.\n\nHe closes his eyes and hugs her tighter.\n\nShow a realistic close-up of his eyes becoming watery.\n\nThe train gives a departure announcement.\n\nHe slowly releases the hug and stands up.\n\nThe little girl grabs his jacket again.\n\n\"Daddy...\"\n\nHer voice breaks.\n\nHe turns back, kneels down once more and kisses her forehead.\n\nHe whispers:\n\"I love you more than anything.\"\n\nShe starts crying quietly.\n\nHe picks up his suitcase and walks toward the train.\n\nThe little girl remains standing, watching him.\n\nJust before entering the train, he turns around one last time.\n\nShe raises her tiny hand and waves.\n\nHe waves back, struggling to smile through his tears.\n\nThe train slowly begins moving.\n\nThe little girl runs alongside the platform for a few steps, waving and crying.\n\nHer mother gently holds her shoulders.\n\nThe final shot shows the little girl standing still as the train disappears into the mist.\n\nCAMERA / VISUAL STYLE\n\nUltra-realistic cinematic live-action photography.\n\nNatural handheld camera movements.\nEmotional close-ups of facial expressions.\nRealistic skin texture and imperfections.\nPhysically accurate tears and subtle trembling lips.\nNatural winter lighting.\nShallow depth of field.\nAuthentic railway station atmosphere.\nSmooth cinematic tracking shots.\n24fps, 1080p.\n\nAUDIO\n\nAuthentic railway station ambience.\nSoft train engine sounds.\nDistant station announcements.\nFootsteps and suitcase wheels.\nNatural breathing and quiet sobbing.\nRealistic dialogue with emotional pauses.\n\nNo background music.\nNo narration.\n\nEMOTIONAL DIRECTION\n\nBuild the emotion gradually:\n\nWarmth → Affection → Separation → Fear → Tears → Heartbreak → Final goodbye.\n\nMake the audience feel the separation without relying on dramatic music or exaggerated performances.\n\nCONTINUITY / REALISM\n\nPreserve exact character identity throughout.\nMaintain consistent clothing and hairstyles.\nRealistic interaction between father and daughter.\nNatural body movements and physical contact.\nConsistent tears and facial expressions.\nNo sudden scene transitions.\nNo duplicated characters.\nNo unnatural animation.",
+  "sourceName": "@AIwithSynthia",
+  "sourceUrl": "https://x.com/AIwithSynthia/status/2126002009656766654",
+  "promptSourceUrl": "https://x.com/AIwithSynthia/status/2126002009656766654",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-daughter-s-last-goodbye/video-520027769747f983.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-daughter-s-last-goodbye/poster-c5b2604712ef0980.jpg"
+}

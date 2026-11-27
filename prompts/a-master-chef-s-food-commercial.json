@@ -1,0 +1,35 @@
+{
+  "publicId": "010317004",
+  "slug": "a-master-chef-s-food-commercial",
+  "title": {
+    "en": "A master chef's food commercial",
+    "zh": "主厨的美食广告",
+    "ja": "シェフが魅せる料理CM"
+  },
+  "description": {
+    "en": "Advertising by @ChillaiKalan__ · 15.2s · 16:9",
+    "zh": "@ChillaiKalan__ 的广告作品 · 15.2 秒 · 16:9",
+    "ja": "@ChillaiKalan__ の広告作品 · 15.2秒 · 16:9"
+  },
+  "category": "advertising",
+  "categoryLabel": {
+    "en": "Advertising",
+    "zh": "广告",
+    "ja": "広告"
+  },
+  "mode": "",
+  "duration": "15.2s",
+  "aspectRatio": "16:9",
+  "prompt": "Create a 15-second premium cinematic food commercial featuring an experienced Japanese master chef preparing an extraordinary fine-dining dish. The chef wears a perfectly clean white uniform and a dark apron.\nSHOT 01 | 0–3s: Extreme macro shot of a razor-sharp Japanese knife slicing a fresh red tomato. Juice droplets hang in the air.\nSHOT 02 | 3–6s: Rapid close-ups of vegetables being chopped, flames rising from a pan and ingredients falling in slow motion.\nSHOT 03 | 6–9s: The chef tosses ingredients into a pan. A beautiful flame briefly illuminates his focused face.\nSHOT 04 | 9–12s: Delicate sauce is poured onto a handmade ceramic plate. Every ingredient is positioned with surgical precision.\nSHOT 05 | 12–15s: The completed dish rotates slowly under dramatic restaurant lighting. Steam rises as the camera pushes into the final presentation.\nBGM: Sophisticated jazz mixed with rhythmic kitchen sounds, knife impacts, sizzling butter and subtle orchestral accents.",
+  "sourceName": "@ChillaiKalan__",
+  "sourceUrl": "https://x.com/ChillaiKalan__/status/2125853960187888050",
+  "promptSourceUrl": "https://x.com/ChillaiKalan__/status/2125853960187888050",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-master-chef-s-food-commercial/video-12c6eb84317306a8.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-master-chef-s-food-commercial/poster-774c7715594750aa.jpg"
+}

@@ -1,0 +1,35 @@
+{
+  "publicId": "010313004",
+  "slug": "the-thirteenth-floor-chooses-you",
+  "title": {
+    "en": "The thirteenth floor chooses you",
+    "zh": "被十三楼选中",
+    "ja": "十三階に選ばれる"
+  },
+  "description": {
+    "en": "Horror by @Hope_Ai01 · 30.2s · 16:9",
+    "zh": "@Hope_Ai01 的惊悚作品 · 30.2 秒 · 16:9",
+    "ja": "@Hope_Ai01 のホラー作品 · 30.2秒 · 16:9"
+  },
+  "category": "horror",
+  "categoryLabel": {
+    "en": "Horror",
+    "zh": "惊悚",
+    "ja": "ホラー"
+  },
+  "mode": "",
+  "duration": "30.2s",
+  "aspectRatio": "16:9",
+  "prompt": "GENRE: Cinematic mystery thriller\nDURATION: Exactly 30 seconds, 16:9, photorealistic live-action film look\n\nSTYLE: Shot like a real feature film. Natural real-time motion at normal speed, NO slow motion, NO time-lapse. Handheld-steady cinematography, shallow depth of field, realistic skin texture, cold fluorescent lighting, subtle film grain. Moody teal and green color grade.\n\nCHARACTER (keep identical in every shot):\nEmma, 30-year-old woman, shoulder-length brown hair, beige trench coat, black work bag on her shoulder, tired but alert expression.\n\nSETTING: A modern 12-floor office building, late at night, empty and quiet.\n\nSHOT 1 (0-6s): Medium tracking shot. Emma walks quickly across the empty lobby, heels clicking on marble. She presses the elevator button, the doors open, she steps in and checks her phone. Natural walking speed.\n\nSHOT 2 (6-13s): Inside the elevator, close-up on the button panel: floors 1 to 12, and above them an extra glowing button labeled \"13\". Emma notices it, frowns, and says quietly: \"This building only has twelve floors.\" She presses \"Lobby\". The elevator starts moving UP instead, the floor display counting 10... 11... 12... 13.\n\nSHOT 3 (13-20s): The elevator dings and stops. Doors open slowly at normal speed to a dim corridor with flickering lights. Emma hesitates, then steps out. Camera follows from behind as she walks down the hallway. Her footsteps echo. The elevator doors close behind her.\n\nSHOT 4 (20-26s): The corridor opens into an office floor that is an exact copy of her own workplace: same desks, same posters, same coffee mug. On the last desk, her own desk, a phone starts ringing. Emma approaches, looks at the phone screen. Close-up of her face reflecting the glow of the screen.\n\nSHOT 5 (26-30s): Close-up on the phone screen: caller ID reads \"EMMA\". Emma whispers: \"That's... my number.\" Sudden cut to black. White text on screen: \"THE 13TH FLOOR\".\n\nAUDIO: Empty building ambience, fluorescent light hum, elevator ding, echoing footsteps, ringing phone, low tense cinematic score building slowly. English dialogue with natural voice, no music lyrics.\n\nAVOID: Slow motion, horror, ghosts, monsters, blood, cartoon look, slideshow effect, static images, face or outfit changes between shots.",
+  "sourceName": "@Hope_Ai01",
+  "sourceUrl": "https://x.com/Hope_Ai01/status/2125920173903184107",
+  "promptSourceUrl": "https://x.com/Hope_Ai01/status/2125920173903184107",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-thirteenth-floor-chooses-you/video-e806cd749d44ca8f.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-thirteenth-floor-chooses-you/poster-c5cc6ac10f91c634.jpg"
+}

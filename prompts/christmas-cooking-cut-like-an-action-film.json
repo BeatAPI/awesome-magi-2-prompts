@@ -1,0 +1,35 @@
+{
+  "publicId": "010305011",
+  "slug": "christmas-cooking-cut-like-an-action-film",
+  "title": {
+    "en": "Christmas cooking cut like an action film",
+    "zh": "用动作片节奏剪圣诞大餐",
+    "ja": "アクション映画のようなクリスマス料理"
+  },
+  "description": {
+    "en": "Short films by @airina_xyz · 20.3s · 16:9",
+    "zh": "@airina_xyz 的剧情短片作品 · 20.3 秒 · 16:9",
+    "ja": "@airina_xyz の短編映画作品 · 20.3秒 · 16:9"
+  },
+  "category": "short-films",
+  "categoryLabel": {
+    "en": "Short films",
+    "zh": "剧情短片",
+    "ja": "短編映画"
+  },
+  "mode": "",
+  "duration": "20.3s",
+  "aspectRatio": "16:9",
+  "prompt": "20-second cinematic cooking montage filmed with the intensity of an action movie. An extremely serious female chef with short dark hair, a white shirt and a crimson apron prepares an elaborate plant-based Christmas dinner in a rustic kitchen. Warm candle-colored lighting, dramatic contrast, intense close-ups and fast rhythmic editing.\n- 00:00–00:02: Extreme close-up of the chef dramatically tightening her apron.\n- 00:02–00:04: Overhead shot of a kitchen knife rapidly chopping colorful vegetables.\n- 00:04–00:06: Slow-motion macro of rosemary and coarse salt falling onto potatoes.\n- 00:06–00:08: Low-angle shot of vegetables tumbling inside a roasting pan.\n- 00:08–00:10: Close-up of the oven door opening as warm steam escapes.\n- 00:10–00:12: Macro shot of mushroom gravy swirling around a wooden spoon.\n- 00:12–00:14: Overhead shot of the chef slicing a golden vegetable Wellington, revealing its layered filling.\n- 00:14–00:16: Rapid slider shot along the beautifully arranged festive dishes.\n- 00:16–00:18: She triumphantly places the final dish before her hungry relatives.\n- 00:18–00:20: A guest raises a bottle and asks, \"Anyone want ketchup?\" The chef's expression turns to absolute horror.\nPhotorealistic culinary textures, accurate hand-object interactions, dramatic macro cinematography, consistent kitchen geography and sharp rhythmic transitions. SFX: chopping, sizzling, oven door, bubbling gravy, plate contact and synchronized dialogue. No music.",
+  "sourceName": "@airina_xyz",
+  "sourceUrl": "https://x.com/airina_xyz/status/2125983454135562254",
+  "promptSourceUrl": "https://x.com/airina_xyz/status/2125983454135562254",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-cooking-cut-like-an-action-film/video-586c9282e243643f.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-cooking-cut-like-an-action-film/poster-87d1cb0784db4406.jpg"
+}

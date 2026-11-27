@@ -1,0 +1,35 @@
+{
+  "publicId": "010307014",
+  "slug": "a-day-in-london",
+  "title": {
+    "en": "A day in London",
+    "zh": "伦敦的一天",
+    "ja": "ロンドンの一日"
+  },
+  "description": {
+    "en": "Comedy by @AIwithkhan · 30.3s · 16:9",
+    "zh": "@AIwithkhan 的喜剧作品 · 30.3 秒 · 16:9",
+    "ja": "@AIwithkhan のコメディ作品 · 30.3秒 · 16:9"
+  },
+  "category": "comedy",
+  "categoryLabel": {
+    "en": "Comedy",
+    "zh": "喜剧",
+    "ja": "コメディ"
+  },
+  "mode": "",
+  "duration": "30.3s",
+  "aspectRatio": "16:9",
+  "prompt": "Create one 30-second ultra-photorealistic live-action British comedy short in 16:9 landscape, 60 fps. a stylish young woman spending an ordinary rainy day exploring central London. She is enjoying her coffee, admiring the city and casually going about her day. However, everywhere she goes, a ridiculous chain of unexpected accidents unfolds around her. Sometimes she accidentally causes the chaos; sometimes she becomes its unfortunate victim.\n\nThe comedy should feel like a high-budget British comedy film, featuring perfectly timed visual gags, believable slapstick, realistic physics, natural human reactions and unexpected comedic payoffs.\n\nMake this short, cinematic and entertaining, with seven fast-paced London sequences, each lasting approximately 4 seconds. Maintain perfect character consistency throughout. Use seamless scene continuity within each location and hard cuts between locations. No dialogue, narration, subtitles or background music.",
+  "sourceName": "@AIwithkhan",
+  "sourceUrl": "https://x.com/AIwithkhan/status/2125945816229859418",
+  "promptSourceUrl": "https://x.com/AIwithkhan/status/2125945816229859418",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-day-in-london/video-b14ed67c58e1e6cd.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-day-in-london/poster-e3a48997fc4d88aa.jpg"
+}

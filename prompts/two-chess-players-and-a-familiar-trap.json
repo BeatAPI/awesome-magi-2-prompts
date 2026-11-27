@@ -1,0 +1,35 @@
+{
+  "publicId": "010309003",
+  "slug": "two-chess-players-and-a-familiar-trap",
+  "title": {
+    "en": "Two chess players and a familiar trap",
+    "zh": "公园棋桌上的老对手",
+    "ja": "公園のチェス仲間"
+  },
+  "description": {
+    "en": "Dialogue by @HelmyPad · 10.1s · 9:16",
+    "zh": "@HelmyPad 的对白作品 · 10.1 秒 · 9:16",
+    "ja": "@HelmyPad の会話劇作品 · 10.1秒 · 9:16"
+  },
+  "category": "dialogue",
+  "categoryLabel": {
+    "en": "Dialogue",
+    "zh": "对白",
+    "ja": "会話劇"
+  },
+  "mode": "",
+  "duration": "10.1s",
+  "aspectRatio": "9:16",
+  "prompt": "Two elderly friends play chess on a stone table in a sunny park. One moves a knight with a confident tap. The other looks up and says, \"You always do that.\" The first smiles and replies, \"And you always fall for it.\" Leaves move in the background. Natural afternoon light, 50mm. Audio: the piece tapping wood, birds, distant kids playing, the two lines of dialogue.",
+  "sourceName": "@HelmyPad",
+  "sourceUrl": "https://x.com/HelmyPad/status/2125722448368951719",
+  "promptSourceUrl": "https://x.com/HelmyPad/status/2125792389109551344",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/two-chess-players-and-a-familiar-trap/video-6f39b6d6e176c36a.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/two-chess-players-and-a-familiar-trap/poster-faf1ee659d4a2278.jpg"
+}

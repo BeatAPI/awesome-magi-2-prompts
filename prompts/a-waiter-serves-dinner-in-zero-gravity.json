@@ -1,0 +1,35 @@
+{
+  "publicId": "010307002",
+  "slug": "a-waiter-serves-dinner-in-zero-gravity",
+  "title": {
+    "en": "A waiter serves dinner in zero gravity",
+    "zh": "失重餐厅里的服务员",
+    "ja": "無重力レストランの給仕"
+  },
+  "description": {
+    "en": "Comedy by @airina_xyz · 30.2s · 16:9",
+    "zh": "@airina_xyz 的喜剧作品 · 30.2 秒 · 16:9",
+    "ja": "@airina_xyz のコメディ作品 · 30.2秒 · 16:9"
+  },
+  "category": "comedy",
+  "categoryLabel": {
+    "en": "Comedy",
+    "zh": "喜剧",
+    "ja": "コメディ"
+  },
+  "mode": "",
+  "duration": "30.2s",
+  "aspectRatio": "16:9",
+  "prompt": "Photorealistic surreal comedy set inside an elegant Art Deco restaurant, emerald-green walls, golden lamps, immaculate white tablecloths. The protagonist is a distinguished middle-aged waiter with a thin mustache, black waistcoat and white gloves. He remains impeccably professional throughout the increasingly absurd situation.\n00:00–00:04: Extreme close-up of red wine rising out of an upright wineglass in a perfectly spherical blob. The waiter watches, visibly confused.\n00:04–00:09: Wide-angle dolly shot revealing plates, cutlery, napkins and food slowly floating above the restaurant tables.\n00:09–00:14: Medium tracking shot. The waiter calmly walks between the tables, catching a floating plate with one hand.\n00:14–00:19: Over-the-shoulder shot as he uses a fork to guide a floating cherry tomato toward a customer's mouth.\n00:19–00:25: Side-view medium shot. A seated customer catches the tomato, nods approvingly and continues eating.\n00:25–00:30: Close-up of the waiter looking directly at the camera, adjusting his bow tie and saying, completely deadpan, \"We do apologize for the gravity.\"\nMaintain consistent characters, restaurant layout, costumes and object identities. Elegant cinematic lighting, believable zero-gravity movement, expressive reaction shots. SFX: porcelain clinking, subtle restaurant ambience, fabric movement and synchronized dialogue. No music.",
+  "sourceName": "@airina_xyz",
+  "sourceUrl": "https://x.com/airina_xyz/status/2125723008610492900",
+  "promptSourceUrl": "https://x.com/airina_xyz/status/2125723008610492900",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-waiter-serves-dinner-in-zero-gravity/video-66876884752564ae.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-waiter-serves-dinner-in-zero-gravity/poster-473b2556eec80e3f.jpg"
+}

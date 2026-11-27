@@ -1,0 +1,35 @@
+{
+  "publicId": "010302001",
+  "slug": "skateboarding-through-new-york-with-a-cat",
+  "title": {
+    "en": "Skateboarding through New York with a cat",
+    "zh": "带着猫滑过纽约",
+    "ja": "猫と滑るニューヨーク"
+  },
+  "description": {
+    "en": "Anime by @AIwithSynthia · 30.3s · 16:9",
+    "zh": "@AIwithSynthia 的日式动画作品 · 30.3 秒 · 16:9",
+    "ja": "@AIwithSynthia のアニメ作品 · 30.3秒 · 16:9"
+  },
+  "category": "anime",
+  "categoryLabel": {
+    "en": "Anime",
+    "zh": "日式动画",
+    "ja": "アニメ"
+  },
+  "mode": "",
+  "duration": "30.3s",
+  "aspectRatio": "16:9",
+  "prompt": "Create a cinematic semi-realistic anime sequence using my uploaded girl reference as the exact character identity source; preserve her face, hairstyle, skin tone and body proportions throughout every shot.\n\nShe wears a sporty red-and-white skirt with integrated shorts, a fitted white top with red detailing, dark blue Nike sneakers, a beige \"Cool\" cap, dark blue backpack, black digital watch and headphones around her neck.\n\nInclude the same cute small ginger-and-white fluffy cat with amber eyes, maintaining realistic house-cat proportions at the girl's shin/lower-calf height. Keep both characters visually consistent throughout the sequence.\n\nSet the entire story across a vibrant, bustling New York City, featuring Times Square, Broadway, Manhattan skyscrapers, Brooklyn Bridge, yellow NYC taxis, subway entrances, brick buildings, street vendors, traffic lights, graffiti-covered walls and crowded sidewalks.\n\nThe girl aggressively skateboards through the streets of Manhattan at extreme speed while the cat races alongside her, naturally weaving between pedestrians, taxis and street obstacles without falling behind.\n\nUse dynamic low ground-level chase-cam cinematography, fast tracking shots, aggressive whip-pans, punchy hard cuts, wheel-level close-ups and subtle handheld micro-shake.\n\nShe races through Times Square, dodging yellow taxis and crossing pedestrians. As she passes a busy street coffee cart, she reaches out and grabs a takeaway coffee without slowing down. She takes a quick sip while maintaining perfect balance on her skateboard, then casually flicks the empty cup into a nearby trash bin as she speeds away.\n\nThe cat follows closely, jumping over a small street obstacle and landing smoothly beside her.\n\nShe suddenly spots a graffiti-covered wall near a narrow alley. Without hesitation, she accelerates, rides up the wall and performs an explosive skateboard wall jump. The cat leaps beside her in perfect synchronization. Both land together and immediately continue at full speed.\n\nCut seamlessly to Brooklyn Bridge. The girl races along the pedestrian-side pathway, weaving past cyclists and tourists, with the Manhattan skyline and East River visible in the background. Use dramatic sweeping camera movements and dynamic aerial tracking shots.\n\nShe launches her skateboard over a series of street obstacles, performs a stylish mid-air kickflip, lands smoothly and continues toward the waterfront.\n\nTransition into an industrial Brooklyn area featuring elevated subway tracks, steel bridges, warehouses, construction zones, rooftop structures and graffiti-covered tunnels.\n\nShe ollies onto a low industrial rail, grinds across it, crouches beneath a steel bridge and races alongside a passing subway train. The cat keeps pace beside her, jumping over obstacles with impressive agility.\n\nAs the subway train pulls away, she accelerates toward an elevated steel platform and launches into an enormous synchronized jump with the cat.\n\nFinal shot: Both characters leap from the elevated structure into a street-level parking area, performing a spectacular synchronized mid-air trick before landing smoothly. The girl continues riding forward while the cat runs beside her. End with a dramatic low-angle tracking shot revealing the New York skyline in the distance.\n\nMaintain premium anime-game splash-art quality, clean linework, painterly cel-shading, crisp character rendering, expressive animation, cinematic New York lighting, dynamic anime speed lines and fluid movement.\n\nAudio: Natural New York street ambience, skateboard wheels rolling, trucks grinding against rails, passing taxis, subway rumbling, city crowds and wind rushing during jumps. No background music.",
+  "sourceName": "@AIwithSynthia",
+  "sourceUrl": "https://x.com/AIwithSynthia/status/2125650088341246435",
+  "promptSourceUrl": "https://x.com/AIwithSynthia/status/2125650088341246435",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/skateboarding-through-new-york-with-a-cat/video-63ddcdaf092f6e62.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/skateboarding-through-new-york-with-a-cat/poster-77163f1dbe5bac6b.jpg"
+}

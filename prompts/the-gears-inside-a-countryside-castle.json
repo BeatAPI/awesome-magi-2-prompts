@@ -1,0 +1,35 @@
+{
+  "publicId": "010311007",
+  "slug": "the-gears-inside-a-countryside-castle",
+  "title": {
+    "en": "The gears inside a countryside castle",
+    "zh": "乡间城堡里的齿轮",
+    "ja": "田園の城で回る歯車"
+  },
+  "description": {
+    "en": "Fantasy by @deebeeeff · 15.2s · 16:9",
+    "zh": "@deebeeeff 的奇幻作品 · 15.2 秒 · 16:9",
+    "ja": "@deebeeeff のファンタジー作品 · 15.2秒 · 16:9"
+  },
+  "category": "fantasy",
+  "categoryLabel": {
+    "en": "Fantasy",
+    "zh": "奇幻",
+    "ja": "ファンタジー"
+  },
+  "mode": "",
+  "duration": "15.2s",
+  "aspectRatio": "16:9",
+  "prompt": "Use image 1 (the storyboard) for framing and shot order, reading left to right, top to bottom. Use image 2 (the castle) for the architecture, countryside, and photorealistic look. The castle stands alone above farmland and woodland.\n0:00–0:02.5\nWide from the country lane. Ease toward the castle as thin steam drifts from its chimneys. Wind and a low mechanical hum.\n0:02.5–0:04\nTight on the tower gears. They jerk to a stop with a metallic clank. The hum cuts out.\n0:04–0:05.5\nInside the tower, the engineer turns sharply toward the stalled gears. Her braid swings over her shoulder.\n0:05.5–0:07.5\nClose on her gloved hand pulling the brass lever down. It locks with a click. Hold for half a second.\n0:07.5–0:09.5\nReturn to the same gear close-up. The gears twitch, catch, and turn steadily as the hum returns.\n0:09.5–0:11\nLook up at the twin chimneys. Two white plumes burst upward and bend in the wind.\n0:11–0:12.5\nIn profile at the arched window, the engineer exhales and smiles, her hand still on the lever.\n0:12.5–0:15\nReturn to the opening view. Sunlight breaks across the castle as steam drifts above the pastures. Hold through the end.\nUse natural sound throughout. No dialogue or on-screen text.",
+  "sourceName": "@deebeeeff",
+  "sourceUrl": "https://x.com/deebeeeff/status/2125766975502848337",
+  "promptSourceUrl": "https://x.com/deebeeeff/status/2125766975502848337",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-gears-inside-a-countryside-castle/video-cd6c7f5455cec241.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-gears-inside-a-countryside-castle/poster-10431d91c77cec48.jpg"
+}

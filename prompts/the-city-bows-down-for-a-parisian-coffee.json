@@ -1,0 +1,35 @@
+{
+  "publicId": "010322002",
+  "slug": "the-city-bows-down-for-a-parisian-coffee",
+  "title": {
+    "en": "The city bows down for a Parisian coffee",
+    "zh": "巴黎街头的咖啡时刻",
+    "ja": "パリの街角のコーヒータイム"
+  },
+  "description": {
+    "en": "Fashion by @Ciri_ai · 22.6s · 16:9",
+    "zh": "@Ciri_ai 的时尚作品 · 22.6 秒 · 16:9",
+    "ja": "@Ciri_ai のファッション作品 · 22.6秒 · 16:9"
+  },
+  "category": "fashion",
+  "categoryLabel": {
+    "en": "Fashion",
+    "zh": "时尚",
+    "ja": "ファッション"
+  },
+  "mode": "",
+  "duration": "22.6s",
+  "aspectRatio": "16:9",
+  "prompt": "THE GENTLEWOMAN 02 — THE ART OF NOT CARING. CLIP 2: THE CITY BOWS DOWN. Create the second 15-second cinematic deadpan physical-comedy sequence in the same rainy Paris morning, visually continuous with clip 1. Use the character-sheet image as the strict identity, face, hair, wardrobe and prop reference; same woman, same charcoal-black long coat, dark outfit and boots. Coffee cup stays in her LEFT hand; CLOSED matte-black umbrella stays in her RIGHT hand at all times and never opens. In five elegant, fast, readable vignettes: 1) she rescues a street artist's easel from tipping by nudging its support back into place with the closed umbrella; 2) a paper bag of birdseed slips, scattering pigeons; she calmly rights the bag and guides it back to the owner; 3) a waiter struggles with a wobbling silver serving tray; she catches and steadies the edge using the umbrella handle without taking the tray; 4) at a grand Paris hotel entrance, a suitcase wheel is stuck in a cobblestone gap; she uses the umbrella tip to free it with one precise movement; 5) close-up as she continues walking, finally allowing the faintest satisfied smile, then returns to her perfectly neutral expression. Finish with a doorman giving her a small respectful nod as she passes. Understated visual comedy, believable physics, soft overcast light, wet reflective Paris streets, refined European fashion-film cinematography, smooth tracking and clean cuts. No dialogue, no captions, no text, no hand switching, no umbrella opening, no extra props in her hands.",
+  "sourceName": "@Ciri_ai",
+  "sourceUrl": "https://x.com/Ciri_ai/status/2125795679201304780",
+  "promptSourceUrl": "https://x.com/Ciri_ai/status/2125795679201304780",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-city-bows-down-for-a-parisian-coffee/video-5fa6196093b8a705.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-city-bows-down-for-a-parisian-coffee/poster-c272a60add936e6a.jpg"
+}

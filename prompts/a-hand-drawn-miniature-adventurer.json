@@ -1,0 +1,35 @@
+{
+  "publicId": "010302008",
+  "slug": "a-hand-drawn-miniature-adventurer",
+  "title": {
+    "en": "A hand-drawn miniature adventurer",
+    "zh": "手绘迷你冒险家",
+    "ja": "手描きの小さな冒険家"
+  },
+  "description": {
+    "en": "Anime by @john_my07 · 30.3s · 16:9",
+    "zh": "@john_my07 的日式动画作品 · 30.3 秒 · 16:9",
+    "ja": "@john_my07 のアニメ作品 · 30.3秒 · 16:9"
+  },
+  "category": "anime",
+  "categoryLabel": {
+    "en": "Anime",
+    "zh": "日式动画",
+    "ja": "アニメ"
+  },
+  "mode": "",
+  "duration": "30.3s",
+  "aspectRatio": "16:9",
+  "prompt": "High-quality 2D animated adventure film, expressive hand-drawn characters, beautifully illustrated environments, rich colors, detailed backgrounds, fluid character animation, cinematic lighting, layered parallax, dynamic camera movements, polished animation with a premium feature-film aesthetic. Playful, energetic and full of visual surprises. 16:9 widescreen, 4K.\n\nCHARACTER CONSISTENCY\n\nOne athletic young miniature woman, approximately 1:5 scale, with consistent facial features, hairstyle, outfit, sneakers, backpack and body proportions throughout the entire sequence. She must remain visibly tiny compared to the enormous sports equipment.\n\nSTORY – THE MINIATURE SPORTS CHALLENGE\n\nCreate a 30-second fast-paced animated adventure inside a gigantic sports equipment store.\n\nThe adventure begins when the miniature woman runs across a massive football display. She jumps onto a basketball rolling off a shelf and rides it like a moving platform, balancing with her arms stretched out. The ball suddenly bounces, launching her onto a towering pile of colorful volleyballs.\n\nShe spots an enormous cricket bat leaning against a display. Using its handle as a climbing rope, she reaches the top, slides down its curved body and lands inside a basket of oversized tennis balls. One ball suddenly launches from a nearby tennis machine, sending her flying onto a giant racket.\n\nNext, she discovers a row of enormous running shoes. She jumps between their laces, climbs over a sneaker tongue and slides down the side of a shoe. A giant football rolls toward her, forcing her to dive through the opening of a nearby sports bag.\n\nEmerging from the other side, she encounters a gigantic gym section. She climbs a vertical rack of dumbbells, swings from a resistance band and leaps onto a giant boxing glove. The glove compresses under her weight and springs her into the air.\n\nShe lands on a skateboard moving across the shop floor. Racing along its surface, she dodges oversized water bottles before grabbing a dangling basketball net. She swings through the air and lands on the edge of a giant basketball hoop.\n\nFINAL SEQUENCE\n\nShe makes one final daring jump onto a towering display of colorful sports balls. After climbing to the very top, she stands triumphantly with her hands on her hips.\n\nThe camera gradually pulls back, revealing the enormous sports store, towering equipment displays, bright aisles and ordinary-sized shoppers moving around in the background. Her tiny size becomes the final visual surprise.\n\nENDING TITLE\n\n\"BIG DREAMS. LITTLE ADVENTURER.\"\n\nFollowed by:\n\n\"EVERY GAME IS A GIANT ADVENTURE.\"\n\nCAMERA & ANIMATION\n\nDynamic 2D tracking shots, dramatic perspective shifts, expressive poses, exaggerated but believable cartoon physics, smooth squash-and-stretch, layered background movement, cinematic transitions, energetic close-ups, wide establishing shots and strong foreground parallax. Maintain consistent character design and scale in every shot.\n\nSOUND DESIGN\n\nEnergetic adventure music, bouncing balls, squeaking sneakers, skateboard wheels, fabric movement, springy impacts, equipment clattering, rushing air and playful environmental sound effects.\n\nNEGATIVE PROMPT\n\nNo 3D rendering, photorealism, live-action, CGI, anime styling, character duplication, inconsistent character design, outfit changes, distorted anatomy, random scene changes, floating objects, inconsistent miniature scale, static compositions, narration or subtitles.",
+  "sourceName": "@john_my07",
+  "sourceUrl": "https://x.com/john_my07/status/2125940546598293935",
+  "promptSourceUrl": "https://x.com/john_my07/status/2125940546598293935",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-hand-drawn-miniature-adventurer/video-8aed92c414134ac6.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-hand-drawn-miniature-adventurer/poster-bc298cafaa8013a1.jpg"
+}

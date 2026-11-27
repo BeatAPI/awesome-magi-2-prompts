@@ -1,0 +1,35 @@
+{
+  "publicId": "010304004",
+  "slug": "a-mountain-chase-down-a-scree-chute",
+  "title": {
+    "en": "A mountain chase down a scree chute",
+    "zh": "俯冲碎石山坡的追逐镜头",
+    "ja": "岩屑の斜面を下る追走"
+  },
+  "description": {
+    "en": "Action by @abulu8 · 15.3s · 16:9",
+    "zh": "@abulu8 的动作作品 · 15.3 秒 · 16:9",
+    "ja": "@abulu8 のアクション作品 · 15.3秒 · 16:9"
+  },
+  "category": "action",
+  "categoryLabel": {
+    "en": "Action",
+    "zh": "动作",
+    "ja": "アクション"
+  },
+  "mode": "",
+  "duration": "15.3s",
+  "aspectRatio": "16:9",
+  "prompt": "One CONTINUOUS FPV drone shot, no cuts, one unbroken take, EXTREME real-time speed. Never reverses. NO slow motion except one half-second beat at the reveal, then an instant snap back to full speed. Photoreal point-blank framing. DOWNHILL LOCK: the whole chase runs DOWN the mountainside, top to bottom — NOTHING rises into the sky, ever. The camera flies LOW, inches off rock and scree, and its every altitude change is a DROP, ledge after ledge down to the gully. NO ESCAPE, no fade to black.\n\nREFERENCES: terrain and route = @Image1 (cliff ledges, scree chute, snow gully). Snow leopard = @Image4, blue sheep = @Image2, ibex = @Image3 — animals' look only, no grey backdrops, no labels.\n\nCINEMATIC CAPTURE: real FPV drone footage — ultra-wide 14mm lens, barrel distortion, 180-degree shutter, heavy motion blur on fast pans, fine grain, lens flares, grit and snow hitting the lens. Golden-hour light under a bruised storm sky, one low gold shaft raking the cliffs. Grade: slate, ochre and snow-white, documentary contrast — BBC nature documentary from a racing drone, NOT a game engine.\n\nThe shot opens ALREADY at full speed on the golden cliff ledges, skimming rock inches behind the snow leopard as it tears along a narrow ledge, ringed tail swinging for balance. Ahead — seen ONLY from behind and flank, NEVER its face — the blue sheep bolts along the ledge and DROPS off its edge to the ledge below; the leopard drops after it and the camera DIVES with them, ledge after ledge, choughs scattering around the lens. The sheep hits the top of the scree chute and plunges straight down it; the leopard follows, and the camera tips into a VERTICAL DIVE down the chute behind them, loose stones breaking free and pouring down alongside in a growing rockslide. On the grassy slope beside the chute an ibex herd — a few big curved-horn males, females and young, close to the lens — bolts sideways away from the falling rocks, the camera swerving past their flanks and back onto the leopard's tail. The chute pours out into the snow gully. THE ENTIRE CLIMAX HAPPENS HERE, IN THE SNOW AND STREAM. THE REVEAL: half-second slow motion — the snow leopard at full stretch in its final lunge, low and flat over the snow, huge furry paws out, seen from behind — then an INSTANT SNAP back to full speed. The paws hook the sheep's flank at an angle; both crash sideways into the snow and the stream, powder and water erupting, the camera driving THROUGH the burst, orbiting tight and low as they thrash. The jaws lock at the throat; the leopard pins the sheep, the camera circling recklessly close. It plants its feet over the body, flanks heaving, breath steaming, and lets rip a RASPING SNOW LEOPARD YOWL — a harsh wail breaking into a snarl and hiss, teeth bared, NOT a lion's roar. The rockslide's tail spills into the gully around them, a bearded vulture drops past the camera, the ibex herd scrambles across the far slope, the camera arcing around the snarling leopard as the runtime runs out mid-chaos.\n\nSound: howling wind pitching with every drop, clattering scree, a rumbling rockslide, a driving score — dropping to one breath of near-silence at the slow-motion reveal, then a MASSIVE concussive snow-and-water impact, then sustained escalating chaos: thrashing snow and water, ragged panting, snarls, the rasping yowl, ibex hooves, vulture wings, the score building to the final frame.\n\nGlobal style lock: photoreal cinematic FPV; the chase only goes DOWN, nothing rises into the sky; the climax escalates rather than resolves, no directed ending; the blue sheep NEVER turns to face the predator or camera while running; EVERY background animal REACTS and keeps moving as the chase passes; the gully persists through the climax; no lion roar, no distortion, no subtitles, no watermarks. 16:9.",
+  "sourceName": "@abulu8",
+  "sourceUrl": "https://x.com/abulu8/status/2125719013473014266",
+  "promptSourceUrl": "https://x.com/abulu8/status/2125719013473014266",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-mountain-chase-down-a-scree-chute/video-caa19c7e6d5d1b8a.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-mountain-chase-down-a-scree-chute/poster-f85af075a86fa931.jpg"
+}

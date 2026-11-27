@@ -1,0 +1,35 @@
+{
+  "publicId": "010322001",
+  "slug": "one-hit-fashion-lookbook",
+  "title": {
+    "en": "One Hit fashion lookbook",
+    "zh": "One Hit 节拍换装",
+    "ja": "ビートで着替えるルックブック"
+  },
+  "description": {
+    "en": "Fashion by @joshesye · 14.8s · 16:9",
+    "zh": "@joshesye 的时尚作品 · 14.8 秒 · 16:9",
+    "ja": "@joshesye のファッション作品 · 14.8秒 · 16:9"
+  },
+  "category": "fashion",
+  "categoryLabel": {
+    "en": "Fashion",
+    "zh": "时尚",
+    "ja": "ファッション"
+  },
+  "mode": "",
+  "duration": "14.8s",
+  "aspectRatio": "16:9",
+  "prompt": "Create a 15-second 16:9 fashion lookbook MV combining rapid outfit changes, magazine editorial graphics, and beat-synced transitions.\nThe video is not narrative-driven. Core structure:\nLocked camera → Typography reveal → Close-up → Rapid Look switches → Hero Ending\nKeep the same female character centered in frame throughout the video. Preserve facial identity, body proportions, skin tone, and overall appearance across every outfit.\n0.0–1.5s\nPure white studio, girl standing naturally in the center.\nCamera locked.\nHuge black typography “ONE HIT” rapidly expands behind her.\nMagazine elements appear on the beat:\nbarcode, scan lines, crosshair, numbers, thin borders, grid graphics.\nThe clean studio instantly becomes a bold fashion magazine poster.\n1.5–3.0s\nFast camera push-in to a close-up.\nThe girl gently turns toward camera, hair moving naturally, direct eye contact, calm and confident expression.\nBlack-and-white editorial background with subtle film grain.\n3.0–4.5s\nLook 01.\nInstant outfit change on the beat.\nCharacter stays centered and makes a natural fashion pose.\nBackground switches to a completely new magazine layout with oversized headline, barcode and numbering.\n4.5–6.0s\nLook 02.\nNew outfit.\nMedium shot. Girl takes one confident step forward.\nBackground typography rapidly changes.\nBlack and white remain dominant with stronger red accents.\n6.0–7.5s\nLook 03.\nNew outfit.\nGirl makes a gentle half-turn, hair swinging naturally.\nBackground changes to red-and-white editorial graphics with huge English typography, numbers, coordinates, scan lines and borders.\n7.5–9.0s\nLook 04.\nSporty fashion outfit.\nGirl leans slightly forward with a relaxed confident smile.\nSubtle low-angle camera.\nLarge red magazine typography slides into frame on the beat.\n9.0–10.5s\nLook 05.\nNew outfit.\nGirl moves into a stylish crouching pose.\nQuick camera push-in.\nBackground layout completely rearranges, creating a new visual impact.\n10.5–12.0s\nLook 06.\nGirl stands again.\nCamera pulls back to medium shot.\nBold yellow fashion uniform with long blue hair styling.\nBackground returns to black-and-white editorial design with large headline and barcode elements.\n12.0–13.5s\nLook 07.\nSharp tailored suit.\nGirl walks confidently toward camera.\nBackground switches to red-and-black magazine design.\nNew headline, number codes, scan lines and graphic grids appear rapidly.\nPacing becomes faster.\n13.5–15.0s\nFinal Hero Shot.\nGirl wears a minimal black fashion look.\nArms crossed, standing confidently in the center.\nCamera settles into a clean medium shot.\nBackground gradually simplifies, leaving only a few premium magazine graphics.\nFinal logo or visual mark appears naturally.\nFreeze on the final beat.\nOverall Style\nPremium Korean fashion lookbook, editorial fashion photography, Y2K magazine design, high-end commercial photography.\nBlack and white base with red accents.\nOversized English typography, barcode, scan lines, crosshair, coordinates, numbering, grids, thin borders, subtle film grain.\nSwitch to a new outfit or visual layout every 1–1.5 seconds, synchronized closely with the music beat.\nKeep the camera relatively controlled. Use quick push-ins, subtle pull-backs, pose changes, graphic transitions, and layout swaps.\nCharacter must always remain near the center of frame.\nMaintain realistic hair movement, fabric physics, natural poses, clean studio lighting, and high-contrast premium photography.\nAvoid\nNo face drift, character replacement, body morphing, extra limbs, distorted hands, unstable proportions, messy typography, chaotic camera movement, random backgrounds, cartoon style, low-quality CGI, watermark, or unwanted subtitles.\nFinal result should feel like a high-end Korean fashion campaign mixed with a Y2K magazine cover and beat-synced music video.",
+  "sourceName": "@joshesye",
+  "sourceUrl": "https://x.com/joshesye/status/2125557298135245012",
+  "promptSourceUrl": "https://x.com/joshesye/status/2125557476208570465",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/one-hit-fashion-lookbook/video-f1e0c9438d44949a.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/one-hit-fashion-lookbook/poster-c81b7ef5193ca285.jpg"
+}

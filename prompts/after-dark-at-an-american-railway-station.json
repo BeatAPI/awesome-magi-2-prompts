@@ -1,0 +1,35 @@
+{
+  "publicId": "010313002",
+  "slug": "after-dark-at-an-american-railway-station",
+  "title": {
+    "en": "After dark at an American railway station",
+    "zh": "美国火车站的惊魂一夜",
+    "ja": "米国の駅に訪れる恐怖の夜"
+  },
+  "description": {
+    "en": "Horror by @john_my07 · 30.3s · 16:9",
+    "zh": "@john_my07 的惊悚作品 · 30.3 秒 · 16:9",
+    "ja": "@john_my07 のホラー作品 · 30.3秒 · 16:9"
+  },
+  "category": "horror",
+  "categoryLabel": {
+    "en": "Horror",
+    "zh": "惊悚",
+    "ja": "ホラー"
+  },
+  "mode": "",
+  "duration": "30.3s",
+  "aspectRatio": "16:9",
+  "prompt": "A young American woman wearing a black leather jacket, a denim skirt, and black boots waits alone on a nearly empty New York City subway platform late at night. The station has a gritty American urban atmosphere, with old tiled walls, metal benches, flickering fluorescent lights, and a few American commuters scattered across the platform.\n\nSuddenly, her eyes turn completely milky white, dark veins spread across her face, and she begins laughing uncontrollably. Her expression becomes increasingly disturbing. As a subway train approaches, she suddenly drops to all fours and crawls unnaturally toward terrified American passengers. People scream and desperately run away. One male commuter escapes into a narrow maintenance corridor, but she suddenly appears directly behind him, moving unnaturally while dragging her fingers along the walls. He turns around in terror as the station lights begin flickering violently. The lights completely go out as the last train pulls away. In the darkness, her two pale white eyes slowly appear inside the train's final rear window, staring directly into the camera.\n\nSTYLE: Photorealistic American zombie horror, authentic New York City subway environment, cinematic 4K, realistic American-looking characters and passengers, handheld documentary-style camera, natural human movements, terrifying facial expressions, creepy uncontrollable laughter, flickering fluorescent lights, atmospheric shadows, realistic film grain, intense suspense and immersive horror sound design.\n\nNEGATIVE: Cartoon, anime, obvious CGI, excessive gore, unrealistic movements, inconsistent character appearances, changing outfits, distorted faces, subtitles, text, logos, or watermark. No background music, no narration.",
+  "sourceName": "@john_my07",
+  "sourceUrl": "https://x.com/john_my07/status/2125795305920880995",
+  "promptSourceUrl": "https://x.com/john_my07/status/2125795305920880995",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/after-dark-at-an-american-railway-station/video-b536d215adef78af.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/after-dark-at-an-american-railway-station/poster-ff96419883a53e95.jpg"
+}

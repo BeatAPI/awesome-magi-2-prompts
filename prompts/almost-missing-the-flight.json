@@ -1,0 +1,35 @@
+{
+  "publicId": "010301013",
+  "slug": "almost-missing-the-flight",
+  "title": {
+    "en": "Almost missing the flight",
+    "zh": "差点错过的航班",
+    "ja": "飛行機に乗り遅れそうな日"
+  },
+  "description": {
+    "en": "Animation by @mehvishs25 · 30.3s · 16:9",
+    "zh": "@mehvishs25 的动画作品 · 30.3 秒 · 16:9",
+    "ja": "@mehvishs25 のアニメーション作品 · 30.3秒 · 16:9"
+  },
+  "category": "animation",
+  "categoryLabel": {
+    "en": "Animation",
+    "zh": "动画",
+    "ja": "アニメーション"
+  },
+  "mode": "",
+  "duration": "30.3s",
+  "aspectRatio": "16:9",
+  "prompt": "Create a fast-paced, cinematic 30-second animated travel adventure following a young woman who nearly misses her flight.\n\nSTORY FLOW: She wakes up late to a blaring alarm, scrambles out of bed, gets ready in a hurry, brushes her teeth, fixes her hair, and grabs a quick coffee. After changing into a casual crop top and shorts, she packs her handbag, grabs her passport, and rushes out with her rolling suitcase.\n\nA taxi speeds through rainy city streets as she watches the clock anxiously. At the airport, she races through the terminal, checks the departure screens, completes check-in and security, and sprints toward her boarding gate. Just as boarding is about to close, she makes it onto the plane.\n\nInside, she finally relaxes by the window, watching the glowing city disappear beneath the clouds. The final sequence shows her arriving at a hotel late at night, dragging her suitcase into the room, collapsing onto the bed, and giving the camera a sleepy, relieved smile before falling asleep.\n\nVISUAL DIRECTION: Premium 3D animated feature-film quality, expressive facial animation, detailed environments, cinematic lighting, lively character movements, dramatic camera angles, quick tracking shots, overhead compositions, whip pans, dynamic close-ups, and creative match cuts. Build tension during the airport rush and transition into slower, peaceful shots during the flight and hotel arrival.\n\nEDITING: 30 distinct shots with rhythmic, beat-matched transitions at 145 BPM. Maintain clear storytelling, smooth scene continuity, and consistent character appearance, hairstyle, and proportions.\n\nTECHNICAL: 30 seconds, 4K, 24fps, 16:9 widescreen.\n\nNEGATIVE: No subtitles, text overlays, logos, watermarks, duplicate characters, distorted faces, inconsistent outfits, flickering, unnatural physics, stiff animation, or abrupt scene jumps.",
+  "sourceName": "@mehvishs25",
+  "sourceUrl": "https://x.com/mehvishs25/status/2125933866666037271",
+  "promptSourceUrl": "https://x.com/mehvishs25/status/2125933866666037271",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/almost-missing-the-flight/video-9437c4a893ebdefe.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/almost-missing-the-flight/poster-2a3a59fa95645f74.jpg"
+}

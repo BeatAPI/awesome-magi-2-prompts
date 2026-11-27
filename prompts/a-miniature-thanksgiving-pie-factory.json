@@ -1,0 +1,35 @@
+{
+  "publicId": "010301009",
+  "slug": "a-miniature-thanksgiving-pie-factory",
+  "title": {
+    "en": "A miniature Thanksgiving pie factory",
+    "zh": "微缩感恩节派工厂",
+    "ja": "ミニチュアのパイ工場"
+  },
+  "description": {
+    "en": "Animation by @airina_xyz · 20.3s · 16:9",
+    "zh": "@airina_xyz 的动画作品 · 20.3 秒 · 16:9",
+    "ja": "@airina_xyz のアニメーション作品 · 20.3秒 · 16:9"
+  },
+  "category": "animation",
+  "categoryLabel": {
+    "en": "Animation",
+    "zh": "动画",
+    "ja": "アニメーション"
+  },
+  "mode": "",
+  "duration": "20.3s",
+  "aspectRatio": "16:9",
+  "prompt": "Style: Handmade miniature mechanical animation\n20-second whimsical stop-motion film inside a miniature autumn bakery staffed by tiny original wooden mechanical bakers. Intricate brass mechanisms, visible gears, wooden conveyor belts, handmade felt aprons and warm amber lighting. Every machine contributes to making one pumpkin pie.\n00:00–00:02: Macro shot of a miniature mechanical arm placing an empty pastry shell onto a conveyor.\n00:02–00:04: Tracking shot of the pastry shell moving between rotating brass gears.\n00:04–00:06: A small mechanical piston dispenses smooth pumpkin filling into the shell.\n00:06–00:08: Overhead shot of a rotating tool smoothing the filling.\n00:08–00:10: A tiny wooden baker rhythmically crimps the pastry edges.\n00:10–00:12: The pie moves into a miniature glowing oven.\n00:12–00:14: Match cut to the finished golden pie emerging.\n00:14–00:16: A mechanical nozzle adds a precise spiral of whipped topping.\n00:16–00:18: An exhausted wooden baker approaches the finished pie with a fork.\n00:18–00:20: The conveyor immediately carries the pie away. The baker watches with devastated painted eyes.\nMaintain logical assembly-line progression, consistent mechanical construction, convincing food textures and handcrafted stop-motion aesthetics. SFX: gears clicking, filling dispensing, conveyor movement, oven door and a tiny disappointed squeak. No music.",
+  "sourceName": "@airina_xyz",
+  "sourceUrl": "https://x.com/airina_xyz/status/2125834975354445978",
+  "promptSourceUrl": "https://x.com/airina_xyz/status/2125834975354445978",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-miniature-thanksgiving-pie-factory/video-6ce47e71524b26d4.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-miniature-thanksgiving-pie-factory/poster-1a7106db9f02197c.jpg"
+}

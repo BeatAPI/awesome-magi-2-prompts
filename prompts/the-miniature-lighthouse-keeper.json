@@ -1,0 +1,35 @@
+{
+  "publicId": "010301014",
+  "slug": "the-miniature-lighthouse-keeper",
+  "title": {
+    "en": "The miniature lighthouse keeper",
+    "zh": "微缩世界的守塔人",
+    "ja": "小さな世界の灯台守"
+  },
+  "description": {
+    "en": "Animation by @Gwsubsa · 20.3s · 16:9",
+    "zh": "@Gwsubsa 的动画作品 · 20.3 秒 · 16:9",
+    "ja": "@Gwsubsa のアニメーション作品 · 20.3秒 · 16:9"
+  },
+  "category": "animation",
+  "categoryLabel": {
+    "en": "Animation",
+    "zh": "动画",
+    "ja": "アニメーション"
+  },
+  "mode": "",
+  "duration": "20.3s",
+  "aspectRatio": "16:9",
+  "prompt": "THE LIGHTHOUSE KEEPER — THE LIGHT OF HOPE\nCreate a 20-second ultra-photorealistic cinematic miniature diorama film in 16:9 widescreen landscape, 4K cinematic detail, handcrafted physical model aesthetic, macro photography, tilt-shift lens, realistic miniature scale, shallow depth of field, dramatic cinematic lighting, and natural physical motion. Every element must look like a real handcrafted miniature set filmed with a professional macro cinema camera, not computer-generated animation. Create a visually compelling emotional story with smooth cinematic continuity and realistic physical interactions.\nSCENE 1 — THE FORGOTTEN LIGHT (0–4 SECONDS)\nA cinematic macro establishing shot of a tiny coastal village built around an old miniature lighthouse perched on rugged rocky cliffs. A violent storm sweeps across the miniature coastline. Heavy rain pours over tiny rooftops, waves crash against miniature rocks, fishing boats struggle in the turbulent ocean, and dark clouds cover the sky. The lighthouse is completely dark. A tiny lighthouse keeper in a weathered raincoat stands near the lighthouse entrance, gazing toward the dangerous ocean. The village windows flicker faintly in the darkness.\nCamera: Slow cinematic macro tracking shot moving along the miniature coastline toward the lighthouse. Low-angle perspective, shallow depth of field, realistic rain, ocean spray, wind movement, and dramatic blue-gray storm lighting.\nSCENE 2 — THE CRITICAL MOMENT (4–7 SECONDS)\nA particularly powerful wave crashes against the miniature cliffside. The lighthouse structure vibrates slightly as the storm intensifies. The lighthouse keeper rushes toward the tower entrance and looks upward at the broken light mechanism. A distant miniature fishing boat is barely visible through the rain and sea mist, struggling to find its way toward the harbor.\nCamera: Cinematic push-in toward the lighthouse keeper, followed by a subtle upward tilt toward the dark lighthouse lantern room. Dynamic but controlled camera movement.\nSCENE 3 — THE GIANT HAND INTERVENTION (7–11 SECONDS)\nA giant realistic human hand slowly enters the miniature world from above. The hand carefully steadies the lighthouse tower and gently opens a tiny maintenance hatch. The lighthouse keeper steps aside, looking upward in amazement. The giant hand delicately adjusts a miniature mechanical component inside the lantern room and reconnects a tiny broken mechanism. Rain droplets glisten naturally on the realistic skin of the hand. Every movement is gentle, precise, and physically believable.\nCamera: Extreme macro close-up with a cinematic focus transition between the lighthouse keeper, the giant fingers, and the tiny mechanical details. Realistic skin texture, natural finger movement, miniature scale contrast, dramatic storm lighting.\nSCENE 4 — THE LIGHT RETURNS (11–16 SECONDS)\nThe lighthouse suddenly comes alive. A powerful warm golden light bursts from the top of the lighthouse and begins rotating through the storm. The beam sweeps across the dark ocean, illuminating rain, sea mist, rocky cliffs, and tiny fishing boats. The boats begin turning toward the safe harbor, guided by the brilliant light. Golden reflections stretch across the miniature ocean surface. The tiny village begins glowing as warm lights appear in the windows.\nCamera: Smooth cinematic orbit around the lighthouse, gradually revealing the illuminated coastline. Macro lens, volumetric lighthouse beam, realistic water reflections, atmospheric depth, and dramatic cinematic contrast.\nSCENE 5 — THE LIGHT OF HOPE (16–20 SECONDS)\nThe storm gradually fades. Dark clouds slowly part as a beautiful golden sunrise spreads across the miniature ocean. The lighthouse continues shining peacefully. Tiny villagers emerge from their homes, and the lighthouse keeper stands proudly beside the tower, looking toward the calm sea. The giant hand slowly withdraws from the scene. Rain droplets sparkle on the rooftops and rocks as the entire miniature coastal village glows in the warm morning light.\nCamera: Slow cinematic pull-back into a wide miniature reveal, showcasing the lighthouse, coastal village, ocean, tiny boats returning to harbor, and golden sunrise. End on a peaceful, breathtaking cinematic composition.\nVISUAL STYLE\nUltra-photorealistic handcrafted miniature diorama, physically constructed miniature lighthouse, detailed tiny coastal village, realistic model ocean water, miniature rocks, handcrafted buildings, tiny boats, natural rain simulation, cinematic macro tilt-shift photography, shallow depth of field, physically accurate reflections, realistic human hand texture, dramatic blue storm lighting transitioning to warm golden sunrise, volumetric lighthouse beam, premium cinematic storytelling, realistic physical scale, 4K film quality, 16:9 horizontal landscape.\nCONTINUITY\nMaintain consistent lighthouse architecture, village layout, coastline, boats, lighthouse keeper, clothing, storm direction, miniature proportions, and lighting continuity throughout all scenes. The giant human hand must look realistic, anatomically correct, and consistent. All interactions must feel physically plausible within the miniature environment. Maintain smooth cinematic transitions and consistent visual identity throughout the entire 20-second video.\nNEGATIVE PROMPT\nCartoon, anime, illustration, obvious CGI, plastic toy appearance, unrealistic miniature textures, distorted human hand, extra fingers, missing fingers, deformed people, inconsistent lighthouse design, inconsistent scale, floating objects, unnatural physics, unrealistic ocean, excessive fantasy, flickering light, abrupt camera movements, blurry details, text, subtitles, logos, watermark, oversaturated colors, low resolution, inconsistent characters, artificial-looking rain.",
+  "sourceName": "@Gwsubsa",
+  "sourceUrl": "https://x.com/Gwsubsa/status/2125940110990729652",
+  "promptSourceUrl": "https://x.com/Gwsubsa/status/2125940110990729652",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-miniature-lighthouse-keeper/video-797938e0e0d00b57.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-miniature-lighthouse-keeper/poster-e8c57f4ddd898a68.jpg"
+}

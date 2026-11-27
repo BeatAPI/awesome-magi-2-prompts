@@ -1,0 +1,35 @@
+{
+  "publicId": "010301011",
+  "slug": "a-miniature-athlete-in-a-giant-sports-shop",
+  "title": {
+    "en": "A miniature athlete in a giant sports shop",
+    "zh": "巨型体育用品店里的迷你运动员",
+    "ja": "巨大なスポーツ店の小さな選手"
+  },
+  "description": {
+    "en": "Animation by @AIwithkhan · 30.3s · 16:9",
+    "zh": "@AIwithkhan 的动画作品 · 30.3 秒 · 16:9",
+    "ja": "@AIwithkhan のアニメーション作品 · 30.3秒 · 16:9"
+  },
+  "category": "animation",
+  "categoryLabel": {
+    "en": "Animation",
+    "zh": "动画",
+    "ja": "アニメーション"
+  },
+  "mode": "",
+  "duration": "30.3s",
+  "aspectRatio": "16:9",
+  "prompt": "STYLE: Photorealistic live-action miniature-person VFX, cinematic macro photography, ultra-shallow depth of field, authentic modern sports equipment store, dynamic handheld camera, dramatic practical lighting, realistic physics, detailed material textures, premium viral commercial aesthetic, 4K.\n\nCreate a 30-second cinematic adventure featuring one athletic miniature woman at approximately 1:5 scale inside a massive sports shop. Maintain her exact face, hairstyle, outfit, body proportions, sneakers, backpack, and miniature scale consistently throughout the entire video.\n\nShe begins by sprinting across a giant basketball, jumping onto another basketball as it rolls across the shop floor. She leaps onto a towering display of footballs, running across their curved surfaces like stepping stones.\n\nNext, she slides down the handle of an enormous cricket bat and lands on a pile of cricket balls. A giant cricket ball suddenly rolls toward her, and she narrowly escapes by jumping onto the blade of another cricket bat.\n\nShe climbs a gigantic tennis racket, runs across its strings, and jumps onto a moving display of tennis balls. She grabs the edge of a hanging sports jersey and swings across the aisle before landing on an enormous pair of running shoes.\n\nSuddenly, a giant dumbbell rolls toward her. She dodges it, climbs its handle, and jumps onto a towering stack of colorful gym weights. She then slides down a massive boxing glove and narrowly avoids a giant football being kicked across the store.\n\nFor the next sequence, she races across oversized skateboards, jumps over giant water bottles, and uses a hanging basketball net as a swing. She lands on the rim of a giant basketball hoop, balances for a moment, and performs an incredible jump onto a massive pile of sports balls.\n\nFor the final sequence, she climbs a towering display of sports equipment and reaches the top shelf. She stands proudly beside a giant football while the camera slowly pulls back, revealing the entire sports shop, endless shelves of equipment, and customers shopping in the background. The final wide shot emphasizes how incredibly tiny she is in this enormous world.\n\nCAMERA & VISUALS: Dynamic macro tracking shots, dramatic low angles, smooth aerial-style camera movements, strong foreground parallax, realistic reflections and shadows, shallow depth of field, detailed rubber, leather and fabric textures, natural human movement, believable physics, seamless transitions, cinematic lighting.\n\nENDING TITLE: “SMALL ATHLETE. GIANT ADVENTURE.” followed by “THE GAME IS BIGGER THAN YOU THINK.”\n\nSFX: Tiny footsteps, basketball bouncing, football rolling, cricket bat impacts, tennis ball bouncing, dumbbell clanking, shoes squeaking, jersey fluttering, skateboard rolling, basketball hoop rattling, shop ambience, rushing air and cinematic impact sounds.\n\nNEGATIVE: No cartoon, anime, toy-like appearance, animation, duplicated character, face or outfit changes, distorted anatomy, floating, inconsistent scale, unrealistic physics, narration or subtitles.",
+  "sourceName": "@AIwithkhan",
+  "sourceUrl": "https://x.com/AIwithkhan/status/2125869765927596471",
+  "promptSourceUrl": "https://x.com/AIwithkhan/status/2125869765927596471",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-miniature-athlete-in-a-giant-sports-shop/video-e731edc9314adadd.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/a-miniature-athlete-in-a-giant-sports-shop/poster-5b73a867c7fb6046.jpg"
+}

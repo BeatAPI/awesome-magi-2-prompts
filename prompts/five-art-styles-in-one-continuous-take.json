@@ -1,0 +1,35 @@
+{
+  "publicId": "010311002",
+  "slug": "five-art-styles-in-one-continuous-take",
+  "title": {
+    "en": "Five art styles in one continuous take",
+    "zh": "一镜穿过五种画风",
+    "ja": "一つの長回しで巡る五つの画風"
+  },
+  "description": {
+    "en": "Fantasy by @Dheepanratnam · 30.2s · 16:9",
+    "zh": "@Dheepanratnam 的奇幻作品 · 30.2 秒 · 16:9",
+    "ja": "@Dheepanratnam のファンタジー作品 · 30.2秒 · 16:9"
+  },
+  "category": "fantasy",
+  "categoryLabel": {
+    "en": "Fantasy",
+    "zh": "奇幻",
+    "ja": "ファンタジー"
+  },
+  "mode": "",
+  "duration": "30.2s",
+  "aspectRatio": "16:9",
+  "prompt": "One continuous 30-second take, no cuts. The camera glides forward at a steady, unhurried pace behind a small red paper kite drifting on the wind, keeping it in the upper third of frame. The world around the kite transforms seamlessly every six seconds while the kite itself never changes.\n\n0-6s: a hand-drawn charcoal sketch of rolling hills on textured off-white paper, smudged graphite clouds.\n\n6-12s: the lines bleed into loose watercolor washes, a valley of soft blue and ochre, pigment blooming at the edges.\n\n12-18s: the valley hardens into a stained-glass mosaic landscape, bold dark outlines, sunlight glowing through colored glass panes.\n\n18-24s: the glass melts into a warm 1970s 35mm film-stock coastal road, visible grain, halation, faded teal and orange.\n\n24-30s: dusk over a modern photoreal city rooftop, unbranded window lights flickering on, the kite settling gently into the hands of a child standing on the roof.\nAudio: steady soft wind throughout and a single gentle solo piano melody that slowly builds. No voices.",
+  "sourceName": "@Dheepanratnam",
+  "sourceUrl": "https://x.com/Dheepanratnam/status/2125658296052813844",
+  "promptSourceUrl": "https://x.com/Dheepanratnam/status/2125658298460570035",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/five-art-styles-in-one-continuous-take/video-7479465fc87c8886.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/five-art-styles-in-one-continuous-take/poster-97a8dea8527e5b89.jpg"
+}

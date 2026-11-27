@@ -1,0 +1,35 @@
+{
+  "publicId": "010311001",
+  "slug": "the-door-in-the-sky",
+  "title": {
+    "en": "The door in the sky",
+    "zh": "天空之门",
+    "ja": "空に開く扉"
+  },
+  "description": {
+    "en": "Fantasy by @Naiknelofar788 · 15.2s · 16:9",
+    "zh": "@Naiknelofar788 的奇幻作品 · 15.2 秒 · 16:9",
+    "ja": "@Naiknelofar788 のファンタジー作品 · 15.2秒 · 16:9"
+  },
+  "category": "fantasy",
+  "categoryLabel": {
+    "en": "Fantasy",
+    "zh": "奇幻",
+    "ja": "ファンタジー"
+  },
+  "mode": "",
+  "duration": "15.2s",
+  "aspectRatio": "16:9",
+  "prompt": "Create a breathtaking 15-second cinematic fantasy short film titled “THE DOOR IN THE SKY”. Aspect ratio16:9, one coherent protagonist and consistent appearance throughout, premium fantasy movie cinematography, photorealistic magical realism, atmospheric fog, volumetric lighting, elegant camera movement, emotional orchestral score, polished cinematic colour grading.\n\n0–4 seconds: Wide establishing shot of a beautiful young woman in an elegant flowing ivory dress walking alone through a mysterious misty forest at twilight. Gentle wind moves her hair and dress.\n4–8 seconds: Tiny golden lights begin appearing and circling her. The camera slowly pushes in as she notices an enormous glowing golden door floating above the trees.\n8–12 seconds: She reaches upward; the door opens with a soft burst of brilliant golden light. Thousands of sparkling stars and luminous particles pour out into the night.\n12–15 seconds: The forest transforms into a breathtaking galaxy garden with glowing flowers, floating stars and celestial light. She smiles in wonder as the camera pulls back to an epic wide shot. End on a magical cinematic reveal.",
+  "sourceName": "@Naiknelofar788",
+  "sourceUrl": "https://x.com/Naiknelofar788/status/2125650981350428965",
+  "promptSourceUrl": "https://x.com/Naiknelofar788/status/2125650981350428965",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-door-in-the-sky/video-0001c52b78e19e24.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/the-door-in-the-sky/poster-948acfa5bc72f6fb.jpg"
+}

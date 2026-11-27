@@ -1,0 +1,35 @@
+{
+  "publicId": "010301001",
+  "slug": "dad-s-little-sous-chef",
+  "title": {
+    "en": "Dad's little sous-chef",
+    "zh": "爸爸的小厨师",
+    "ja": "パパの小さな料理助手"
+  },
+  "description": {
+    "en": "Animation by @AIwithkhan · 30.3s · 16:9",
+    "zh": "@AIwithkhan 的动画作品 · 30.3 秒 · 16:9",
+    "ja": "@AIwithkhan のアニメーション作品 · 30.3秒 · 16:9"
+  },
+  "category": "animation",
+  "categoryLabel": {
+    "en": "Animation",
+    "zh": "动画",
+    "ja": "アニメーション"
+  },
+  "mode": "",
+  "duration": "30.3s",
+  "aspectRatio": "16:9",
+  "prompt": "Create a heartwarming, hilarious, ultra-realistic Japanese-style 3D animated family comedy in vertical 16:9 format.\n\nA cute 3-year-old Japanese girl with short black bobbed hair, chubby cheeks, sparkling eyes, and pink pajamas decides to surprise her father with breakfast.\n\nWearing an oversized chef hat, she struggles to prepare pancakes in the kitchen. She accidentally spills flour everywhere, gets chocolate on her face, and finally serves her father a funny-looking, slightly burnt pancake.\n\n🎙️ Girl: \"Papa! I made this for you!\"\n\nHer father takes a bite, struggles to hide his reaction, and says, \"Delicious!\"\n\nThe little girl notices his watery eyes and innocently asks, \"Papa, are you crying because it's so yummy?\"\n\nThe mother walks in, tastes the pancake, and bursts into laughter. The father hugs his little daughter and kisses her forehead.\n\nFinal Shot: The little girl proudly poses like a professional chef while her parents laugh.\n\nStyle: High-end Japanese 3D animation, adorable characters, expressive faces, realistic movements, warm lighting, cinematic camera angles, funny sound effects, natural Japanese dialogue, and heartwarming family moments.\n\nConsistency: Maintain identical characters, clothing, facial features, and kitchen throughout.\n\nNegative: No distorted faces, extra fingers, flickering, scene jumps, subtitles, text, or watermark.",
+  "sourceName": "@AIwithkhan",
+  "sourceUrl": "https://x.com/AIwithkhan/status/2125522773258952776",
+  "promptSourceUrl": "https://x.com/AIwithkhan/status/2125522773258952776",
+  "provenance": "verified",
+  "provenanceLabel": {
+    "en": "Creator example",
+    "zh": "创作者案例",
+    "ja": "クリエイターの作例"
+  },
+  "video": "https://cdn.beatapi.io/prompt-gallery/magi-2/dad-s-little-sous-chef/video-612a0004d6f6e09d.webm",
+  "thumbnail": "https://cdn.beatapi.io/prompt-gallery/magi-2/dad-s-little-sous-chef/poster-048c0353b7998d28.jpg"
+}
