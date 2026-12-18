@@ -1,6 +1,6 @@
 # A thirty-second open-world gameplay reel
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-thirty-second-open-world-gameplay-reel-010312001) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-thirty-second-open-world-gameplay-reel/video-706804173e5007d1.webm) · [JSON](./a-thirty-second-open-world-gameplay-reel.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-thirty-second-open-world-gameplay-reel-010312001?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-thirty-second-open-world-gameplay-reel/video-706804173e5007d1.webm) · [JSON](./a-thirty-second-open-world-gameplay-reel.json)
 
 [![A thirty-second open-world gameplay reel](../assets/previews/a-thirty-second-open-world-gameplay-reel.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-thirty-second-open-world-gameplay-reel/video-706804173e5007d1.webm)
 

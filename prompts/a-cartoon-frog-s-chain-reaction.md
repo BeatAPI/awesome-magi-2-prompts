@@ -1,6 +1,6 @@
 # A cartoon frog's chain reaction
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-cartoon-frog-s-chain-reaction-010301003) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-cartoon-frog-s-chain-reaction/video-86197b62d988fad3.webm) · [JSON](./a-cartoon-frog-s-chain-reaction.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-cartoon-frog-s-chain-reaction-010301003?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-cartoon-frog-s-chain-reaction/video-86197b62d988fad3.webm) · [JSON](./a-cartoon-frog-s-chain-reaction.json)
 
 [![A cartoon frog's chain reaction](../assets/previews/a-cartoon-frog-s-chain-reaction.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-cartoon-frog-s-chain-reaction/video-86197b62d988fad3.webm)
 

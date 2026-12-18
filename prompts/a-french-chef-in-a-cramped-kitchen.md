@@ -1,6 +1,6 @@
 # A French chef in a cramped kitchen
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-french-chef-in-a-cramped-kitchen-010307001) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-french-chef-in-a-cramped-kitchen/video-da6f5a3b4e0ce181.webm) · [JSON](./a-french-chef-in-a-cramped-kitchen.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-french-chef-in-a-cramped-kitchen-010307001?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-french-chef-in-a-cramped-kitchen/video-da6f5a3b4e0ce181.webm) · [JSON](./a-french-chef-in-a-cramped-kitchen.json)
 
 [![A French chef in a cramped kitchen](../assets/previews/a-french-chef-in-a-cramped-kitchen.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-french-chef-in-a-cramped-kitchen/video-da6f5a3b4e0ce181.webm)
 

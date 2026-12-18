@@ -1,6 +1,6 @@
 # A winter day from a camera roll
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-winter-day-from-a-camera-roll-010321002) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-winter-day-from-a-camera-roll/video-fe74b6b6a7bf9064.webm) · [JSON](./a-winter-day-from-a-camera-roll.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-winter-day-from-a-camera-roll-010321002?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-winter-day-from-a-camera-roll/video-fe74b6b6a7bf9064.webm) · [JSON](./a-winter-day-from-a-camera-roll.json)
 
 [![A winter day from a camera roll](../assets/previews/a-winter-day-from-a-camera-roll.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-winter-day-from-a-camera-roll/video-fe74b6b6a7bf9064.webm)
 

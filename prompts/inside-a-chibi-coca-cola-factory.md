@@ -1,6 +1,6 @@
 # Inside a chibi Coca-Cola factory
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/inside-a-chibi-coca-cola-factory-010317003) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/inside-a-chibi-coca-cola-factory/video-e2abd168da3e0529.webm) · [JSON](./inside-a-chibi-coca-cola-factory.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/inside-a-chibi-coca-cola-factory-010317003?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/inside-a-chibi-coca-cola-factory/video-e2abd168da3e0529.webm) · [JSON](./inside-a-chibi-coca-cola-factory.json)
 
 [![Inside a chibi Coca-Cola factory](../assets/previews/inside-a-chibi-coca-cola-factory.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/inside-a-chibi-coca-cola-factory/video-e2abd168da3e0529.webm)
 

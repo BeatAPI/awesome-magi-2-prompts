@@ -1,6 +1,6 @@
 # A tiny delivery cyclist in a giant city
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-tiny-delivery-cyclist-in-a-giant-city-010301002) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-tiny-delivery-cyclist-in-a-giant-city/video-056aab4c508a8437.webm) · [JSON](./a-tiny-delivery-cyclist-in-a-giant-city.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-tiny-delivery-cyclist-in-a-giant-city-010301002?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-tiny-delivery-cyclist-in-a-giant-city/video-056aab4c508a8437.webm) · [JSON](./a-tiny-delivery-cyclist-in-a-giant-city.json)
 
 [![A tiny delivery cyclist in a giant city](../assets/previews/a-tiny-delivery-cyclist-in-a-giant-city.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-tiny-delivery-cyclist-in-a-giant-city/video-056aab4c508a8437.webm)
 

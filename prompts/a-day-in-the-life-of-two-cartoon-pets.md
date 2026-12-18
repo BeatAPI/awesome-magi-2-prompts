@@ -1,6 +1,6 @@
 # A day in the life of two cartoon pets
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-day-in-the-life-of-two-cartoon-pets-010301005) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-day-in-the-life-of-two-cartoon-pets/video-aeb2a8bcfb79deaf.webm) · [JSON](./a-day-in-the-life-of-two-cartoon-pets.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-day-in-the-life-of-two-cartoon-pets-010301005?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-day-in-the-life-of-two-cartoon-pets/video-aeb2a8bcfb79deaf.webm) · [JSON](./a-day-in-the-life-of-two-cartoon-pets.json)
 
 [![A day in the life of two cartoon pets](../assets/previews/a-day-in-the-life-of-two-cartoon-pets.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-day-in-the-life-of-two-cartoon-pets/video-aeb2a8bcfb79deaf.webm)
 

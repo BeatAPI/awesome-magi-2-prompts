@@ -1,6 +1,6 @@
 # A master chef's food commercial
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-master-chef-s-food-commercial-010317004) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-master-chef-s-food-commercial/video-12c6eb84317306a8.webm) · [JSON](./a-master-chef-s-food-commercial.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-master-chef-s-food-commercial-010317004?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-master-chef-s-food-commercial/video-12c6eb84317306a8.webm) · [JSON](./a-master-chef-s-food-commercial.json)
 
 [![A master chef's food commercial](../assets/previews/a-master-chef-s-food-commercial.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-master-chef-s-food-commercial/video-12c6eb84317306a8.webm)
 

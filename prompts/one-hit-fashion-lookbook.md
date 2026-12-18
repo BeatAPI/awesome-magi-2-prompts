@@ -1,6 +1,6 @@
 # One Hit fashion lookbook
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/one-hit-fashion-lookbook-010322001) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/one-hit-fashion-lookbook/video-f1e0c9438d44949a.webm) · [JSON](./one-hit-fashion-lookbook.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/one-hit-fashion-lookbook-010322001?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/one-hit-fashion-lookbook/video-f1e0c9438d44949a.webm) · [JSON](./one-hit-fashion-lookbook.json)
 
 [![One Hit fashion lookbook](../assets/previews/one-hit-fashion-lookbook.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/one-hit-fashion-lookbook/video-f1e0c9438d44949a.webm)
 

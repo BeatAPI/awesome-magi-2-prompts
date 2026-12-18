@@ -1,6 +1,6 @@
 # Grandma guards her secret recipe
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/grandma-guards-her-secret-recipe-010307003) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/grandma-guards-her-secret-recipe/video-bfb375d28a9598e9.webm) · [JSON](./grandma-guards-her-secret-recipe.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/grandma-guards-her-secret-recipe-010307003?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/grandma-guards-her-secret-recipe/video-bfb375d28a9598e9.webm) · [JSON](./grandma-guards-her-secret-recipe.json)
 
 [![Grandma guards her secret recipe](../assets/previews/grandma-guards-her-secret-recipe.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/grandma-guards-her-secret-recipe/video-bfb375d28a9598e9.webm)
 

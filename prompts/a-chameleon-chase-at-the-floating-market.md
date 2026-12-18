@@ -1,6 +1,6 @@
 # A chameleon chase at the floating market
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-chameleon-chase-at-the-floating-market-010301010) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-chameleon-chase-at-the-floating-market/video-6ad22d2406019e26.webm) · [JSON](./a-chameleon-chase-at-the-floating-market.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-chameleon-chase-at-the-floating-market-010301010?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-chameleon-chase-at-the-floating-market/video-6ad22d2406019e26.webm) · [JSON](./a-chameleon-chase-at-the-floating-market.json)
 
 [![A chameleon chase at the floating market](../assets/previews/a-chameleon-chase-at-the-floating-market.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-chameleon-chase-at-the-floating-market/video-6ad22d2406019e26.webm)
 

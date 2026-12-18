@@ -1,6 +1,6 @@
 # A daughter's last goodbye
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-daughter-s-last-goodbye-010305012) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-daughter-s-last-goodbye/video-520027769747f983.webm) · [JSON](./a-daughter-s-last-goodbye.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-daughter-s-last-goodbye-010305012?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-daughter-s-last-goodbye/video-520027769747f983.webm) · [JSON](./a-daughter-s-last-goodbye.json)
 
 [![A daughter's last goodbye](../assets/previews/a-daughter-s-last-goodbye.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-daughter-s-last-goodbye/video-520027769747f983.webm)
 

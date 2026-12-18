@@ -1,6 +1,6 @@
 # Storm of the Black Tide
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/storm-of-the-black-tide-010304008) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/storm-of-the-black-tide/video-d96fb2e58b01a5b2.webm) · [JSON](./storm-of-the-black-tide.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/storm-of-the-black-tide-010304008?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/storm-of-the-black-tide/video-d96fb2e58b01a5b2.webm) · [JSON](./storm-of-the-black-tide.json)
 
 [![Storm of the Black Tide](../assets/previews/storm-of-the-black-tide.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/storm-of-the-black-tide/video-d96fb2e58b01a5b2.webm)
 

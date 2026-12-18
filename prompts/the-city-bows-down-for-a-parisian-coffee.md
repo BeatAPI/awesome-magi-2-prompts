@@ -1,6 +1,6 @@
 # The city bows down for a Parisian coffee
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/the-city-bows-down-for-a-parisian-coffee-010322002) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/the-city-bows-down-for-a-parisian-coffee/video-5fa6196093b8a705.webm) · [JSON](./the-city-bows-down-for-a-parisian-coffee.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/the-city-bows-down-for-a-parisian-coffee-010322002?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/the-city-bows-down-for-a-parisian-coffee/video-5fa6196093b8a705.webm) · [JSON](./the-city-bows-down-for-a-parisian-coffee.json)
 
 [![The city bows down for a Parisian coffee](../assets/previews/the-city-bows-down-for-a-parisian-coffee.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/the-city-bows-down-for-a-parisian-coffee/video-5fa6196093b8a705.webm)
 

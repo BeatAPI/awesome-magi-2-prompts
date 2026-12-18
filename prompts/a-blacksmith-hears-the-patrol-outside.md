@@ -1,6 +1,6 @@
 # A blacksmith hears the patrol outside
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-blacksmith-hears-the-patrol-outside-010305005) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-blacksmith-hears-the-patrol-outside/video-cb2400b220a50919.webm) · [JSON](./a-blacksmith-hears-the-patrol-outside.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-blacksmith-hears-the-patrol-outside-010305005?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-blacksmith-hears-the-patrol-outside/video-cb2400b220a50919.webm) · [JSON](./a-blacksmith-hears-the-patrol-outside.json)
 
 [![A blacksmith hears the patrol outside](../assets/previews/a-blacksmith-hears-the-patrol-outside.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-blacksmith-hears-the-patrol-outside/video-cb2400b220a50919.webm)
 

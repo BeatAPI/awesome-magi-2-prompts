@@ -1,6 +1,6 @@
 # A city escape and a superhero reveal
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-city-escape-and-a-superhero-reveal-010311014) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-city-escape-and-a-superhero-reveal/video-8134113ffa3aaad1.webm) · [JSON](./a-city-escape-and-a-superhero-reveal.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-city-escape-and-a-superhero-reveal-010311014?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-city-escape-and-a-superhero-reveal/video-8134113ffa3aaad1.webm) · [JSON](./a-city-escape-and-a-superhero-reveal.json)
 
 [![A city escape and a superhero reveal](../assets/previews/a-city-escape-and-a-superhero-reveal.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-city-escape-and-a-superhero-reveal/video-8134113ffa3aaad1.webm)
 

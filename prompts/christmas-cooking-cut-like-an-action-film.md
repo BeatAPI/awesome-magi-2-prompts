@@ -1,6 +1,6 @@
 # Christmas cooking cut like an action film
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/christmas-cooking-cut-like-an-action-film-010305011) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-cooking-cut-like-an-action-film/video-586c9282e243643f.webm) · [JSON](./christmas-cooking-cut-like-an-action-film.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/christmas-cooking-cut-like-an-action-film-010305011?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-cooking-cut-like-an-action-film/video-586c9282e243643f.webm) · [JSON](./christmas-cooking-cut-like-an-action-film.json)
 
 [![Christmas cooking cut like an action film](../assets/previews/christmas-cooking-cut-like-an-action-film.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-cooking-cut-like-an-action-film/video-586c9282e243643f.webm)
 

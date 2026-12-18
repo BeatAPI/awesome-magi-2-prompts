@@ -1,6 +1,6 @@
 # The dream after Thanksgiving dinner
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/the-dream-after-thanksgiving-dinner-010311013) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/the-dream-after-thanksgiving-dinner/video-9d039245d304971d.webm) · [JSON](./the-dream-after-thanksgiving-dinner.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/the-dream-after-thanksgiving-dinner-010311013?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/the-dream-after-thanksgiving-dinner/video-9d039245d304971d.webm) · [JSON](./the-dream-after-thanksgiving-dinner.json)
 
 [![The dream after Thanksgiving dinner](../assets/previews/the-dream-after-thanksgiving-dinner.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/the-dream-after-thanksgiving-dinner/video-9d039245d304971d.webm)
 

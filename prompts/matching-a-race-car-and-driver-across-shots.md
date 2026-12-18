@@ -1,6 +1,6 @@
 # Matching a race car and driver across shots
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/matching-a-race-car-and-driver-across-shots-010317002) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/matching-a-race-car-and-driver-across-shots/video-c87cf4d96d938460.webm) · [JSON](./matching-a-race-car-and-driver-across-shots.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/matching-a-race-car-and-driver-across-shots-010317002?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/matching-a-race-car-and-driver-across-shots/video-c87cf4d96d938460.webm) · [JSON](./matching-a-race-car-and-driver-across-shots.json)
 
 [![Matching a race car and driver across shots](../assets/previews/matching-a-race-car-and-driver-across-shots.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/matching-a-race-car-and-driver-across-shots/video-c87cf4d96d938460.webm)
 

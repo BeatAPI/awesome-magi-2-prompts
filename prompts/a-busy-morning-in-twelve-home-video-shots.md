@@ -1,6 +1,6 @@
 # A busy morning in twelve home-video shots
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-busy-morning-in-twelve-home-video-shots-010321003) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-busy-morning-in-twelve-home-video-shots/video-f68a446a41b25b74.webm) · [JSON](./a-busy-morning-in-twelve-home-video-shots.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-busy-morning-in-twelve-home-video-shots-010321003?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-busy-morning-in-twelve-home-video-shots/video-f68a446a41b25b74.webm) · [JSON](./a-busy-morning-in-twelve-home-video-shots.json)
 
 [![A busy morning in twelve home-video shots](../assets/previews/a-busy-morning-in-twelve-home-video-shots.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-busy-morning-in-twelve-home-video-shots/video-f68a446a41b25b74.webm)
 

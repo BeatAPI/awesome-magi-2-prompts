@@ -1,6 +1,6 @@
 # Almost missing the flight
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/almost-missing-the-flight-010301013) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/almost-missing-the-flight/video-9437c4a893ebdefe.webm) · [JSON](./almost-missing-the-flight.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/almost-missing-the-flight-010301013?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/almost-missing-the-flight/video-9437c4a893ebdefe.webm) · [JSON](./almost-missing-the-flight.json)
 
 [![Almost missing the flight](../assets/previews/almost-missing-the-flight.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/almost-missing-the-flight/video-9437c4a893ebdefe.webm)
 

@@ -1,6 +1,6 @@
 # A winter evening in a pink-and-white pajama set
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-winter-evening-in-a-pink-and-white-pajama-set-010321004) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-winter-evening-in-a-pink-and-white-pajama-set/video-0a972c3ad3fb5b98.webm) · [JSON](./a-winter-evening-in-a-pink-and-white-pajama-set.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-winter-evening-in-a-pink-and-white-pajama-set-010321004?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-winter-evening-in-a-pink-and-white-pajama-set/video-0a972c3ad3fb5b98.webm) · [JSON](./a-winter-evening-in-a-pink-and-white-pajama-set.json)
 
 [![A winter evening in a pink-and-white pajama set](../assets/previews/a-winter-evening-in-a-pink-and-white-pajama-set.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-winter-evening-in-a-pink-and-white-pajama-set/video-0a972c3ad3fb5b98.webm)
 

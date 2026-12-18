@@ -1,6 +1,6 @@
 # A miniature athlete in a giant sports shop
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-miniature-athlete-in-a-giant-sports-shop-010301011) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-miniature-athlete-in-a-giant-sports-shop/video-e731edc9314adadd.webm) · [JSON](./a-miniature-athlete-in-a-giant-sports-shop.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-miniature-athlete-in-a-giant-sports-shop-010301011?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-miniature-athlete-in-a-giant-sports-shop/video-e731edc9314adadd.webm) · [JSON](./a-miniature-athlete-in-a-giant-sports-shop.json)
 
 [![A miniature athlete in a giant sports shop](../assets/previews/a-miniature-athlete-in-a-giant-sports-shop.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-miniature-athlete-in-a-giant-sports-shop/video-e731edc9314adadd.webm)
 

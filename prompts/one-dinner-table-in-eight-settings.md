@@ -1,6 +1,6 @@
 # One dinner table in eight settings
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/one-dinner-table-in-eight-settings-010311011) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/one-dinner-table-in-eight-settings/video-fbe1259cfb79d8b1.webm) · [JSON](./one-dinner-table-in-eight-settings.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/one-dinner-table-in-eight-settings-010311011?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/one-dinner-table-in-eight-settings/video-fbe1259cfb79d8b1.webm) · [JSON](./one-dinner-table-in-eight-settings.json)
 
 [![One dinner table in eight settings](../assets/previews/one-dinner-table-in-eight-settings.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/one-dinner-table-in-eight-settings/video-fbe1259cfb79d8b1.webm)
 

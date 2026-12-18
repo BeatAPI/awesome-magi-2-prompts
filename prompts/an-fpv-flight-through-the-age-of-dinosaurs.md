@@ -1,6 +1,6 @@
 # An FPV flight through the age of dinosaurs
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/an-fpv-flight-through-the-age-of-dinosaurs-010304001) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/an-fpv-flight-through-the-age-of-dinosaurs/video-93c6cd991b4d13b2.webm) · [JSON](./an-fpv-flight-through-the-age-of-dinosaurs.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/an-fpv-flight-through-the-age-of-dinosaurs-010304001?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/an-fpv-flight-through-the-age-of-dinosaurs/video-93c6cd991b4d13b2.webm) · [JSON](./an-fpv-flight-through-the-age-of-dinosaurs.json)
 
 [![An FPV flight through the age of dinosaurs](../assets/previews/an-fpv-flight-through-the-age-of-dinosaurs.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/an-fpv-flight-through-the-age-of-dinosaurs/video-93c6cd991b4d13b2.webm)
 

@@ -1,6 +1,6 @@
 # A tiny kitchen crew cooks a giant breakfast
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-tiny-kitchen-crew-cooks-a-giant-breakfast-010301008) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-tiny-kitchen-crew-cooks-a-giant-breakfast/video-ccf2c70db14cfb34.webm) · [JSON](./a-tiny-kitchen-crew-cooks-a-giant-breakfast.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-tiny-kitchen-crew-cooks-a-giant-breakfast-010301008?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-tiny-kitchen-crew-cooks-a-giant-breakfast/video-ccf2c70db14cfb34.webm) · [JSON](./a-tiny-kitchen-crew-cooks-a-giant-breakfast.json)
 
 [![A tiny kitchen crew cooks a giant breakfast](../assets/previews/a-tiny-kitchen-crew-cooks-a-giant-breakfast.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-tiny-kitchen-crew-cooks-a-giant-breakfast/video-ccf2c70db14cfb34.webm)
 

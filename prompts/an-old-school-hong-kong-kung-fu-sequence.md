@@ -1,6 +1,6 @@
 # An old-school Hong Kong kung fu sequence
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/an-old-school-hong-kong-kung-fu-sequence-010304007) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/an-old-school-hong-kong-kung-fu-sequence/video-21fc81cf6aa2b6bb.webm) · [JSON](./an-old-school-hong-kong-kung-fu-sequence.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/an-old-school-hong-kong-kung-fu-sequence-010304007?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/an-old-school-hong-kong-kung-fu-sequence/video-21fc81cf6aa2b6bb.webm) · [JSON](./an-old-school-hong-kong-kung-fu-sequence.json)
 
 [![An old-school Hong Kong kung fu sequence](../assets/previews/an-old-school-hong-kong-kung-fu-sequence.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/an-old-school-hong-kong-kung-fu-sequence/video-21fc81cf6aa2b6bb.webm)
 

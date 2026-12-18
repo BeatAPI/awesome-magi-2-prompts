@@ -1,6 +1,6 @@
 # A miniature explorer in a live-action city
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-miniature-explorer-in-a-live-action-city-010301004) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-miniature-explorer-in-a-live-action-city/video-a72a773dd191e438.webm) · [JSON](./a-miniature-explorer-in-a-live-action-city.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-miniature-explorer-in-a-live-action-city-010301004?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-miniature-explorer-in-a-live-action-city/video-a72a773dd191e438.webm) · [JSON](./a-miniature-explorer-in-a-live-action-city.json)
 
 [![A miniature explorer in a live-action city](../assets/previews/a-miniature-explorer-in-a-live-action-city.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-miniature-explorer-in-a-live-action-city/video-a72a773dd191e438.webm)
 

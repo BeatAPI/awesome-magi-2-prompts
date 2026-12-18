@@ -1,6 +1,6 @@
 # A mountain chase down a scree chute
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-mountain-chase-down-a-scree-chute-010304004) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-mountain-chase-down-a-scree-chute/video-caa19c7e6d5d1b8a.webm) · [JSON](./a-mountain-chase-down-a-scree-chute.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-mountain-chase-down-a-scree-chute-010304004?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-mountain-chase-down-a-scree-chute/video-caa19c7e6d5d1b8a.webm) · [JSON](./a-mountain-chase-down-a-scree-chute.json)
 
 [![A mountain chase down a scree chute](../assets/previews/a-mountain-chase-down-a-scree-chute.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-mountain-chase-down-a-scree-chute/video-caa19c7e6d5d1b8a.webm)
 

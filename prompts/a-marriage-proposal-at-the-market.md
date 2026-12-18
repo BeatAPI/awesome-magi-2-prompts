@@ -1,6 +1,6 @@
 # A marriage proposal at the market
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-marriage-proposal-at-the-market-010307012) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-marriage-proposal-at-the-market/video-c84278eeedf6a4f9.webm) · [JSON](./a-marriage-proposal-at-the-market.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-marriage-proposal-at-the-market-010307012?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-marriage-proposal-at-the-market/video-c84278eeedf6a4f9.webm) · [JSON](./a-marriage-proposal-at-the-market.json)
 
 [![A marriage proposal at the market](../assets/previews/a-marriage-proposal-at-the-market.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-marriage-proposal-at-the-market/video-c84278eeedf6a4f9.webm)
 

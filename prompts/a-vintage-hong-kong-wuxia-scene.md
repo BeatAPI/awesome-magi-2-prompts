@@ -1,6 +1,6 @@
 # A vintage Hong Kong wuxia scene
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-vintage-hong-kong-wuxia-scene-010305003) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-vintage-hong-kong-wuxia-scene/video-bac851b31dde7daa.webm) · [JSON](./a-vintage-hong-kong-wuxia-scene.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-vintage-hong-kong-wuxia-scene-010305003?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-vintage-hong-kong-wuxia-scene/video-bac851b31dde7daa.webm) · [JSON](./a-vintage-hong-kong-wuxia-scene.json)
 
 [![A vintage Hong Kong wuxia scene](../assets/previews/a-vintage-hong-kong-wuxia-scene.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-vintage-hong-kong-wuxia-scene/video-bac851b31dde7daa.webm)
 

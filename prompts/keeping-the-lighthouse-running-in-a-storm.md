@@ -1,6 +1,6 @@
 # Keeping the lighthouse running in a storm
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/keeping-the-lighthouse-running-in-a-storm-010305006) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/keeping-the-lighthouse-running-in-a-storm/video-aefea8e47dd279a9.webm) · [JSON](./keeping-the-lighthouse-running-in-a-storm.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/keeping-the-lighthouse-running-in-a-storm-010305006?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/keeping-the-lighthouse-running-in-a-storm/video-aefea8e47dd279a9.webm) · [JSON](./keeping-the-lighthouse-running-in-a-storm.json)
 
 [![Keeping the lighthouse running in a storm](../assets/previews/keeping-the-lighthouse-running-in-a-storm.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/keeping-the-lighthouse-running-in-a-storm/video-aefea8e47dd279a9.webm)
 

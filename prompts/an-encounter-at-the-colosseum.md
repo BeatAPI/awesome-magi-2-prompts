@@ -1,6 +1,6 @@
 # An encounter at the Colosseum
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/an-encounter-at-the-colosseum-010311016) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/an-encounter-at-the-colosseum/video-32884145ec1e4350.webm) · [JSON](./an-encounter-at-the-colosseum.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/an-encounter-at-the-colosseum-010311016?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/an-encounter-at-the-colosseum/video-32884145ec1e4350.webm) · [JSON](./an-encounter-at-the-colosseum.json)
 
 [![An encounter at the Colosseum](../assets/previews/an-encounter-at-the-colosseum.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/an-encounter-at-the-colosseum/video-32884145ec1e4350.webm)
 

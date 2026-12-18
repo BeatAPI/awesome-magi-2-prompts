@@ -1,6 +1,6 @@
 # Two chess players and a familiar trap
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/two-chess-players-and-a-familiar-trap-010309003) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/two-chess-players-and-a-familiar-trap/video-6f39b6d6e176c36a.webm) · [JSON](./two-chess-players-and-a-familiar-trap.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/two-chess-players-and-a-familiar-trap-010309003?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/two-chess-players-and-a-familiar-trap/video-6f39b6d6e176c36a.webm) · [JSON](./two-chess-players-and-a-familiar-trap.json)
 
 [![Two chess players and a familiar trap](../assets/previews/two-chess-players-and-a-familiar-trap.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/two-chess-players-and-a-familiar-trap/video-6f39b6d6e176c36a.webm)
 

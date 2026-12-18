@@ -1,6 +1,6 @@
 # Dad's little sous-chef
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/dad-s-little-sous-chef-010301001) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/dad-s-little-sous-chef/video-612a0004d6f6e09d.webm) · [JSON](./dad-s-little-sous-chef.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/dad-s-little-sous-chef-010301001?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/dad-s-little-sous-chef/video-612a0004d6f6e09d.webm) · [JSON](./dad-s-little-sous-chef.json)
 
 [![Dad's little sous-chef](../assets/previews/dad-s-little-sous-chef.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/dad-s-little-sous-chef/video-612a0004d6f6e09d.webm)
 

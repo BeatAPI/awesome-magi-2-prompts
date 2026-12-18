@@ -1,6 +1,6 @@
 # A yak becomes a clock hand
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-yak-becomes-a-clock-hand-010301012) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-yak-becomes-a-clock-hand/video-39e67c1cea06a8b6.webm) · [JSON](./a-yak-becomes-a-clock-hand.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-yak-becomes-a-clock-hand-010301012?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-yak-becomes-a-clock-hand/video-39e67c1cea06a8b6.webm) · [JSON](./a-yak-becomes-a-clock-hand.json)
 
 [![A yak becomes a clock hand](../assets/previews/a-yak-becomes-a-clock-hand.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-yak-becomes-a-clock-hand/video-39e67c1cea06a8b6.webm)
 

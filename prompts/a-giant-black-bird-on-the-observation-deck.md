@@ -1,6 +1,6 @@
 # A giant black bird on the observation deck
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-giant-black-bird-on-the-observation-deck-010311015) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-giant-black-bird-on-the-observation-deck/video-c4c6be44203fb4ef.webm) · [JSON](./a-giant-black-bird-on-the-observation-deck.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-giant-black-bird-on-the-observation-deck-010311015?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-giant-black-bird-on-the-observation-deck/video-c4c6be44203fb4ef.webm) · [JSON](./a-giant-black-bird-on-the-observation-deck.json)
 
 [![A giant black bird on the observation deck](../assets/previews/a-giant-black-bird-on-the-observation-deck.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-giant-black-bird-on-the-observation-deck/video-c4c6be44203fb4ef.webm)
 

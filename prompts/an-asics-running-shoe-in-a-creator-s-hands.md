@@ -1,6 +1,6 @@
 # An ASICS running shoe in a creator's hands
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/an-asics-running-shoe-in-a-creator-s-hands-010317001) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/an-asics-running-shoe-in-a-creator-s-hands/video-3bbb2f436e24bbfd.webm) · [JSON](./an-asics-running-shoe-in-a-creator-s-hands.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/an-asics-running-shoe-in-a-creator-s-hands-010317001?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/an-asics-running-shoe-in-a-creator-s-hands/video-3bbb2f436e24bbfd.webm) · [JSON](./an-asics-running-shoe-in-a-creator-s-hands.json)
 
 [![An ASICS running shoe in a creator's hands](../assets/previews/an-asics-running-shoe-in-a-creator-s-hands.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/an-asics-running-shoe-in-a-creator-s-hands/video-3bbb2f436e24bbfd.webm)
 

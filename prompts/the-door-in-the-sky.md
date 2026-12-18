@@ -1,6 +1,6 @@
 # The door in the sky
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/the-door-in-the-sky-010311001) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/the-door-in-the-sky/video-0001c52b78e19e24.webm) · [JSON](./the-door-in-the-sky.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/the-door-in-the-sky-010311001?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/the-door-in-the-sky/video-0001c52b78e19e24.webm) · [JSON](./the-door-in-the-sky.json)
 
 [![The door in the sky](../assets/previews/the-door-in-the-sky.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/the-door-in-the-sky/video-0001c52b78e19e24.webm)
 

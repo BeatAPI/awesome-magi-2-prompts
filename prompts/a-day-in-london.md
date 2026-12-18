@@ -1,6 +1,6 @@
 # A day in London
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-day-in-london-010307014) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-day-in-london/video-b14ed67c58e1e6cd.webm) · [JSON](./a-day-in-london.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-day-in-london-010307014?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-day-in-london/video-b14ed67c58e1e6cd.webm) · [JSON](./a-day-in-london.json)
 
 [![A day in London](../assets/previews/a-day-in-london.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-day-in-london/video-b14ed67c58e1e6cd.webm)
 

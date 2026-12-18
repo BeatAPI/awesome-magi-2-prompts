@@ -1,6 +1,6 @@
 # Cinematic action in a dim corridor
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/cinematic-action-in-a-dim-corridor-010302006) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/cinematic-action-in-a-dim-corridor/video-8f54de431fae2ff2.webm) · [JSON](./cinematic-action-in-a-dim-corridor.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/cinematic-action-in-a-dim-corridor-010302006?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/cinematic-action-in-a-dim-corridor/video-8f54de431fae2ff2.webm) · [JSON](./cinematic-action-in-a-dim-corridor.json)
 
 [![Cinematic action in a dim corridor](../assets/previews/cinematic-action-in-a-dim-corridor.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/cinematic-action-in-a-dim-corridor/video-8f54de431fae2ff2.webm)
 

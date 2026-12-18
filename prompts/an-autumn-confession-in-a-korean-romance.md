@@ -1,6 +1,6 @@
 # An autumn confession in a Korean romance
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/an-autumn-confession-in-a-korean-romance-010309002) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/an-autumn-confession-in-a-korean-romance/video-18ea5aa7403c41d4.webm) · [JSON](./an-autumn-confession-in-a-korean-romance.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/an-autumn-confession-in-a-korean-romance-010309002?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/an-autumn-confession-in-a-korean-romance/video-18ea5aa7403c41d4.webm) · [JSON](./an-autumn-confession-in-a-korean-romance.json)
 
 [![An autumn confession in a Korean romance](../assets/previews/an-autumn-confession-in-a-korean-romance.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/an-autumn-confession-in-a-korean-romance/video-18ea5aa7403c41d4.webm)
 

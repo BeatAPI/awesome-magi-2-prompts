@@ -1,6 +1,6 @@
 # The miniature lighthouse keeper
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/the-miniature-lighthouse-keeper-010301014) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/the-miniature-lighthouse-keeper/video-797938e0e0d00b57.webm) · [JSON](./the-miniature-lighthouse-keeper.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/the-miniature-lighthouse-keeper-010301014?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/the-miniature-lighthouse-keeper/video-797938e0e0d00b57.webm) · [JSON](./the-miniature-lighthouse-keeper.json)
 
 [![The miniature lighthouse keeper](../assets/previews/the-miniature-lighthouse-keeper.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/the-miniature-lighthouse-keeper/video-797938e0e0d00b57.webm)
 
