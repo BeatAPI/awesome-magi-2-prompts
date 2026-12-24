@@ -78,7 +78,7 @@ function readme(catalog, sections, language) {
   const browse = gallery(language);
   const api = apiPage(language);
   const pricing = site + '/pricing' + tracking;
-  const docs = 'https://docs.beatapi.io/quick-guide' + tracking;
+  const docs = 'https://beatapi.io/docs/quick-guide' + tracking;
   const generator = site + (zh ? '/zh' : '') + '/generator?model=magi-2&utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts';
   const how = zh ? '如何使用原词' : 'How to use a prompt';
   const credits = zh ? '作者与来源' : 'Credits';

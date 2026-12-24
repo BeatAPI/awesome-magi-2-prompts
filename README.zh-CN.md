@@ -4,7 +4,7 @@
 
 浏览 100 条 Sand.ai **MAGI-2** 实片与作者公开完整提示词，研究对白、环境音效、分镜节奏与参考素材，由 [BeatAPI](https://beatapi.io/zh?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) 整理托管。
 
-**[在线提示词画廊](https://beatapi.io/zh/magi-2-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts)** · **[使用 MAGI-2 API](https://beatapi.io/zh/magi-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts)** · **[价格方案](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts)** · **[API 文档](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts)** · **[English](./README.md)** · **[全部 100 条原词](./prompts/README.md)**
+**[在线提示词画廊](https://beatapi.io/zh/magi-2-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts)** · **[使用 MAGI-2 API](https://beatapi.io/zh/magi-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts)** · **[价格方案](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts)** · **[API 文档](https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts)** · **[English](./README.md)** · **[全部 100 条原词](./prompts/README.md)**
 
 [动作与奇幻 (31)](#action-and-fantasy) · [动画与游戏 (26)](#animation-and-games) · [短片与对白 (20)](#short-films-and-dialogue) · [喜剧 (14)](#comedy) · [广告、时尚与音乐 (9)](#commercials-fashion-and-music) · [完整 JSON](./data/videos.json) · [提交案例](https://github.com/BeatAPI/awesome-magi-2-prompts/issues/new?template=submit-a-case.yml)
 
