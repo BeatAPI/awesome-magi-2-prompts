@@ -1,6 +1,6 @@
 # A desert action sequence in widescreen
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-desert-action-sequence-in-widescreen-010304003?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-desert-action-sequence-in-widescreen/video-08ddf2c4064ef191.webm) · [JSON](./a-desert-action-sequence-in-widescreen.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-desert-action-sequence-in-widescreen-010304003?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-desert-action-sequence-in-widescreen/video-08ddf2c4064ef191.webm) · [JSON](./a-desert-action-sequence-in-widescreen.json)
 
 [![A desert action sequence in widescreen](../assets/previews/a-desert-action-sequence-in-widescreen.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-desert-action-sequence-in-widescreen/video-08ddf2c4064ef191.webm)
 

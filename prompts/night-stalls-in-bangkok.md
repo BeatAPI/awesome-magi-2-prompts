@@ -1,6 +1,6 @@
 # Night stalls in Bangkok
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/night-stalls-in-bangkok-010302003?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/night-stalls-in-bangkok/video-6762bedf93232620.webm) · [JSON](./night-stalls-in-bangkok.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/night-stalls-in-bangkok-010302003?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/night-stalls-in-bangkok/video-6762bedf93232620.webm) · [JSON](./night-stalls-in-bangkok.json)
 
 [![Night stalls in Bangkok](../assets/previews/night-stalls-in-bangkok.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/night-stalls-in-bangkok/video-6762bedf93232620.webm)
 

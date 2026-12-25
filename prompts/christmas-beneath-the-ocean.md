@@ -1,6 +1,6 @@
 # Christmas beneath the ocean
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/christmas-beneath-the-ocean-010311017?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-beneath-the-ocean/video-1646fcd7ac24c4a7.webm) · [JSON](./christmas-beneath-the-ocean.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/christmas-beneath-the-ocean-010311017?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-beneath-the-ocean/video-1646fcd7ac24c4a7.webm) · [JSON](./christmas-beneath-the-ocean.json)
 
 [![Christmas beneath the ocean](../assets/previews/christmas-beneath-the-ocean.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-beneath-the-ocean/video-1646fcd7ac24c4a7.webm)
 

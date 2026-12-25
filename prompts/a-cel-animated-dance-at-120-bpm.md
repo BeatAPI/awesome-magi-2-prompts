@@ -1,6 +1,6 @@
 # A cel-animated dance at 120 BPM
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-cel-animated-dance-at-120-bpm-010315001?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-cel-animated-dance-at-120-bpm/video-5491047b51d55d12.webm) · [JSON](./a-cel-animated-dance-at-120-bpm.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-cel-animated-dance-at-120-bpm-010315001?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-cel-animated-dance-at-120-bpm/video-5491047b51d55d12.webm) · [JSON](./a-cel-animated-dance-at-120-bpm.json)
 
 [![A cel-animated dance at 120 BPM](../assets/previews/a-cel-animated-dance-at-120-bpm.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-cel-animated-dance-at-120-bpm/video-5491047b51d55d12.webm)
 

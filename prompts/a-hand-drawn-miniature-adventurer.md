@@ -1,6 +1,6 @@
 # A hand-drawn miniature adventurer
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-hand-drawn-miniature-adventurer-010302008?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-hand-drawn-miniature-adventurer/video-8aed92c414134ac6.webm) · [JSON](./a-hand-drawn-miniature-adventurer.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-hand-drawn-miniature-adventurer-010302008?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-hand-drawn-miniature-adventurer/video-8aed92c414134ac6.webm) · [JSON](./a-hand-drawn-miniature-adventurer.json)
 
 [![A hand-drawn miniature adventurer](../assets/previews/a-hand-drawn-miniature-adventurer.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-hand-drawn-miniature-adventurer/video-8aed92c414134ac6.webm)
 

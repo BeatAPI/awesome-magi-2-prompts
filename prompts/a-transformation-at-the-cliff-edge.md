@@ -1,6 +1,6 @@
 # A transformation at the cliff edge
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-transformation-at-the-cliff-edge-010311018?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-transformation-at-the-cliff-edge/video-653e22dbd128b12b.webm) · [JSON](./a-transformation-at-the-cliff-edge.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-transformation-at-the-cliff-edge-010311018?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-transformation-at-the-cliff-edge/video-653e22dbd128b12b.webm) · [JSON](./a-transformation-at-the-cliff-edge.json)
 
 [![A transformation at the cliff edge](../assets/previews/a-transformation-at-the-cliff-edge.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-transformation-at-the-cliff-edge/video-653e22dbd128b12b.webm)
 

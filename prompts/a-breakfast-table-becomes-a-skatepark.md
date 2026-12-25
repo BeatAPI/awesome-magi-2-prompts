@@ -1,6 +1,6 @@
 # A breakfast table becomes a skatepark
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-breakfast-table-becomes-a-skatepark-010301006?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-breakfast-table-becomes-a-skatepark/video-7b30803c8fea2534.webm) · [JSON](./a-breakfast-table-becomes-a-skatepark.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-breakfast-table-becomes-a-skatepark-010301006?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-breakfast-table-becomes-a-skatepark/video-7b30803c8fea2534.webm) · [JSON](./a-breakfast-table-becomes-a-skatepark.json)
 
 [![A breakfast table becomes a skatepark](../assets/previews/a-breakfast-table-becomes-a-skatepark.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-breakfast-table-becomes-a-skatepark/video-7b30803c8fea2534.webm)
 

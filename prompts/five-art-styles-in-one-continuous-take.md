@@ -1,6 +1,6 @@
 # Five art styles in one continuous take
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/five-art-styles-in-one-continuous-take-010311002?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/five-art-styles-in-one-continuous-take/video-7479465fc87c8886.webm) · [JSON](./five-art-styles-in-one-continuous-take.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/five-art-styles-in-one-continuous-take-010311002?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/five-art-styles-in-one-continuous-take/video-7479465fc87c8886.webm) · [JSON](./five-art-styles-in-one-continuous-take.json)
 
 [![Five art styles in one continuous take](../assets/previews/five-art-styles-in-one-continuous-take.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/five-art-styles-in-one-continuous-take/video-7479465fc87c8886.webm)
 

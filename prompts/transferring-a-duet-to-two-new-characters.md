@@ -1,6 +1,6 @@
 # Transferring a duet to two new characters
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/transferring-a-duet-to-two-new-characters-010308001?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/transferring-a-duet-to-two-new-characters/video-9dbfb6c0e2a87858.webm) · [JSON](./transferring-a-duet-to-two-new-characters.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/transferring-a-duet-to-two-new-characters-010308001?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/transferring-a-duet-to-two-new-characters/video-9dbfb6c0e2a87858.webm) · [JSON](./transferring-a-duet-to-two-new-characters.json)
 
 [![Transferring a duet to two new characters](../assets/previews/transferring-a-duet-to-two-new-characters.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/transferring-a-duet-to-two-new-characters/video-9dbfb6c0e2a87858.webm)
 

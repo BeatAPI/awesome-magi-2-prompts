@@ -1,6 +1,6 @@
 # The turkey negotiates at Thanksgiving
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/the-turkey-negotiates-at-thanksgiving-010307013?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/the-turkey-negotiates-at-thanksgiving/video-47106d8edc7ddf82.webm) · [JSON](./the-turkey-negotiates-at-thanksgiving.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/the-turkey-negotiates-at-thanksgiving-010307013?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/the-turkey-negotiates-at-thanksgiving/video-47106d8edc7ddf82.webm) · [JSON](./the-turkey-negotiates-at-thanksgiving.json)
 
 [![The turkey negotiates at Thanksgiving](../assets/previews/the-turkey-negotiates-at-thanksgiving.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/the-turkey-negotiates-at-thanksgiving/video-47106d8edc7ddf82.webm)
 

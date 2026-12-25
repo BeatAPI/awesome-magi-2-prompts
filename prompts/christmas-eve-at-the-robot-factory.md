@@ -1,6 +1,6 @@
 # Christmas Eve at the robot factory
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/christmas-eve-at-the-robot-factory-010301015?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-eve-at-the-robot-factory/video-059e8a05ae5cff38.webm) · [JSON](./christmas-eve-at-the-robot-factory.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/christmas-eve-at-the-robot-factory-010301015?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-eve-at-the-robot-factory/video-059e8a05ae5cff38.webm) · [JSON](./christmas-eve-at-the-robot-factory.json)
 
 [![Christmas Eve at the robot factory](../assets/previews/christmas-eve-at-the-robot-factory.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/christmas-eve-at-the-robot-factory/video-059e8a05ae5cff38.webm)
 

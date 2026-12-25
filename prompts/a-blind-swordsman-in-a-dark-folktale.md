@@ -1,6 +1,6 @@
 # A blind swordsman in a dark folktale
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-blind-swordsman-in-a-dark-folktale-010302005?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-blind-swordsman-in-a-dark-folktale/video-f802a89dc3b95d4d.webm) · [JSON](./a-blind-swordsman-in-a-dark-folktale.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-blind-swordsman-in-a-dark-folktale-010302005?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-blind-swordsman-in-a-dark-folktale/video-f802a89dc3b95d4d.webm) · [JSON](./a-blind-swordsman-in-a-dark-folktale.json)
 
 [![A blind swordsman in a dark folktale](../assets/previews/a-blind-swordsman-in-a-dark-folktale.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-blind-swordsman-in-a-dark-folktale/video-f802a89dc3b95d4d.webm)
 

@@ -11,7 +11,7 @@ const groups = [
 ];
 
 const site = 'https://beatapi.io';
-const tracking = '?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts';
+const tracking = '?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts';
 const issue = 'https://github.com/BeatAPI/awesome-magi-2-prompts/issues/new?template=submit-a-case.yml';
 
 function gallery(language) {
@@ -79,7 +79,7 @@ function readme(catalog, sections, language) {
   const api = apiPage(language);
   const pricing = site + '/pricing' + tracking;
   const docs = 'https://beatapi.io/docs/quick-guide' + tracking;
-  const generator = site + (zh ? '/zh' : '') + '/generator?model=magi-2&utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts';
+  const generator = site + (zh ? '/zh' : '') + '/generator?model=magi-2&utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts';
   const how = zh ? '如何使用原词' : 'How to use a prompt';
   const credits = zh ? '作者与来源' : 'Credits';
 

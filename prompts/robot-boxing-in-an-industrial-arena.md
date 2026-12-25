@@ -1,6 +1,6 @@
 # Robot boxing in an industrial arena
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/robot-boxing-in-an-industrial-arena-010304005?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/robot-boxing-in-an-industrial-arena/video-60842de90fbe8040.webm) · [JSON](./robot-boxing-in-an-industrial-arena.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/robot-boxing-in-an-industrial-arena-010304005?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/robot-boxing-in-an-industrial-arena/video-60842de90fbe8040.webm) · [JSON](./robot-boxing-in-an-industrial-arena.json)
 
 [![Robot boxing in an industrial arena](../assets/previews/robot-boxing-in-an-industrial-arena.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/robot-boxing-in-an-industrial-arena/video-60842de90fbe8040.webm)
 

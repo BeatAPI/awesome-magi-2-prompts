@@ -1,6 +1,6 @@
 # A racing final decided in milliseconds
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-racing-final-decided-in-milliseconds-010304009?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-racing-final-decided-in-milliseconds/video-1843ca80f089d2c7.webm) · [JSON](./a-racing-final-decided-in-milliseconds.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-racing-final-decided-in-milliseconds-010304009?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-racing-final-decided-in-milliseconds/video-1843ca80f089d2c7.webm) · [JSON](./a-racing-final-decided-in-milliseconds.json)
 
 [![A racing final decided in milliseconds](../assets/previews/a-racing-final-decided-in-milliseconds.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-racing-final-decided-in-milliseconds/video-1843ca80f089d2c7.webm)
 

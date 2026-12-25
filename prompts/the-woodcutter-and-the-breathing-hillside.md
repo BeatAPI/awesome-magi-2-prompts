@@ -1,6 +1,6 @@
 # The woodcutter and the breathing hillside
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/the-woodcutter-and-the-breathing-hillside-010311010?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/the-woodcutter-and-the-breathing-hillside/video-084f05ecac73b10c.webm) · [JSON](./the-woodcutter-and-the-breathing-hillside.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/the-woodcutter-and-the-breathing-hillside-010311010?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/the-woodcutter-and-the-breathing-hillside/video-084f05ecac73b10c.webm) · [JSON](./the-woodcutter-and-the-breathing-hillside.json)
 
 [![The woodcutter and the breathing hillside](../assets/previews/the-woodcutter-and-the-breathing-hillside.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/the-woodcutter-and-the-breathing-hillside/video-084f05ecac73b10c.webm)
 

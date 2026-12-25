@@ -1,6 +1,6 @@
 # A waiter serves dinner in zero gravity
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-waiter-serves-dinner-in-zero-gravity-010307002?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-waiter-serves-dinner-in-zero-gravity/video-66876884752564ae.webm) · [JSON](./a-waiter-serves-dinner-in-zero-gravity.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-waiter-serves-dinner-in-zero-gravity-010307002?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-waiter-serves-dinner-in-zero-gravity/video-66876884752564ae.webm) · [JSON](./a-waiter-serves-dinner-in-zero-gravity.json)
 
 [![A waiter serves dinner in zero gravity](../assets/previews/a-waiter-serves-dinner-in-zero-gravity.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-waiter-serves-dinner-in-zero-gravity/video-66876884752564ae.webm)
 

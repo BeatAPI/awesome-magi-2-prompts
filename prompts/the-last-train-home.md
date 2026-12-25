@@ -1,6 +1,6 @@
 # The last train home
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/the-last-train-home-010313003?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/the-last-train-home/video-bdeaafbd0dac691c.webm) · [JSON](./the-last-train-home.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/the-last-train-home-010313003?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/the-last-train-home/video-bdeaafbd0dac691c.webm) · [JSON](./the-last-train-home.json)
 
 [![The last train home](../assets/previews/the-last-train-home.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/the-last-train-home/video-bdeaafbd0dac691c.webm)
 

@@ -1,6 +1,6 @@
 # Thanksgiving dinner on the runway
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/thanksgiving-dinner-on-the-runway-010322003?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-dinner-on-the-runway/video-ffce540c6d60c8a4.webm) · [JSON](./thanksgiving-dinner-on-the-runway.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/thanksgiving-dinner-on-the-runway-010322003?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-dinner-on-the-runway/video-ffce540c6d60c8a4.webm) · [JSON](./thanksgiving-dinner-on-the-runway.json)
 
 [![Thanksgiving dinner on the runway](../assets/previews/thanksgiving-dinner-on-the-runway.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-dinner-on-the-runway/video-ffce540c6d60c8a4.webm)
 

@@ -1,6 +1,6 @@
 # A pink basketball rolls through Hong Kong
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-pink-basketball-rolls-through-hong-kong-010301016?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-pink-basketball-rolls-through-hong-kong/video-15557505643e0224.webm) · [JSON](./a-pink-basketball-rolls-through-hong-kong.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-pink-basketball-rolls-through-hong-kong-010301016?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-pink-basketball-rolls-through-hong-kong/video-15557505643e0224.webm) · [JSON](./a-pink-basketball-rolls-through-hong-kong.json)
 
 [![A pink basketball rolls through Hong Kong](../assets/previews/a-pink-basketball-rolls-through-hong-kong.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-pink-basketball-rolls-through-hong-kong/video-15557505643e0224.webm)
 

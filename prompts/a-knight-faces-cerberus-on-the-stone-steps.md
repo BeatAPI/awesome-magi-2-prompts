@@ -1,6 +1,6 @@
 # A knight faces Cerberus on the stone steps
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-knight-faces-cerberus-on-the-stone-steps-010311008?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-knight-faces-cerberus-on-the-stone-steps/video-9acbd09d8e98efc5.webm) · [JSON](./a-knight-faces-cerberus-on-the-stone-steps.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-knight-faces-cerberus-on-the-stone-steps-010311008?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-knight-faces-cerberus-on-the-stone-steps/video-9acbd09d8e98efc5.webm) · [JSON](./a-knight-faces-cerberus-on-the-stone-steps.json)
 
 [![A knight faces Cerberus on the stone steps](../assets/previews/a-knight-faces-cerberus-on-the-stone-steps.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-knight-faces-cerberus-on-the-stone-steps/video-9acbd09d8e98efc5.webm)
 

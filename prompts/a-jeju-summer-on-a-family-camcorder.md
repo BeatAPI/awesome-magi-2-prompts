@@ -1,6 +1,6 @@
 # A Jeju summer on a family camcorder
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-jeju-summer-on-a-family-camcorder-010321001?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-jeju-summer-on-a-family-camcorder/video-041a8c4c6d662dc9.webm) · [JSON](./a-jeju-summer-on-a-family-camcorder.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-jeju-summer-on-a-family-camcorder-010321001?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-jeju-summer-on-a-family-camcorder/video-041a8c4c6d662dc9.webm) · [JSON](./a-jeju-summer-on-a-family-camcorder.json)
 
 [![A Jeju summer on a family camcorder](../assets/previews/a-jeju-summer-on-a-family-camcorder.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-jeju-summer-on-a-family-camcorder/video-041a8c4c6d662dc9.webm)
 

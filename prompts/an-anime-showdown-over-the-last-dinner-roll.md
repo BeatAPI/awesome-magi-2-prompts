@@ -1,6 +1,6 @@
 # An anime showdown over the last dinner roll
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/an-anime-showdown-over-the-last-dinner-roll-010302004?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/an-anime-showdown-over-the-last-dinner-roll/video-04c6aa1647810f90.webm) · [JSON](./an-anime-showdown-over-the-last-dinner-roll.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/an-anime-showdown-over-the-last-dinner-roll-010302004?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/an-anime-showdown-over-the-last-dinner-roll/video-04c6aa1647810f90.webm) · [JSON](./an-anime-showdown-over-the-last-dinner-roll.json)
 
 [![An anime showdown over the last dinner roll](../assets/previews/an-anime-showdown-over-the-last-dinner-roll.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/an-anime-showdown-over-the-last-dinner-roll/video-04c6aa1647810f90.webm)
 

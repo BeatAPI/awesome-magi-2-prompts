@@ -1,6 +1,6 @@
 # The wooden faerie queen at dawn
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/the-wooden-faerie-queen-at-dawn-010311003?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/the-wooden-faerie-queen-at-dawn/video-f6b8ecd15a987a97.webm) · [JSON](./the-wooden-faerie-queen-at-dawn.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/the-wooden-faerie-queen-at-dawn-010311003?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/the-wooden-faerie-queen-at-dawn/video-f6b8ecd15a987a97.webm) · [JSON](./the-wooden-faerie-queen-at-dawn.json)
 
 [![The wooden faerie queen at dawn](../assets/previews/the-wooden-faerie-queen-at-dawn.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/the-wooden-faerie-queen-at-dawn/video-f6b8ecd15a987a97.webm)
 
