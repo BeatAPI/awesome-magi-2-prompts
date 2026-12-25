@@ -1,6 +1,6 @@
 # A late-night conversation at home
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-late-night-conversation-at-home-010309004?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-late-night-conversation-at-home/video-c2148d5dd530ce32.webm) · [JSON](./a-late-night-conversation-at-home.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-late-night-conversation-at-home-010309004?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-late-night-conversation-at-home/video-c2148d5dd530ce32.webm) · [JSON](./a-late-night-conversation-at-home.json)
 
 [![A late-night conversation at home](../assets/previews/a-late-night-conversation-at-home.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-late-night-conversation-at-home/video-c2148d5dd530ce32.webm)
 

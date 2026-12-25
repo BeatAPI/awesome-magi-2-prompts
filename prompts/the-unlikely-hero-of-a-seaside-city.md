@@ -1,6 +1,6 @@
 # The unlikely hero of a seaside city
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/the-unlikely-hero-of-a-seaside-city-010301007?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/the-unlikely-hero-of-a-seaside-city/video-703acaba5e6d830d.webm) · [JSON](./the-unlikely-hero-of-a-seaside-city.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/the-unlikely-hero-of-a-seaside-city-010301007?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/the-unlikely-hero-of-a-seaside-city/video-703acaba5e6d830d.webm) · [JSON](./the-unlikely-hero-of-a-seaside-city.json)
 
 [![The unlikely hero of a seaside city](../assets/previews/the-unlikely-hero-of-a-seaside-city.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/the-unlikely-hero-of-a-seaside-city/video-703acaba5e6d830d.webm)
 

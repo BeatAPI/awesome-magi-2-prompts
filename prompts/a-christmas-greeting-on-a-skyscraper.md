@@ -1,6 +1,6 @@
 # A Christmas greeting on a skyscraper
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-christmas-greeting-on-a-skyscraper-010305010?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-christmas-greeting-on-a-skyscraper/video-940f2e73e89fa855.webm) · [JSON](./a-christmas-greeting-on-a-skyscraper.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-christmas-greeting-on-a-skyscraper-010305010?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-christmas-greeting-on-a-skyscraper/video-940f2e73e89fa855.webm) · [JSON](./a-christmas-greeting-on-a-skyscraper.json)
 
 [![A Christmas greeting on a skyscraper](../assets/previews/a-christmas-greeting-on-a-skyscraper.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-christmas-greeting-on-a-skyscraper/video-940f2e73e89fa855.webm)
 

@@ -1,6 +1,6 @@
 # The gears inside a countryside castle
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/the-gears-inside-a-countryside-castle-010311007?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/the-gears-inside-a-countryside-castle/video-cd6c7f5455cec241.webm) · [JSON](./the-gears-inside-a-countryside-castle.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/the-gears-inside-a-countryside-castle-010311007?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/the-gears-inside-a-countryside-castle/video-cd6c7f5455cec241.webm) · [JSON](./the-gears-inside-a-countryside-castle.json)
 
 [![The gears inside a countryside castle](../assets/previews/the-gears-inside-a-countryside-castle.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/the-gears-inside-a-countryside-castle/video-cd6c7f5455cec241.webm)
 

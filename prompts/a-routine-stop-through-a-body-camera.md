@@ -1,6 +1,6 @@
 # A routine stop through a body camera
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-routine-stop-through-a-body-camera-010307007?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-routine-stop-through-a-body-camera/video-b5c79d96e9610766.webm) · [JSON](./a-routine-stop-through-a-body-camera.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-routine-stop-through-a-body-camera-010307007?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-routine-stop-through-a-body-camera/video-b5c79d96e9610766.webm) · [JSON](./a-routine-stop-through-a-body-camera.json)
 
 [![A routine stop through a body camera](../assets/previews/a-routine-stop-through-a-body-camera.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-routine-stop-through-a-body-camera/video-b5c79d96e9610766.webm)
 

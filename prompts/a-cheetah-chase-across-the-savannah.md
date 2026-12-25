@@ -1,6 +1,6 @@
 # A cheetah chase across the savannah
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-cheetah-chase-across-the-savannah-010304002?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-cheetah-chase-across-the-savannah/video-8be74a813a1f619e.webm) · [JSON](./a-cheetah-chase-across-the-savannah.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-cheetah-chase-across-the-savannah-010304002?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-cheetah-chase-across-the-savannah/video-8be74a813a1f619e.webm) · [JSON](./a-cheetah-chase-across-the-savannah.json)
 
 [![A cheetah chase across the savannah](../assets/previews/a-cheetah-chase-across-the-savannah.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-cheetah-chase-across-the-savannah/video-8be74a813a1f619e.webm)
 

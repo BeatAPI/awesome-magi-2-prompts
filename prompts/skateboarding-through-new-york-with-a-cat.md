@@ -1,6 +1,6 @@
 # Skateboarding through New York with a cat
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/skateboarding-through-new-york-with-a-cat-010302001?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/skateboarding-through-new-york-with-a-cat/video-63ddcdaf092f6e62.webm) · [JSON](./skateboarding-through-new-york-with-a-cat.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/skateboarding-through-new-york-with-a-cat-010302001?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/skateboarding-through-new-york-with-a-cat/video-63ddcdaf092f6e62.webm) · [JSON](./skateboarding-through-new-york-with-a-cat.json)
 
 [![Skateboarding through New York with a cat](../assets/previews/skateboarding-through-new-york-with-a-cat.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/skateboarding-through-new-york-with-a-cat/video-63ddcdaf092f6e62.webm)
 

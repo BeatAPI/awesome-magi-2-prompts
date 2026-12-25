@@ -1,6 +1,6 @@
 # A silver-haired runner in hand-drawn animation
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-silver-haired-runner-in-hand-drawn-animation-010302009?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-silver-haired-runner-in-hand-drawn-animation/video-45a628d76f2e6947.webm) · [JSON](./a-silver-haired-runner-in-hand-drawn-animation.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-silver-haired-runner-in-hand-drawn-animation-010302009?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-silver-haired-runner-in-hand-drawn-animation/video-45a628d76f2e6947.webm) · [JSON](./a-silver-haired-runner-in-hand-drawn-animation.json)
 
 [![A silver-haired runner in hand-drawn animation](../assets/previews/a-silver-haired-runner-in-hand-drawn-animation.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-silver-haired-runner-in-hand-drawn-animation/video-45a628d76f2e6947.webm)
 

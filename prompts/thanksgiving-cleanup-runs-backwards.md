@@ -1,6 +1,6 @@
 # Thanksgiving cleanup runs backwards
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/thanksgiving-cleanup-runs-backwards-010307004?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-cleanup-runs-backwards/video-5d273ac75a655523.webm) · [JSON](./thanksgiving-cleanup-runs-backwards.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/thanksgiving-cleanup-runs-backwards-010307004?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-cleanup-runs-backwards/video-5d273ac75a655523.webm) · [JSON](./thanksgiving-cleanup-runs-backwards.json)
 
 [![Thanksgiving cleanup runs backwards](../assets/previews/thanksgiving-cleanup-runs-backwards.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-cleanup-runs-backwards/video-5d273ac75a655523.webm)
 

@@ -1,6 +1,6 @@
 # The thirteenth floor chooses you
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/the-thirteenth-floor-chooses-you-010313004?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/the-thirteenth-floor-chooses-you/video-e806cd749d44ca8f.webm) · [JSON](./the-thirteenth-floor-chooses-you.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/the-thirteenth-floor-chooses-you-010313004?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/the-thirteenth-floor-chooses-you/video-e806cd749d44ca8f.webm) · [JSON](./the-thirteenth-floor-chooses-you.json)
 
 [![The thirteenth floor chooses you](../assets/previews/the-thirteenth-floor-chooses-you.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/the-thirteenth-floor-chooses-you/video-e806cd749d44ca8f.webm)
 

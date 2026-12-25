@@ -1,6 +1,6 @@
 # A swordswoman pours wine in disguise
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-swordswoman-pours-wine-in-disguise-010305008?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-swordswoman-pours-wine-in-disguise/video-ed26a17645149b5a.webm) · [JSON](./a-swordswoman-pours-wine-in-disguise.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-swordswoman-pours-wine-in-disguise-010305008?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-swordswoman-pours-wine-in-disguise/video-ed26a17645149b5a.webm) · [JSON](./a-swordswoman-pours-wine-in-disguise.json)
 
 [![A swordswoman pours wine in disguise](../assets/previews/a-swordswoman-pours-wine-in-disguise.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-swordswoman-pours-wine-in-disguise/video-ed26a17645149b5a.webm)
 

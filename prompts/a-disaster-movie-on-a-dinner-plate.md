@@ -1,6 +1,6 @@
 # A disaster movie on a dinner plate
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-disaster-movie-on-a-dinner-plate-010307011?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-disaster-movie-on-a-dinner-plate/video-9b1d2a4046617910.webm) · [JSON](./a-disaster-movie-on-a-dinner-plate.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-disaster-movie-on-a-dinner-plate-010307011?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-disaster-movie-on-a-dinner-plate/video-9b1d2a4046617910.webm) · [JSON](./a-disaster-movie-on-a-dinner-plate.json)
 
 [![A disaster movie on a dinner plate](../assets/previews/a-disaster-movie-on-a-dinner-plate.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-disaster-movie-on-a-dinner-plate/video-9b1d2a4046617910.webm)
 

@@ -1,6 +1,6 @@
 # A missing shoe at the bottom of the well
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-missing-shoe-at-the-bottom-of-the-well-010313001?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-missing-shoe-at-the-bottom-of-the-well/video-23b26732b842c05c.webm) · [JSON](./a-missing-shoe-at-the-bottom-of-the-well.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-missing-shoe-at-the-bottom-of-the-well-010313001?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-missing-shoe-at-the-bottom-of-the-well/video-23b26732b842c05c.webm) · [JSON](./a-missing-shoe-at-the-bottom-of-the-well.json)
 
 [![A missing shoe at the bottom of the well](../assets/previews/a-missing-shoe-at-the-bottom-of-the-well.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-missing-shoe-at-the-bottom-of-the-well/video-23b26732b842c05c.webm)
 

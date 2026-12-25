@@ -1,6 +1,6 @@
 # Two coffees and a folded boarding pass
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/two-coffees-and-a-folded-boarding-pass-010309001?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/two-coffees-and-a-folded-boarding-pass/video-9c7e0bae1f1891ee.webm) · [JSON](./two-coffees-and-a-folded-boarding-pass.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/two-coffees-and-a-folded-boarding-pass-010309001?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/two-coffees-and-a-folded-boarding-pass/video-9c7e0bae1f1891ee.webm) · [JSON](./two-coffees-and-a-folded-boarding-pass.json)
 
 [![Two coffees and a folded boarding pass](../assets/previews/two-coffees-and-a-folded-boarding-pass.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/two-coffees-and-a-folded-boarding-pass/video-9c7e0bae1f1891ee.webm)
 

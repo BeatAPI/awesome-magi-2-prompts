@@ -1,6 +1,6 @@
 # Purple thunder on the battlefield
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/purple-thunder-on-the-battlefield-010311004?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/purple-thunder-on-the-battlefield/video-53d5c5f84022a350.webm) · [JSON](./purple-thunder-on-the-battlefield.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/purple-thunder-on-the-battlefield-010311004?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/purple-thunder-on-the-battlefield/video-53d5c5f84022a350.webm) · [JSON](./purple-thunder-on-the-battlefield.json)
 
 [![Purple thunder on the battlefield](../assets/previews/purple-thunder-on-the-battlefield.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/purple-thunder-on-the-battlefield/video-53d5c5f84022a350.webm)
 

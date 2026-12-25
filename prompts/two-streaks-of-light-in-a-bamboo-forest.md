@@ -1,6 +1,6 @@
 # Two streaks of light in a bamboo forest
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/two-streaks-of-light-in-a-bamboo-forest-010311012?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/two-streaks-of-light-in-a-bamboo-forest/video-c067a8c34baa3921.webm) · [JSON](./two-streaks-of-light-in-a-bamboo-forest.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/two-streaks-of-light-in-a-bamboo-forest-010311012?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/two-streaks-of-light-in-a-bamboo-forest/video-c067a8c34baa3921.webm) · [JSON](./two-streaks-of-light-in-a-bamboo-forest.json)
 
 [![Two streaks of light in a bamboo forest](../assets/previews/two-streaks-of-light-in-a-bamboo-forest.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/two-streaks-of-light-in-a-bamboo-forest/video-c067a8c34baa3921.webm)
 

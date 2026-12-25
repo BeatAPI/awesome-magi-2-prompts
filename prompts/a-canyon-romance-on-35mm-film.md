@@ -1,6 +1,6 @@
 # A canyon romance on 35mm film
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-canyon-romance-on-35mm-film-010305007?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-canyon-romance-on-35mm-film/video-c7aef2aeac0a2928.webm) · [JSON](./a-canyon-romance-on-35mm-film.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-canyon-romance-on-35mm-film-010305007?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-canyon-romance-on-35mm-film/video-c7aef2aeac0a2928.webm) · [JSON](./a-canyon-romance-on-35mm-film.json)
 
 [![A canyon romance on 35mm film](../assets/previews/a-canyon-romance-on-35mm-film.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-canyon-romance-on-35mm-film/video-c7aef2aeac0a2928.webm)
 

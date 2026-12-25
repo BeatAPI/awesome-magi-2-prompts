@@ -1,6 +1,6 @@
 # Three brothers meet a drunken master
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/three-brothers-meet-a-drunken-master-010307010?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/three-brothers-meet-a-drunken-master/video-f7971c7a981b6e76.webm) · [JSON](./three-brothers-meet-a-drunken-master.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/three-brothers-meet-a-drunken-master-010307010?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/three-brothers-meet-a-drunken-master/video-f7971c7a981b6e76.webm) · [JSON](./three-brothers-meet-a-drunken-master.json)
 
 [![Three brothers meet a drunken master](../assets/previews/three-brothers-meet-a-drunken-master.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/three-brothers-meet-a-drunken-master/video-f7971c7a981b6e76.webm)
 

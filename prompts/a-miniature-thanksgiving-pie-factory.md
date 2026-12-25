@@ -1,6 +1,6 @@
 # A miniature Thanksgiving pie factory
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-miniature-thanksgiving-pie-factory-010301009?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-miniature-thanksgiving-pie-factory/video-6ce47e71524b26d4.webm) · [JSON](./a-miniature-thanksgiving-pie-factory.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-miniature-thanksgiving-pie-factory-010301009?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-miniature-thanksgiving-pie-factory/video-6ce47e71524b26d4.webm) · [JSON](./a-miniature-thanksgiving-pie-factory.json)
 
 [![A miniature Thanksgiving pie factory](../assets/previews/a-miniature-thanksgiving-pie-factory.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-miniature-thanksgiving-pie-factory/video-6ce47e71524b26d4.webm)
 

@@ -1,6 +1,6 @@
 # From a night schoolyard to a sunset wedding
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/from-a-night-schoolyard-to-a-sunset-wedding-010305001?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/from-a-night-schoolyard-to-a-sunset-wedding/video-4da856feb3519479.webm) · [JSON](./from-a-night-schoolyard-to-a-sunset-wedding.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/from-a-night-schoolyard-to-a-sunset-wedding-010305001?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/from-a-night-schoolyard-to-a-sunset-wedding/video-4da856feb3519479.webm) · [JSON](./from-a-night-schoolyard-to-a-sunset-wedding.json)
 
 [![From a night schoolyard to a sunset wedding](../assets/previews/from-a-night-schoolyard-to-a-sunset-wedding.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/from-a-night-schoolyard-to-a-sunset-wedding/video-4da856feb3519479.webm)
 

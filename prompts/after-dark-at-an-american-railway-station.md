@@ -1,6 +1,6 @@
 # After dark at an American railway station
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/after-dark-at-an-american-railway-station-010313002?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/after-dark-at-an-american-railway-station/video-b536d215adef78af.webm) · [JSON](./after-dark-at-an-american-railway-station.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/after-dark-at-an-american-railway-station-010313002?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/after-dark-at-an-american-railway-station/video-b536d215adef78af.webm) · [JSON](./after-dark-at-an-american-railway-station.json)
 
 [![After dark at an American railway station](../assets/previews/after-dark-at-an-american-railway-station.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/after-dark-at-an-american-railway-station/video-b536d215adef78af.webm)
 

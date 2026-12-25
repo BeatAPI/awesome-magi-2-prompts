@@ -1,6 +1,6 @@
 # A schoolgirl's telekinetic outburst
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-schoolgirl-s-telekinetic-outburst-010311005?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-schoolgirl-s-telekinetic-outburst/video-8f30a3ad82f13415.webm) · [JSON](./a-schoolgirl-s-telekinetic-outburst.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-schoolgirl-s-telekinetic-outburst-010311005?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-schoolgirl-s-telekinetic-outburst/video-8f30a3ad82f13415.webm) · [JSON](./a-schoolgirl-s-telekinetic-outburst.json)
 
 [![A schoolgirl's telekinetic outburst](../assets/previews/a-schoolgirl-s-telekinetic-outburst.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-schoolgirl-s-telekinetic-outburst/video-8f30a3ad82f13415.webm)
 

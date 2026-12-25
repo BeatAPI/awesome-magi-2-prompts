@@ -1,6 +1,6 @@
 # An afternoon at a Japanese school baseball field
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/an-afternoon-at-a-japanese-school-baseball-field-010305009?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/an-afternoon-at-a-japanese-school-baseball-field/video-ff1668037585426c.webm) · [JSON](./an-afternoon-at-a-japanese-school-baseball-field.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/an-afternoon-at-a-japanese-school-baseball-field-010305009?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/an-afternoon-at-a-japanese-school-baseball-field/video-ff1668037585426c.webm) · [JSON](./an-afternoon-at-a-japanese-school-baseball-field.json)
 
 [![An afternoon at a Japanese school baseball field](../assets/previews/an-afternoon-at-a-japanese-school-baseball-field.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/an-afternoon-at-a-japanese-school-baseball-field/video-ff1668037585426c.webm)
 

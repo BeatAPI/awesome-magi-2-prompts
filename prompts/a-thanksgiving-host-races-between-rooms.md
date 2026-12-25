@@ -1,6 +1,6 @@
 # A Thanksgiving host races between rooms
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-thanksgiving-host-races-between-rooms-010307005?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-thanksgiving-host-races-between-rooms/video-d0e0fc1899a30ca9.webm) · [JSON](./a-thanksgiving-host-races-between-rooms.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-thanksgiving-host-races-between-rooms-010307005?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-thanksgiving-host-races-between-rooms/video-d0e0fc1899a30ca9.webm) · [JSON](./a-thanksgiving-host-races-between-rooms.json)
 
 [![A Thanksgiving host races between rooms](../assets/previews/a-thanksgiving-host-races-between-rooms.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-thanksgiving-host-races-between-rooms/video-d0e0fc1899a30ca9.webm)
 

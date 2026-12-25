@@ -1,6 +1,6 @@
 # A quiet cup of noodles in anime
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-quiet-cup-of-noodles-in-anime-010302007?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-quiet-cup-of-noodles-in-anime/video-12940c144831a0e4.webm) · [JSON](./a-quiet-cup-of-noodles-in-anime.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/a-quiet-cup-of-noodles-in-anime-010302007?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/a-quiet-cup-of-noodles-in-anime/video-12940c144831a0e4.webm) · [JSON](./a-quiet-cup-of-noodles-in-anime.json)
 
 [![A quiet cup of noodles in anime](../assets/previews/a-quiet-cup-of-noodles-in-anime.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/a-quiet-cup-of-noodles-in-anime/video-12940c144831a0e4.webm)
 

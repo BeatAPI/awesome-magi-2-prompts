@@ -1,6 +1,6 @@
 # Thanksgiving dinner with sports commentary
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/thanksgiving-dinner-with-sports-commentary-010307009?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-dinner-with-sports-commentary/video-85fca187170ad0ff.webm) · [JSON](./thanksgiving-dinner-with-sports-commentary.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/thanksgiving-dinner-with-sports-commentary-010307009?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-dinner-with-sports-commentary/video-85fca187170ad0ff.webm) · [JSON](./thanksgiving-dinner-with-sports-commentary.json)
 
 [![Thanksgiving dinner with sports commentary](../assets/previews/thanksgiving-dinner-with-sports-commentary.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/thanksgiving-dinner-with-sports-commentary/video-85fca187170ad0ff.webm)
 

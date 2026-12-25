@@ -1,6 +1,6 @@
 # In a hurry from bedroom to taxi
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/in-a-hurry-from-bedroom-to-taxi-010307006?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/in-a-hurry-from-bedroom-to-taxi/video-d701d8f63342f97c.webm) · [JSON](./in-a-hurry-from-bedroom-to-taxi.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/in-a-hurry-from-bedroom-to-taxi-010307006?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/in-a-hurry-from-bedroom-to-taxi/video-d701d8f63342f97c.webm) · [JSON](./in-a-hurry-from-bedroom-to-taxi.json)
 
 [![In a hurry from bedroom to taxi](../assets/previews/in-a-hurry-from-bedroom-to-taxi.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/in-a-hurry-from-bedroom-to-taxi/video-d701d8f63342f97c.webm)
 

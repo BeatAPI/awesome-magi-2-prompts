@@ -1,6 +1,6 @@
 # Skyfall Protocol in ten timed shots
 
-[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/skyfall-protocol-in-ten-timed-shots-010311006?utm_source=github&utm_medium=readme&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/skyfall-protocol-in-ten-timed-shots/video-962ef7a7b4e5b229.webm) · [JSON](./skyfall-protocol-in-ten-timed-shots.json)
+[Watch on BeatAPI](https://beatapi.io/prompts/magi-2/skyfall-protocol-in-ten-timed-shots-010311006?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Play video](https://cdn.beatapi.io/prompt-gallery/magi-2/skyfall-protocol-in-ten-timed-shots/video-962ef7a7b4e5b229.webm) · [JSON](./skyfall-protocol-in-ten-timed-shots.json)
 
 [![Skyfall Protocol in ten timed shots](../assets/previews/skyfall-protocol-in-ten-timed-shots.webp)](https://cdn.beatapi.io/prompt-gallery/magi-2/skyfall-protocol-in-ten-timed-shots/video-962ef7a7b4e5b229.webm)
 
