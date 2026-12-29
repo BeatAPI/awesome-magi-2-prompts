@@ -6,6 +6,8 @@ Watch 100 playable videos made with Sand.ai’s **MAGI-2** alongside the full or
 
 **[Live Prompt Gallery](https://beatapi.io/magi-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts)** · **[Use MAGI-2 API](https://beatapi.io/magi-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts)** · **[API Docs](https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts)** · **[简体中文](./README.zh-CN.md)** · **[All 100 Prompts](./prompts/README.md)**
 
+[MAGI-2.5 API preview](https://beatapi.io/magi-2-5-api) · [Creator examples and viewing notes](https://github.com/BeatAPI/awesome-magi-2-5-prompts)
+
 [Action and fantasy (31)](#action-and-fantasy) · [Animation and games (26)](#animation-and-games) · [Short films and dialogue (20)](#short-films-and-dialogue) · [Comedy (14)](#comedy) · [Commercials, fashion and music (9)](#commercials-fashion-and-music) · [Full JSON](./data/videos.json) · [Submit a Case](https://github.com/BeatAPI/awesome-magi-2-prompts/issues/new?template=submit-a-case.yml)
 
 <a id="action-and-fantasy"></a>
@@ -736,3 +738,5 @@ Watch 100 playable videos made with Sand.ai’s **MAGI-2** alongside the full or
 ## Credits
 
 Each card links directly to its creator’s post. Each prompt file credits the video post and prompt source separately. See [LICENSE.md](./LICENSE.md).
+
+[MAGI-2.5 API preview](https://beatapi.io/magi-2-5-api) · [Creator examples and viewing notes](https://github.com/BeatAPI/awesome-magi-2-5-prompts)

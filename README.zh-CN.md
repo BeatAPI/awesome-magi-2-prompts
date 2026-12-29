@@ -6,6 +6,8 @@
 
 **[在线提示词画廊](https://beatapi.io/zh/magi-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts)** · **[使用 MAGI-2 API](https://beatapi.io/zh/magi-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts)** · **[价格方案](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts)** · **[API 文档](https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts)** · **[English](./README.md)** · **[全部 100 条原词](./prompts/README.md)**
 
+[MAGI-2.5 API 预告](https://beatapi.io/magi-2-5-api) · [作者演示与观察要点](https://github.com/BeatAPI/awesome-magi-2-5-prompts)
+
 [动作与奇幻 (31)](#action-and-fantasy) · [动画与游戏 (26)](#animation-and-games) · [短片与对白 (20)](#short-films-and-dialogue) · [喜剧 (14)](#comedy) · [广告、时尚与音乐 (9)](#commercials-fashion-and-music) · [完整 JSON](./data/videos.json) · [提交案例](https://github.com/BeatAPI/awesome-magi-2-prompts/issues/new?template=submit-a-case.yml)
 
 <a id="action-and-fantasy"></a>
@@ -736,3 +738,5 @@
 ## 作者与来源
 
 每张卡片均链接至作者原帖，原词文件分别注明成片来源和提示词出处。授权说明见 [LICENSE.md](./LICENSE.md)。
+
+[MAGI-2.5 API 预告](https://beatapi.io/magi-2-5-api) · [作者演示与观察要点](https://github.com/BeatAPI/awesome-magi-2-5-prompts)

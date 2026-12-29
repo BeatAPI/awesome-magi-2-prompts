@@ -83,6 +83,7 @@ function readme(catalog, sections, language) {
   const how = zh ? '如何使用原词' : 'How to use a prompt';
   const credits = zh ? '作者与来源' : 'Credits';
 
+  const preview = zh ? '[MAGI-2.5 API 预告](https://beatapi.io/magi-2-5-api) · [作者演示与观察要点](https://github.com/BeatAPI/awesome-magi-2-5-prompts)' : '[MAGI-2.5 API preview](https://beatapi.io/magi-2-5-api) · [Creator examples and viewing notes](https://github.com/BeatAPI/awesome-magi-2-5-prompts)';
   const topCtaBar = [
     '**[' + (zh ? '在线提示词画廊' : 'Live Prompt Gallery') + '](' + browse + ')**',
     '**[' + (zh ? '使用 MAGI-2 API' : 'Use MAGI-2 API') + '](' + api + ')**',
@@ -105,6 +106,7 @@ function readme(catalog, sections, language) {
       ? '浏览 ' + count + ' 条 Sand.ai **MAGI-2** 实片与作者公开完整提示词，研究对白、环境音效、分镜节奏与参考素材，由 [BeatAPI](https://beatapi.io/zh' + tracking + ') 整理托管。'
       : 'Watch ' + count + ' playable videos made with Sand.ai’s **MAGI-2** alongside the full original prompts their creators shared — studying dialogue, ambient sound, cut timing, and visual references, curated by [BeatAPI](https://beatapi.io' + tracking + ').',
     topCtaBar,
+    preview,
     categoryNav,
     ...sections.flatMap(({ group, items }) => [
       '<a id="' + group.id + '"></a>',
@@ -126,6 +128,7 @@ function readme(catalog, sections, language) {
     zh
       ? '每张卡片均链接至作者原帖，原词文件分别注明成片来源和提示词出处。授权说明见 [LICENSE.md](./LICENSE.md)。'
       : 'Each card links directly to its creator’s post. Each prompt file credits the video post and prompt source separately. See [LICENSE.md](./LICENSE.md).',
+    preview,
   ].join('\n\n') + '\n';
 }
 
