@@ -733,7 +733,7 @@ Watch 100 playable videos made with Sand.ai’s **MAGI-2** alongside the full or
 - [Awesome HappyWan Prompts](https://github.com/BeatAPI/awesome-happywan-prompts) — 200+ HappyWan / Black Falcon video prompts ([Live gallery](https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts))
 - [Awesome Midjourney V9 Prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — Midjourney V9 prompts & `--thinking` / `--sref` studies ([Live gallery](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts))
 - [Awesome FLUX 3.1 Prompts](https://github.com/BeatAPI/awesome-flux-3-1-prompts) — FLUX 3.1 Image prompts & editing cases ([Live gallery](https://beatapi.io/flux-3-1-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts))
-- [BeatAPI Live Gallery](https://beatapi.io/gallery?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Full JSON Catalog](./data/videos.json) · [Submit a Case](https://github.com/BeatAPI/awesome-magi-2-prompts/issues/new?template=submit-a-case.yml)
+- [BeatAPI Live Gallery](https://beatapi.io/prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-magi-2-prompts) · [Full JSON Catalog](./data/videos.json) · [Submit a Case](https://github.com/BeatAPI/awesome-magi-2-prompts/issues/new?template=submit-a-case.yml)
 
 ## Credits
 

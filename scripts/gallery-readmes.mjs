@@ -122,7 +122,7 @@ function readme(catalog, sections, language) {
       '- [Awesome HappyWan Prompts](https://github.com/BeatAPI/awesome-happywan-prompts) — 200+ HappyWan / Black Falcon video prompts ([Live gallery](https://beatapi.io/happywan-prompts' + tracking + '))',
       '- [Awesome Midjourney V9 Prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — Midjourney V9 prompts & `--thinking` / `--sref` studies ([Live gallery](https://beatapi.io/midjourney-v9-prompts' + tracking + '))',
       '- [Awesome FLUX 3.1 Prompts](https://github.com/BeatAPI/awesome-flux-3-1-prompts) — FLUX 3.1 Image prompts & editing cases ([Live gallery](https://beatapi.io/flux-3-1-prompts' + tracking + '))',
-      '- [BeatAPI Live Gallery](https://beatapi.io' + (zh ? '/zh' : '') + '/gallery' + tracking + ') · [Full JSON Catalog](./data/videos.json) · [Submit a Case](' + issue + ')',
+      '- [BeatAPI Live Gallery](https://beatapi.io' + (zh ? '/zh' : '') + '/prompts' + tracking + ') · [Full JSON Catalog](./data/videos.json) · [Submit a Case](' + issue + ')',
     ].join('\n'),
     '## ' + credits,
     zh
